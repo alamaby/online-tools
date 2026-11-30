@@ -74,6 +74,23 @@
     include_clan_regalia: true,
   };
 
+  // Multi-Shot Individual Asset Pack State (20 Shots + Close-Up Anchor Gate + Google Flow)
+  const traitPackState = {
+    output_mode: 'single',
+    target_engine_id: 'google_flow',
+    include_closeup: true,
+    include_halfbody: true,
+    include_fullbody: true,
+    include_hero: true,
+    include_prop: true,
+    prop_id: 'prop_iced_latte_cup',
+    custom_prop_text: '',
+    anchor_ref_path: '',
+    anchor_confirmed: false,
+    anchor_trait_signature: null,
+    last_pack: null,
+  };
+
   // Bulk Results Storage
   let lastBulkResults = [];
 
@@ -800,6 +817,10 @@
     if ($('check-trait-regalia')) {
       traitsState.include_clan_regalia = $('check-trait-regalia').checked;
     }
+    if ($('select-pack-prop') && Array.isArray(traits.pack_prop_presets)) {
+      populateSelect($('select-pack-prop'), traits.pack_prop_presets, traitPackState.prop_id);
+      traitPackState.prop_id = $('select-pack-prop').value;
+    }
 
     // 12. Bulk Vibe & Fitting Categories
     const vibeSelect = $('select-bulk-vibe');
@@ -1159,9 +1180,99 @@
     }
   }
 
+  function getTraitIdentitySignature() {
+    return [
+      traitsState.art_style_id,
+      traitsState.hairstyle_id,
+      traitsState.hair_color_id,
+      traitsState.face_shape_id,
+      traitsState.skin_complexion_id,
+      traitsState.eye_type_id,
+      traitsState.facial_detail_id,
+    ].join('|');
+  }
+
   function updateTraitPromptPreview() {
+    const isPackMode = traitPackState.output_mode === 'multi_shot_pack';
+    if ($('group-trait-pack-engine')) $('group-trait-pack-engine').style.display = isPackMode ? 'block' : 'none';
+    if ($('trait-pack-panel')) $('trait-pack-panel').style.display = isPackMode ? 'block' : 'none';
+    if ($('trait-single-preview-box')) $('trait-single-preview-box').style.display = isPackMode ? 'none' : 'block';
+    if ($('trait-pack-results-box')) $('trait-pack-results-box').style.display = isPackMode ? 'block' : 'none';
+
     const res = generator.buildCharacterExplorationPrompt(traitsState);
     $('trait-prompt-preview').textContent = res.promptText;
+
+    if (!isPackMode) {
+      traitPackState.last_pack = null;
+      return;
+    }
+
+    const pack = generator.buildCharacterMultishotPack(traitsState, traitPackState);
+    traitPackState.last_pack = pack;
+
+    // Update Anchor Gate Status
+    const statusEl = $('trait-pack-anchor-status');
+    if (statusEl) {
+      if (pack.anchor_unlocked) {
+        const isStale = traitPackState.anchor_trait_signature && traitPackState.anchor_trait_signature !== getTraitIdentitySignature();
+        const staleHtml = isStale
+          ? `<div style="color:#fde68a;margin-top:4px;">⚠️ Sifat karakter berubah setelah Anchor dikonfirmasi — disarankan generate ulang Close-Up #01 agar wajah tetap sesuai!</div>`
+          : '';
+        statusEl.innerHTML = `<strong style="color:#4ade80;">✅ Master Close-Up Anchor Aktif:</strong> <code>${escapeHtml(pack.effective_anchor)}</code> (${pack.unlocked_shots}/${pack.total_shots} prompt terbuka — Engine: <strong>${escapeHtml(pack.engine.toUpperCase())}</strong>)${staleHtml}`;
+      } else {
+        statusEl.innerHTML = `<strong style="color:#fde68a;">🔒 TAHAP 1 WAJIB (ANCHOR GATE AKTIF):</strong> Pastikan Anda sudah generate <strong>1 gambar Close-Up Depan (#01)</strong> terlebih dahulu sebagai referensi wajah utama (salin Prompt #01 ke Google Flow, generate, lalu klik <strong>Sudah Generate Close-Up #01</strong>) untuk membuka seluruh prompt #02–#20.`;
+      }
+    }
+
+    if ($('trait-pack-results-title')) {
+      $('trait-pack-results-title').textContent = `Daftar Prompt Multi-Shot (${pack.unlocked_shots}/${pack.total_shots} terbuka | Background #00FF00 | Zero-Text)`;
+    }
+
+    const container = $('trait-pack-items-container');
+    if (!container) return;
+    container.innerHTML = '';
+
+    pack.items.forEach((item, index) => {
+      const card = document.createElement('div');
+      card.className = 'bulk-item-card';
+      const ord = String(item.order).padStart(2, '0');
+      const tot = String(pack.total_shots).padStart(2, '0');
+
+      if (item.locked) {
+        card.innerHTML = `
+          <div class="bulk-header">
+            <span>🔒 <strong>[${ord}/${tot}] ${escapeHtml(item.filename)}</strong> &bull; ${escapeHtml(item.title)} (${escapeHtml(item.aspect_ratio)})</span>
+          </div>
+          <div style="font-size:12px;color:#94a3b8;margin-bottom:6px;">${escapeHtml(item.reference_instruction)}</div>
+          <div style="font-size:12.5px;color:#fde68a;padding:8px 10px;border-radius:6px;background:rgba(250,204,21,0.08);border:1px dashed rgba(250,204,21,0.35);">
+            🔒 Terkunci sementara: Generate &amp; konfirmasi Close-Up Anchor #01 (<code>01_closeup_front.png</code>) terlebih dahulu agar wajah di semua gambar konsisten.
+          </div>
+        `;
+      } else {
+        const negHtml = item.negative_prompt
+          ? `<div style="margin-top:8px;font-size:11.5px;color:#fca5a5;"><strong>Negative Prompt:</strong></div><div class="bulk-pre" style="margin-top:4px;color:#fecaca;">${escapeHtml(item.negative_prompt)}</div>`
+          : '';
+        card.innerHTML = `
+          <div class="bulk-header">
+            <span><strong>[${ord}/${tot}] ${escapeHtml(item.filename)}</strong> &bull; ${escapeHtml(item.title)} (${escapeHtml(item.aspect_ratio)})</span>
+            <button class="btn btn-outline btn-sm btn-copy-pack-shot" data-index="${index}">📋 Salin Shot</button>
+          </div>
+          <div style="font-size:12px;color:#38bdf8;margin-bottom:8px;">📌 ${escapeHtml(item.reference_instruction)}</div>
+          <div class="bulk-pre">${escapeHtml(item.prompt_text)}</div>
+          ${negHtml}
+        `;
+      }
+      container.appendChild(card);
+    });
+  }
+
+  function downloadCharacterPackMarkdown() {
+    const pack = traitPackState.last_pack || generator.buildCharacterMultishotPack(traitsState, traitPackState);
+    const md = generator.formatMultishotPackMarkdown(pack);
+    const now = new Date();
+    const pad = (n) => String(n).padStart(2, '0');
+    const timestamp = `${now.getFullYear()}${pad(now.getMonth() + 1)}${pad(now.getDate())}_${pad(now.getHours())}${pad(now.getMinutes())}${pad(now.getSeconds())}`;
+    downloadMarkdown(`character_multishot_pack_${timestamp}.md`, md);
   }
 
   // --- Bulk Vibe & Fitting Room Handlers ---
@@ -1950,9 +2061,125 @@
     });
 
     $('btn-copy-trait-prompt').addEventListener('click', () => {
-      copyTextToClipboard($('trait-prompt-preview').textContent, 'Prompt potret acuan disalin!');
+      if (traitPackState.output_mode === 'multi_shot_pack' && traitPackState.last_pack) {
+        const md = generator.formatMultishotPackMarkdown(traitPackState.last_pack);
+        copyTextToClipboard(md, 'Bundle Multi-Shot Pack disalin!');
+      } else {
+        copyTextToClipboard($('trait-prompt-preview').textContent, 'Prompt potret acuan disalin!');
+      }
     });
-    $('btn-download-trait-md').addEventListener('click', downloadCharacterTraitMarkdown);
+    $('btn-download-trait-md').addEventListener('click', () => {
+      if (traitPackState.output_mode === 'multi_shot_pack') {
+        downloadCharacterPackMarkdown();
+      } else {
+        downloadCharacterTraitMarkdown();
+      }
+    });
+
+    // Multi-Shot Asset Pack Events (20 Shots + Anchor Gate + Google Flow)
+    if ($('select-trait-output-mode')) {
+      $('select-trait-output-mode').addEventListener('change', (e) => {
+        traitPackState.output_mode = e.target.value;
+        updateTraitPromptPreview();
+      });
+    }
+    if ($('select-trait-pack-engine')) {
+      $('select-trait-pack-engine').addEventListener('change', (e) => {
+        traitPackState.target_engine_id = e.target.value;
+        updateTraitPromptPreview();
+      });
+    }
+    [
+      ['check-pack-closeup', 'include_closeup'],
+      ['check-pack-halfbody', 'include_halfbody'],
+      ['check-pack-fullbody', 'include_fullbody'],
+      ['check-pack-hero', 'include_hero'],
+      ['check-pack-prop', 'include_prop'],
+    ].forEach(([elId, key]) => {
+      if ($(elId)) {
+        $(elId).addEventListener('change', (e) => {
+          traitPackState[key] = e.target.checked;
+          updateTraitPromptPreview();
+        });
+      }
+    });
+    if ($('select-pack-prop')) {
+      $('select-pack-prop').addEventListener('change', (e) => {
+        traitPackState.prop_id = e.target.value;
+        updateTraitPromptPreview();
+      });
+    }
+    if ($('input-pack-custom-prop')) {
+      $('input-pack-custom-prop').addEventListener('input', (e) => {
+        traitPackState.custom_prop_text = e.target.value;
+        updateTraitPromptPreview();
+      });
+    }
+    if ($('input-pack-anchor-ref')) {
+      $('input-pack-anchor-ref').addEventListener('input', (e) => {
+        traitPackState.anchor_ref_path = e.target.value;
+        if (e.target.value.trim()) {
+          traitPackState.anchor_confirmed = true;
+          if (!traitPackState.anchor_trait_signature) {
+            traitPackState.anchor_trait_signature = getTraitIdentitySignature();
+          }
+        }
+        updateTraitPromptPreview();
+      });
+    }
+    if ($('btn-pack-copy-anchor')) {
+      $('btn-pack-copy-anchor').addEventListener('click', () => {
+        const pack = traitPackState.last_pack || generator.buildCharacterMultishotPack(traitsState, traitPackState);
+        const anchor = pack.items.find(it => it.is_master_anchor);
+        if (anchor) {
+          copyTextToClipboard(anchor.prompt_text, '📋 Prompt Close-Up Anchor #01 disalin! Generate di Google Flow lalu klik Konfirmasi Anchor.');
+        }
+      });
+    }
+    if ($('btn-pack-confirm-anchor')) {
+      $('btn-pack-confirm-anchor').addEventListener('click', () => {
+        if ($('input-pack-anchor-ref') && !$('input-pack-anchor-ref').value.trim()) {
+          $('input-pack-anchor-ref').value = '01_closeup_front.png';
+          traitPackState.anchor_ref_path = '01_closeup_front.png';
+        }
+        traitPackState.anchor_confirmed = true;
+        traitPackState.anchor_trait_signature = getTraitIdentitySignature();
+        updateTraitPromptPreview();
+        showToast('✅ Master Close-Up Anchor dikonfirmasi! Seluruh prompt #02–#20 kini terbuka.', 'ok');
+      });
+    }
+    if ($('btn-pack-reset-anchor')) {
+      $('btn-pack-reset-anchor').addEventListener('click', () => {
+        traitPackState.anchor_confirmed = false;
+        traitPackState.anchor_ref_path = '';
+        traitPackState.anchor_trait_signature = null;
+        if ($('input-pack-anchor-ref')) $('input-pack-anchor-ref').value = '';
+        updateTraitPromptPreview();
+        showToast('🔒 Anchor Gate dikunci ulang.', 'info');
+      });
+    }
+    if ($('btn-copy-all-pack')) {
+      $('btn-copy-all-pack').addEventListener('click', () => {
+        if (traitPackState.last_pack) {
+          const md = generator.formatMultishotPackMarkdown(traitPackState.last_pack);
+          copyTextToClipboard(md, '📋 Seluruh Bundle Multi-Shot Pack berhasil disalin!');
+        }
+      });
+    }
+    if ($('btn-download-pack-md')) {
+      $('btn-download-pack-md').addEventListener('click', downloadCharacterPackMarkdown);
+    }
+    if ($('trait-pack-items-container')) {
+      $('trait-pack-items-container').addEventListener('click', (e) => {
+        const btn = e.target.closest('.btn-copy-pack-shot');
+        if (!btn || !traitPackState.last_pack) return;
+        const idx = parseInt(btn.getAttribute('data-index'), 10);
+        const item = traitPackState.last_pack.items[idx];
+        if (item && !item.locked) {
+          copyTextToClipboard(item.prompt_text, `📋 Shot [${String(item.order).padStart(2, '0')}] ${item.filename} disalin!`);
+        }
+      });
+    }
 
     // Bulk & Fitting Room Events
     $('select-bulk-mode').addEventListener('change', (e) => {

@@ -1434,5 +1434,352 @@
         "modest_compatible": true
       }
     }
-  ]
+  ],
+  "pack_prop_presets": [
+    {
+      "id": "prop_iced_latte_cup",
+      "name": "1. Cangkir Es Kopi Susu / Iced Latte Cup (Pojok Bumi)",
+      "description": "Memegang gelas es kopi susu takeaway berkondensasi lembut dengan sleeve kertas.",
+      "prompt_fragment": "holding a condensation-beaded takeaway iced latte cup with a kraft paper sleeve naturally with accurate five-finger grip near chest-to-waist height",
+      "category": "pack_prop",
+      "extra": null
+    },
+    {
+      "id": "prop_arcana_notebook_pen",
+      "name": "2. Buku Catatan Kulit & Pena (Journal / Mantra)",
+      "description": "Memegang buku catatan sampul kulit terbuka dan pena dengan gestur analitis rapi.",
+      "prompt_fragment": "holding an open dark leather-bound pocket notebook in one hand and a sleek fountain pen in the other with poised graceful fingers",
+      "category": "pack_prop",
+      "extra": null
+    },
+    {
+      "id": "prop_smartphone",
+      "name": "3. Smartphone Minimalis Modern",
+      "description": "Memegang smartphone modern ramping secara natural di tangan.",
+      "prompt_fragment": "holding a sleek minimalist modern smartphone naturally in her hand with relaxed natural fingers",
+      "category": "pack_prop",
+      "extra": null
+    },
+    {
+      "id": "prop_canvas_tote",
+      "name": "4. Tas Tote Kanvas Krem (Kasual Dago)",
+      "description": "Menenteng tas tote kanvas krem bergaya kasual Bandung.",
+      "prompt_fragment": "holding the woven cotton straps of a warm cream canvas tote bag gracefully over her hand and forearm",
+      "category": "pack_prop",
+      "extra": null
+    },
+    {
+      "id": "prop_clear_umbrella",
+      "name": "5. Payung Transparan (Hujan Bandung)",
+      "description": "Memegang gagang lengkung payung bening transparan bersandar ringan di bahu.",
+      "prompt_fragment": "holding the curved handle of a stylish clear vinyl umbrella resting lightly near her shoulder",
+      "category": "pack_prop",
+      "extra": null
+    },
+    {
+      "id": "prop_glass_lantern",
+      "name": "6. Lentera Kaca Kuningan Hangat (Nuansa Arcana)",
+      "description": "Memegang lentera kaca berbingkai kuningan antik dengan cahaya keemasan lembut.",
+      "prompt_fragment": "holding an antique brass-framed glass lantern emitting a soft warm golden glow with natural finger grip",
+      "category": "pack_prop",
+      "extra": null
+    },
+    {
+      "id": "prop_ceramic_teacup",
+      "name": "7. Cangkir Teh Keramik Sunda & Tatakan",
+      "description": "Memegang cangkir teh keramik buatan tangan bergaya Priangan yang anggun.",
+      "prompt_fragment": "holding a delicate handcrafted Sundanese ceramic teacup with matching saucer gracefully with both hands",
+      "category": "pack_prop",
+      "extra": null
+    },
+    {
+      "id": "prop_retail_scanner",
+      "name": "8. Barcode Scanner Nirkabel (SOP BumiMart)",
+      "description": "Memegang pemindai barcode nirkabel hitam matte bergaya profesional ritel.",
+      "prompt_fragment": "holding a compact matte-black wireless retail barcode scanner cleanly in one hand with courteous professional poise",
+      "category": "pack_prop",
+      "extra": null
+    },
+    {
+      "id": "prop_jasmine_bouquet",
+      "name": "9. Rangkaian Melati Putih & Daun Eucalyptus",
+      "description": "Memegang buket mungil melati putih segar dan ranting eucalyptus.",
+      "prompt_fragment": "holding a small delicate bouquet of fresh white jasmine buds and soft eucalyptus sprigs wrapped in ivory paper",
+      "category": "pack_prop",
+      "extra": null
+    },
+    {
+      "id": "prop_custom",
+      "name": "10. Kustom (Gunakan Deskripsi Properti di Kolom Bawah)",
+      "description": "Tentukan sendiri benda/properti apa yang dipegang karakter lewat input kustom.",
+      "prompt_fragment": "holding a stylish personal everyday accessory naturally in her hand with accurate finger anatomy",
+      "category": "pack_prop",
+      "extra": null
+    }
+  ],
+  "pack_shot_catalog": [
+    {
+      "order": 1,
+      "id": "pack_closeup_front",
+      "group": "closeup",
+      "group_label": "Close-Up Headshot (4 Arah)",
+      "filename": "01_closeup_front.png",
+      "title": "Close-Up Headshot — Tampak Depan (MASTER FACE ANCHOR)",
+      "angle_visibility": "front",
+      "aspect_ratio": "1:1",
+      "framing_prompt": "Close-up studio facial headshot portrait capturing head, neck, and upper shoulders, facing directly straight forward toward the camera at eye level, symmetrical balanced lighting to serve as the definitive primary facial identity anchor",
+      "is_master_anchor": true,
+      "needs_body_anchor": false
+    },
+    {
+      "order": 2,
+      "id": "pack_closeup_3q",
+      "group": "closeup",
+      "group_label": "Close-Up Headshot (4 Arah)",
+      "filename": "02_closeup_3q.png",
+      "title": "Close-Up Headshot — Tampak Menyamping 3/4",
+      "angle_visibility": "three_quarter",
+      "aspect_ratio": "1:1",
+      "framing_prompt": "Close-up studio facial portrait capturing head, neck, and upper shoulders from a clean 45-degree three-quarter (3/4) angle, head angled gently to the side showing cheekbone depth, jawline contour, and natural three-dimensional facial structure",
+      "is_master_anchor": false,
+      "needs_body_anchor": false
+    },
+    {
+      "order": 3,
+      "id": "pack_closeup_side_profile",
+      "group": "closeup",
+      "group_label": "Close-Up Headshot (4 Arah)",
+      "filename": "03_closeup_side_profile.png",
+      "title": "Close-Up Headshot — Tampak Samping 90° (Side Profile)",
+      "angle_visibility": "side_profile",
+      "aspect_ratio": "1:1",
+      "framing_prompt": "Close-up studio facial portrait capturing head, neck, and upper shoulders in a strict 90-degree side profile view, looking directly sideways across the frame, clearly defining nose bridge silhouette, eyelashes, chin profile, and side hair/headwear silhouette",
+      "is_master_anchor": false,
+      "needs_body_anchor": false
+    },
+    {
+      "order": 4,
+      "id": "pack_closeup_back",
+      "group": "closeup",
+      "group_label": "Close-Up Headshot (4 Arah)",
+      "filename": "04_closeup_back.png",
+      "title": "Close-Up Headshot — Tampak Belakang (Rear Head & Hair/Hijab)",
+      "angle_visibility": "back",
+      "aspect_ratio": "1:1",
+      "framing_prompt": "Close-up studio rear-view head and upper shoulders study viewed strictly from directly behind (180-degree back view), face completely turned away and not visible, showcasing the rear crown, back hair styling/hairpin placement or rear hijab fabric drape, nape, and collar tailoring",
+      "is_master_anchor": false,
+      "needs_body_anchor": false
+    },
+    {
+      "order": 5,
+      "id": "pack_halfbody_front",
+      "group": "halfbody",
+      "group_label": "Setengah Badan / Half-Body (4 Arah)",
+      "filename": "05_halfbody_front.png",
+      "title": "Setengah Badan — Tampak Depan",
+      "angle_visibility": "front",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Medium half-body studio portrait framed cleanly from top of head down to upper thighs, standing poised and facing directly straight forward toward the camera, showing upper-body silhouette, waist taper, and front attire tailoring",
+      "is_master_anchor": false,
+      "needs_body_anchor": false
+    },
+    {
+      "order": 6,
+      "id": "pack_halfbody_3q",
+      "group": "halfbody",
+      "group_label": "Setengah Badan / Half-Body (4 Arah)",
+      "filename": "06_halfbody_3q.png",
+      "title": "Setengah Badan — Tampak Menyamping 3/4",
+      "angle_visibility": "three_quarter",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Medium half-body studio portrait framed cleanly from top of head down to upper thighs, body and shoulders angled at a graceful 45-degree three-quarter (3/4) angle, highlighting dimensional torso fit, sleeves, and natural posture",
+      "is_master_anchor": false,
+      "needs_body_anchor": false
+    },
+    {
+      "order": 7,
+      "id": "pack_halfbody_side_profile",
+      "group": "halfbody",
+      "group_label": "Setengah Badan / Half-Body (4 Arah)",
+      "filename": "07_halfbody_side_profile.png",
+      "title": "Setengah Badan — Tampak Samping 90° (Side Profile)",
+      "angle_visibility": "side_profile",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Medium half-body studio portrait framed from top of head down to upper thighs in a strict 90-degree side profile view, standing upright facing sideways, clearly showcasing side posture, sleeve drape, and upper-body side silhouette",
+      "is_master_anchor": false,
+      "needs_body_anchor": false
+    },
+    {
+      "order": 8,
+      "id": "pack_halfbody_back",
+      "group": "halfbody",
+      "group_label": "Setengah Badan / Half-Body (4 Arah)",
+      "filename": "08_halfbody_back.png",
+      "title": "Setengah Badan — Tampak Belakang",
+      "angle_visibility": "back",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Medium half-body studio rear study framed from back of head down to upper thighs viewed strictly from directly behind (180-degree back view), face not visible, displaying rear hairstyle/hijab fall over the shoulders, back seams, waist fit, and rear garment structure",
+      "is_master_anchor": false,
+      "needs_body_anchor": false
+    },
+    {
+      "order": 9,
+      "id": "pack_fullbody_front",
+      "group": "fullbody",
+      "group_label": "Seluruh Badan / Full-Body (4 Arah)",
+      "filename": "09_fullbody_front.png",
+      "title": "Full-Body — Tampak Depan (Body & Outfit Anchor)",
+      "angle_visibility": "front",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Full-length vertical full-body standing studio shot capturing the entire figure cleanly from top of head down to shoes resting on the seamless flat #00FF00 chroma-key green ground plane, facing directly straight forward toward the camera with poised balanced stance and full head-to-toe anatomical proportions",
+      "is_master_anchor": false,
+      "needs_body_anchor": false
+    },
+    {
+      "order": 10,
+      "id": "pack_fullbody_3q",
+      "group": "fullbody",
+      "group_label": "Seluruh Badan / Full-Body (4 Arah)",
+      "filename": "10_fullbody_3q.png",
+      "title": "Full-Body — Tampak Menyamping 3/4",
+      "angle_visibility": "three_quarter",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Full-length vertical full-body standing studio shot capturing the entire figure from top of head down to footwear on the seamless flat #00FF00 chroma-key green ground plane, turned at a natural 45-degree three-quarter (3/4) angle showing complete outfit drape, leg proportions, and graceful stance",
+      "is_master_anchor": false,
+      "needs_body_anchor": true
+    },
+    {
+      "order": 11,
+      "id": "pack_fullbody_side_profile",
+      "group": "fullbody",
+      "group_label": "Seluruh Badan / Full-Body (4 Arah)",
+      "filename": "11_fullbody_side_profile.png",
+      "title": "Full-Body — Tampak Samping 90° (Side Profile)",
+      "angle_visibility": "side_profile",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Full-length vertical full-body standing studio shot capturing the entire figure from head to toe in a strict 90-degree side profile view, body and face facing directly sideways, clearly revealing full-length side silhouette, posture alignment, and footwear profile",
+      "is_master_anchor": false,
+      "needs_body_anchor": true
+    },
+    {
+      "order": 12,
+      "id": "pack_fullbody_back",
+      "group": "fullbody",
+      "group_label": "Seluruh Badan / Full-Body (4 Arah)",
+      "filename": "12_fullbody_back.png",
+      "title": "Full-Body — Tampak Belakang",
+      "angle_visibility": "back",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Full-length vertical full-body standing rear study capturing the entire figure from back of head down to heels and shoes on the seamless flat #00FF00 chroma-key green ground plane, viewed strictly from directly behind (180-degree rear view), face not visible, showing complete rear silhouette, back drape of hair/hijab, rear garment hem, and footwear",
+      "is_master_anchor": false,
+      "needs_body_anchor": true
+    },
+    {
+      "order": 13,
+      "id": "pack_hero_front_low",
+      "group": "hero",
+      "group_label": "Hero Pose (4 Angle Berbeda)",
+      "filename": "13_hero_front_low.png",
+      "title": "Hero Pose — Front Low-Angle Heroik",
+      "angle_visibility": "front",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Full-length dynamic hero pose shot from a slightly low front camera angle looking subtly upward, confident charismatic stance with weight shifted gracefully on one leg, subtle breeze lifting fabric edges, commanding presence from head to toe",
+      "is_master_anchor": false,
+      "needs_body_anchor": true
+    },
+    {
+      "order": 14,
+      "id": "pack_hero_3q_dynamic",
+      "group": "hero",
+      "group_label": "Hero Pose (4 Angle Berbeda)",
+      "filename": "14_hero_3q_dynamic.png",
+      "title": "Hero Pose — Dynamic Three-Quarter (3/4)",
+      "angle_visibility": "three_quarter",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Full-length cinematic hero pose shot from a dynamic 45-degree three-quarter (3/4) angle, mid-stride poised heroic stance with expressive hand gesture and flowing fabric movement, full figure cleanly visible from head to shoes",
+      "is_master_anchor": false,
+      "needs_body_anchor": true
+    },
+    {
+      "order": 15,
+      "id": "pack_hero_side_action",
+      "group": "hero",
+      "group_label": "Hero Pose (4 Angle Berbeda)",
+      "filename": "15_hero_side_action.png",
+      "title": "Hero Pose — Side Profile Action Silhouette",
+      "angle_visibility": "side_profile",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Full-length dramatic hero pose shot in a crisp 90-degree side profile angle, forward-stepping heroic silhouette with poised shoulders, subtle wind motion in attire, and strong dramatic rim lighting along her profile from head to toe",
+      "is_master_anchor": false,
+      "needs_body_anchor": true
+    },
+    {
+      "order": 16,
+      "id": "pack_hero_back_over_shoulder",
+      "group": "hero",
+      "group_label": "Hero Pose (4 Angle Berbeda)",
+      "filename": "16_hero_back_over_shoulder.png",
+      "title": "Hero Pose — Rear Over-the-Shoulder 3/4 Dramatis",
+      "angle_visibility": "back_three_quarter",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Full-length cinematic hero pose shot from a rear three-quarter (back 3/4) camera angle, character standing tall facing mostly away while glancing gracefully back over one shoulder with quiet confidence, full figure and rear outfit flow visible from head to shoes",
+      "is_master_anchor": false,
+      "needs_body_anchor": true
+    },
+    {
+      "order": 17,
+      "id": "pack_prop_front",
+      "group": "prop",
+      "group_label": "Memegang Properti (4 Angle Berbeda)",
+      "filename": "17_prop_front.png",
+      "title": "Memegang Properti — Tampak Depan",
+      "angle_visibility": "front",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Medium-to-three-quarter body studio character shot facing directly forward toward the camera, {prop_desc}, clear unobstructed view of both hands, prop details, and natural posture",
+      "is_master_anchor": false,
+      "needs_body_anchor": true
+    },
+    {
+      "order": 18,
+      "id": "pack_prop_3q",
+      "group": "prop",
+      "group_label": "Memegang Properti (4 Angle Berbeda)",
+      "filename": "18_prop_3q.png",
+      "title": "Memegang Properti — Tampak Menyamping 3/4",
+      "angle_visibility": "three_quarter",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Medium-to-three-quarter body studio character shot from a graceful 45-degree three-quarter (3/4) angle, {prop_desc}, emphasizing natural wrist angle, realistic grip interaction, and dimensional depth",
+      "is_master_anchor": false,
+      "needs_body_anchor": true
+    },
+    {
+      "order": 19,
+      "id": "pack_prop_side_profile",
+      "group": "prop",
+      "group_label": "Memegang Properti (4 Angle Berbeda)",
+      "filename": "19_prop_side_profile.png",
+      "title": "Memegang Properti — Tampak Samping 90° (Side Profile)",
+      "angle_visibility": "side_profile",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Medium-to-three-quarter body studio character shot in a clean 90-degree side profile view, {prop_desc}, showing the prop held clearly in front of her silhouette with natural arm extension and hand anatomy",
+      "is_master_anchor": false,
+      "needs_body_anchor": true
+    },
+    {
+      "order": 20,
+      "id": "pack_prop_back_3q",
+      "group": "prop",
+      "group_label": "Memegang Properti (4 Angle Berbeda)",
+      "filename": "20_prop_back_3q.png",
+      "title": "Memegang Properti — Tampak Belakang / Over-the-Shoulder 3/4",
+      "angle_visibility": "back_three_quarter",
+      "aspect_ratio": "2:3",
+      "framing_prompt": "Medium-to-three-quarter body studio character shot from a rear three-quarter over-the-shoulder angle, {prop_desc}, positioned slightly to the side so the prop in her hand remains clearly visible from behind alongside her rear silhouette and gentle glance over her shoulder",
+      "is_master_anchor": false,
+      "needs_body_anchor": true
+    }
+  ],
+  "single_frame_positive_guard": "Single standalone image of one solo person only, centered full-frame composition, no split screen, no multi-angle grid, no turnaround sheet, no collage, no duplicate character. Strictly NO text anywhere in the image: no letters, no words, no labels, no titles, no banners, no captions, no typography, no logos, no watermarks, no signatures, no numbers, and no written name tags.",
+  "single_frame_negative_guard": "multiple views, split screen, collage, grid, turnaround sheet, character sheet, multiple people, duplicate character, inset panel, text, text overlay, letters, words, typography, title, header, banner, label, caption, subtitle, logo, watermark, signature, name tag, writing, numbers, UI, gradient background, textured background, studio furniture, room interior, patterned backdrop, green color spill",
+  "chroma_green_backdrop": "Backdrop & Lighting: Solid uniform flat pure chroma-key green screen background (#00FF00, pure RGB 0,255,0 green) seamlessly covering the entire background and ground plane with zero gradients, zero textures, zero furniture, and zero background clutter. Clean neutral even studio key lighting on the subject with crisp edge separation and strictly zero green color spill onto skin, hair, hijab, or attire. Strictly no text, no letters, no logos, no captions, and no watermarks anywhere in the image."
 }

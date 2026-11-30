@@ -918,6 +918,318 @@
       };
     }
 
+    _buildAngleAwareCharacterBlock(traitsConfig, angleVisibility, concise) {
+      // Aturan Bisnis Angle-Aware Traits:
+      // - Pada sudut `back` (180° tampak belakang), blok mata & ekspresi frontal ditiadakan agar kepala tidak terpelintir.
+      // - Pada sudut `side_profile`, mata & ekspresi dibingkai khusus tampak samping 90°.
+      // - Saat hijab aktif, warna rambut diabaikan penuh dan pada tampak belakang ditegaskan lipatan belakang hijab menutup penuh.
+      const t = traitsConfig || {};
+      const hair = _findTraitById(this.traits.hairstyles, t.hairstyle_id) || {};
+      const color = _findTraitById(this.traits.hair_colors, t.hair_color_id) || {};
+      const face = _findTraitById(this.traits.face_shapes, t.face_shape_id) || {};
+      const skin = _findTraitById(this.traits.skin_complexions, t.skin_complexion_id || t.complexion_id) || {};
+      const eyes = _findTraitById(this.traits.eye_types, t.eye_type_id) || {};
+      const detail = _findTraitById(this.traits.facial_details, t.facial_detail_id) || {};
+      const expr = _findTraitById(this.traits.expressions, t.expression_id) || {};
+      const hijab = Boolean(hair.extra && hair.extra.is_hijab);
+
+      const lockedDemo = this.traits.locked_demographics || '23-year-old Sundanese-Indonesian woman named Aluna Arundati Buana (Teh Luna), mojang Priangan';
+      const lockedFigure = this.traits.locked_figure_proportions || '162 cm / 50 kg, slender graceful natural hourglass figure with a flattering tapered waistline, poised posture';
+      const lockedConcise = this.traits.locked_figure_concise || '23-year-old Sundanese woman Aluna Arundati Buana (Teh Luna), 162cm/50kg, slender natural hourglass figure';
+      const baseId = concise ? lockedConcise : `${lockedDemo}, ${lockedFigure}`;
+
+      let hairDesc = '';
+      if (hijab) {
+        hairDesc = angleVisibility === 'back'
+          ? `Headwear & Hijab (Rear View): ${hair.prompt_fragment || ''}, viewed from behind with smooth modest fabric drapes completely concealing the back of her head, hair, ears, and nape`
+          : `Headwear & Hijab: ${hair.prompt_fragment || ''}, with hair, ears, and neck completely concealed underneath`;
+      } else {
+        hairDesc = angleVisibility === 'back'
+          ? `Hair (Rear View): ${color.prompt_fragment || ''} ${hair.prompt_fragment || ''}, clearly displaying the back styling, hair texture, and hairpin/braid structure from behind`
+          : `Hair: ${color.prompt_fragment || ''} ${hair.prompt_fragment || ''}`;
+      }
+
+      if (angleVisibility === 'back') {
+        return {
+          text: `Character: ${baseId}. Skin & Complexion: ${skin.prompt_fragment || ''}. Rear View Orientation: facing strictly away from camera, face not visible. ${hairDesc}.`,
+          isHijab: hijab,
+        };
+      }
+      if (angleVisibility === 'side_profile') {
+        return {
+          text: `Character: ${baseId}. Skin & Complexion: ${skin.prompt_fragment || ''}. Facial Profile: ${face.prompt_fragment || ''}, ${detail.prompt_fragment || ''}, seen in strict 90-degree side profile looking sideways. Eyes & Expression (Profile): ${eyes.prompt_fragment || ''}; ${expr.prompt_fragment || ''}, viewed strictly from the side without turning toward camera. ${hairDesc}.`,
+          isHijab: hijab,
+        };
+      }
+      if (angleVisibility === 'back_three_quarter') {
+        return {
+          text: `Character: ${baseId}. Skin & Complexion: ${skin.prompt_fragment || ''}. Over-the-Shoulder View: viewed from a rear three-quarter angle glancing gently over her shoulder, showing partial cheek contour (${face.prompt_fragment || ''}), subtle side glimpse of ${eyes.prompt_fragment || ''}, and ${expr.prompt_fragment || ''}. ${hairDesc}.`,
+          isHijab: hijab,
+        };
+      }
+      return {
+        text: `Character: ${baseId}. Skin & Complexion: ${skin.prompt_fragment || ''}. Facial Structure & Features: ${face.prompt_fragment || ''}, ${detail.prompt_fragment || ''}. Eyes & Gaze: ${eyes.prompt_fragment || ''}. Expression & Mouth: ${expr.prompt_fragment || ''}. ${hairDesc}.`,
+        isHijab: hijab,
+      };
+    }
+
+    buildCharacterMultishotPack(traitsConfig, packConfig) {
+      // Aturan Bisnis Anchor Gate, Chroma-Key #00FF00 & Zero-Text:
+      // 1. Shot #01 (01_closeup_front.png) adalah Master Face Anchor dan selalu terbuka.
+      // 2. Shot #02-#20 terkunci sampai pengguna mengonfirmasi / mengisi path gambar Close-Up #01.
+      // 3. Semua 20 shot memakai latar solid #00FF00 chroma-key green screen tanpa teks/nametag sama sekali.
+      const t = traitsConfig || {};
+      const p = Object.assign({
+        include_closeup: true,
+        include_halfbody: true,
+        include_fullbody: true,
+        include_hero: true,
+        include_prop: true,
+        prop_id: 'prop_iced_latte_cup',
+        custom_prop_text: '',
+        anchor_ref_path: '',
+        anchor_confirmed: false,
+        target_engine_id: 'google_flow',
+        cw_weight: 80,
+      }, packConfig || {});
+
+      const anchorPathTrimmed = String(p.anchor_ref_path || '').trim();
+      const anchorUnlocked = Boolean(p.anchor_confirmed || anchorPathTrimmed);
+      const effectiveAnchor = anchorPathTrimmed || '01_closeup_front.png';
+      const bodyAnchorFile = '09_fullbody_front.png';
+
+      const artStyle = _findTraitById(this.traits.art_styles, t.art_style_id) || { name: 'Semi-Realistic', prompt_fragment: this.presets.art_style_master || '', extra: {} };
+      const attire = _findTraitById(this.traits.neutral_attires, t.neutral_attire_id) || { name: 'Neutral Attire', prompt_fragment: '' };
+      const engine = String(p.target_engine_id || 'google_flow').toLowerCase();
+
+      const customPropTxt = String(p.custom_prop_text || '').trim();
+      let propFrag = '';
+      let propLabel = '';
+      if (customPropTxt) {
+        propFrag = /^holding\s+/i.test(customPropTxt) ? customPropTxt : `holding ${customPropTxt} naturally with accurate five-finger grip`;
+        propLabel = `Kustom: ${customPropTxt}`;
+      } else {
+        const propPreset = _findTraitById(this.traits.pack_prop_presets, p.prop_id) || { name: 'Iced Latte Cup', prompt_fragment: 'holding an iced latte cup naturally with accurate five-finger grip' };
+        propFrag = propPreset.prompt_fragment || '';
+        propLabel = propPreset.name || '';
+      }
+
+      const singlePosGuard = this.traits.single_frame_positive_guard || 'Single standalone image of one solo person only, centered full-frame composition, no split screen, no multi-angle grid, no turnaround sheet, no collage, no duplicate character. Strictly NO text anywhere in the image: no letters, no words, no labels, no titles, no banners, no captions, no typography, no logos, no watermarks, no signatures, no numbers, and no written name tags.';
+      const singleNegGuard = this.traits.single_frame_negative_guard || 'multiple views, split screen, collage, grid, turnaround sheet, character sheet, multiple people, duplicate character, inset panel, text, text overlay, letters, words, typography, title, header, banner, label, caption, subtitle, logo, watermark, signature, name tag, writing, numbers, UI, gradient background, textured background, studio furniture, room interior, patterned backdrop, green color spill';
+      const chromaBackdrop = this.traits.chroma_green_backdrop || 'Backdrop & Lighting: Solid uniform flat pure chroma-key green screen background (#00FF00, pure RGB 0,255,0 green) seamlessly covering the entire background and ground plane with zero gradients, zero textures, zero furniture, and zero background clutter. Clean neutral even studio key lighting on the subject with crisp edge separation and strictly zero green color spill onto skin, hair, hijab, or attire. Strictly no text, no letters, no logos, no captions, and no watermarks anywhere in the image.';
+
+      // Aturan Bisnis Zero-Text: nametag bertuliskan 'ALUNA' tidak disertakan di Multi-Shot Asset Pack.
+      const regaliaStr = t.include_clan_regalia !== false
+        ? 'Regalia & Details: hand-braided red-white-black Tridatu cord bracelet on left wrist, minimalist plain 925 sterling silver band ring on slender left pinky finger, whisper-thin silver chain with a tiny kemuning leaf charm on right ankle.'
+        : '';
+
+      const catalog = Array.isArray(this.traits.pack_shot_catalog) ? this.traits.pack_shot_catalog : [];
+      const selectedSpecs = catalog.filter(spec => {
+        if (spec.is_master_anchor) return true;
+        if (spec.group === 'closeup') return Boolean(p.include_closeup);
+        if (spec.group === 'halfbody') return Boolean(p.include_halfbody);
+        if (spec.group === 'fullbody') return Boolean(p.include_fullbody);
+        if (spec.group === 'hero') return Boolean(p.include_hero);
+        if (spec.group === 'prop') return Boolean(p.include_prop);
+        return false;
+      });
+
+      const items = selectedSpecs.map(spec => {
+        const isLocked = !spec.is_master_anchor && !anchorUnlocked;
+        const useDualBodyRef = !spec.is_master_anchor && Boolean(spec.needs_body_anchor) && Boolean(p.include_fullbody);
+        const refFiles = spec.is_master_anchor ? [] : (useDualBodyRef ? [effectiveAnchor, bodyAnchorFile] : [effectiveAnchor]);
+
+        const framing = String(spec.framing_prompt || '').replace('{prop_desc}', propFrag);
+        const charInfo = this._buildAngleAwareCharacterBlock(t, spec.angle_visibility, engine === 'sdxl_flux');
+        const charBlock = charInfo.text;
+        const hijabFlag = charInfo.isHijab;
+
+        const attireBlock = spec.group === 'closeup'
+          ? `Upper Attire & Collar: ${attire.prompt_fragment} (only collar and upper shoulders visible in close-up framing).`
+          : `Attire: ${attire.prompt_fragment}.`;
+
+        let refInstr = '';
+        let fullPrompt = '';
+        let negPrompt = null;
+
+        if (engine === 'google_flow') {
+          let refPrefix = '';
+          if (spec.is_master_anchor) {
+            refInstr = "Google Flow — TAHAP 1 (WAJIB): Jangan lampirkan gambar referensi dulu. Generate gambar Close-Up Depan ini pertama kali, lalu simpan sebagai '01_closeup_front.png' untuk dilampirkan sebagai Ingredient Image 1 (Master Face Anchor) pada seluruh shot berikutnya.";
+          } else if (useDualBodyRef) {
+            refInstr = `Google Flow Ingredients — Lampirkan 2 Referensi: Image 1 = ${effectiveAnchor} (Master Close-Up Face Anchor) + Image 2 = ${bodyAnchorFile} (Full-Body & Outfit Anchor).`;
+            if (spec.angle_visibility === 'back') {
+              refPrefix = `Using the exact same Sundanese woman from Reference Image 1 (${effectiveAnchor}) and wearing the exact same outfit and proportions from Reference Image 2 (${bodyAnchorFile}), maintain strict continuity of her hair/hijab styling, garment tailoring, and footwear viewed strictly from behind. `;
+            } else if (hijabFlag) {
+              refPrefix = `Using the exact same Sundanese woman from Reference Image 1 (${effectiveAnchor}) as the primary facial and modest hijab anchor, and wearing the exact same outfit and full-body proportions from Reference Image 2 (${bodyAnchorFile}), strictly preserve her identical face, hijab wrap concealing all hair/ears/neck, and attire continuity. `;
+            } else {
+              refPrefix = `Using the exact same Sundanese woman from Reference Image 1 (${effectiveAnchor}) as the primary facial identity anchor, and wearing the exact same outfit and full-body proportions from Reference Image 2 (${bodyAnchorFile}), strictly preserve her identical face, hair styling, skin tone, and full attire continuity. `;
+            }
+          } else {
+            const extraTip = spec.id === 'pack_fullbody_front'
+              ? ` (Simpan hasil shot ini sebagai '${bodyAnchorFile}' untuk dijadikan Ingredient Image 2 pada Shot #10–#20.)`
+              : '';
+            refInstr = `Google Flow Ingredients — Lampirkan: Image 1 = ${effectiveAnchor} (Master Close-Up Face Anchor).${extraTip}`;
+            if (spec.angle_visibility === 'back') {
+              refPrefix = `Using the exact same Sundanese woman from Reference Image 1 (${effectiveAnchor}), maintain strict continuity of her exact hair/hijab color, texture, styling, and attire viewed strictly from behind. `;
+            } else if (hijabFlag) {
+              refPrefix = `Using the exact same Sundanese woman from Reference Image 1 (${effectiveAnchor}) as the primary facial identity and modest hijab anchor, strictly preserve her identical facial features and modest hijab concealing all hair, ears, and neck. `;
+            } else {
+              refPrefix = `Using the exact same Sundanese woman from Reference Image 1 (${effectiveAnchor}) as the primary facial identity anchor, strictly preserve her identical facial structure, features, skin tone, and hairstyle. `;
+            }
+          }
+          const arPhrase = spec.aspect_ratio === '1:1' ? '1:1 square aspect ratio' : `${spec.aspect_ratio} vertical portrait aspect ratio`;
+          const sections = [
+            `${refPrefix}${artStyle.prompt_fragment}. ${framing}. ${singlePosGuard}`,
+            charBlock,
+            attireBlock,
+          ];
+          if (regaliaStr && spec.group !== 'closeup') sections.push(regaliaStr);
+          sections.push(`${chromaBackdrop} Frame specification: ${arPhrase}.`);
+          fullPrompt = sections.join(' \n\n');
+        } else if (engine === 'sdxl_flux') {
+          const sdxlStyleStr = (artStyle.extra && artStyle.extra.sdxl) ? artStyle.extra.sdxl : `official art, ${this.presets.art_style_concise || ''}`;
+          if (spec.is_master_anchor) {
+            refInstr = "SDXL/Flux — TAHAP 1 (Anchor): Generate tanpa IP-Adapter dulu, simpan sebagai '01_closeup_front.png' untuk FaceID/IP-Adapter.";
+          } else if (useDualBodyRef) {
+            refInstr = `SDXL/Flux — Lampirkan IP-Adapter FaceID: ${effectiveAnchor} + Outfit/Style Ref: ${bodyAnchorFile}.`;
+          } else {
+            refInstr = `SDXL/Flux — Lampirkan IP-Adapter FaceID: ${effectiveAnchor}.`;
+          }
+          const sections = [
+            `masterpiece, best quality, ultra-detailed 8k, ${sdxlStyleStr}. ${framing}. ${singlePosGuard}`,
+            charBlock,
+            attireBlock,
+          ];
+          if (regaliaStr && spec.group !== 'closeup') sections.push(regaliaStr);
+          sections.push(chromaBackdrop);
+          fullPrompt = sections.join(' \n\n');
+
+          negPrompt = `${this.presets.negative_prompt_default || ''}, ${singleNegGuard}, western features, heavy makeup, tan skin, sunburn, dark skin, distorted fingers, bad hands, cluttered background`;
+          if (hijabFlag) negPrompt = `${negPrompt}, ${HIJAB_NEGATIVE_TOKENS}`;
+          const negExtra = (artStyle.extra && artStyle.extra.neg) ? artStyle.extra.neg.trim() : '';
+          if (negExtra) negPrompt = `${negPrompt}, ${negExtra}`;
+        } else if (engine === 'midjourney') {
+          const params = [`--ar ${spec.aspect_ratio}`, '--stylize 250'];
+          if (spec.is_master_anchor) {
+            refInstr = 'Midjourney — TAHAP 1 (Anchor): Generate tanpa --cref dulu, lalu unggah hasilnya dan pakai URL/path sebagai --cref pada shot #02–#20.';
+          } else if (useDualBodyRef) {
+            params.push(`--cref ${effectiveAnchor} ${bodyAnchorFile}`);
+            params.push(`--cw ${p.cw_weight || 80}`);
+            refInstr = `Midjourney — Dual --cref: ${effectiveAnchor} + ${bodyAnchorFile} (--cw ${p.cw_weight || 80}).`;
+          } else {
+            params.push(`--cref ${effectiveAnchor}`);
+            params.push(`--cw ${p.cw_weight || 80}`);
+            refInstr = `Midjourney — --cref: ${effectiveAnchor} (--cw ${p.cw_weight || 80}).`;
+          }
+          const sections = [
+            `${artStyle.prompt_fragment}. ${framing}. ${singlePosGuard}`,
+            charBlock,
+            attireBlock,
+          ];
+          if (regaliaStr && spec.group !== 'closeup') sections.push(regaliaStr);
+          sections.push(chromaBackdrop);
+          fullPrompt = `${sections.join(' \n\n')} \n\n${params.join(' ')}`;
+        } else {
+          let continuityTail = '';
+          if (spec.is_master_anchor) {
+            refInstr = 'Natural API (Gemini/Imagen) — TAHAP 1 (Anchor): Generate gambar Close-Up Depan ini dulu, lalu lampirkan hasilnya sebagai referensi wajah untuk shot #02–#20.';
+          } else if (useDualBodyRef) {
+            refInstr = `Natural API — Lampirkan 2 Referensi: ${effectiveAnchor} (Wajah) + ${bodyAnchorFile} (Full-Body & Busana).`;
+            continuityTail = ` Maintain strict facial identity consistency with reference image 1 (${effectiveAnchor}) and exact outfit/body proportion continuity with reference image 2 (${bodyAnchorFile}).`;
+          } else {
+            refInstr = `Natural API — Lampirkan Referensi Wajah: ${effectiveAnchor}.`;
+            continuityTail = ` Maintain strict visual identity and facial consistency with Close-Up reference image: ${effectiveAnchor}.`;
+          }
+          const sections = [
+            `Aspect ratio ${spec.aspect_ratio}. ${artStyle.prompt_fragment}. ${framing}. ${singlePosGuard}`,
+            charBlock,
+            attireBlock,
+          ];
+          if (regaliaStr && spec.group !== 'closeup') sections.push(regaliaStr);
+          sections.push(`${chromaBackdrop}${continuityTail}`);
+          fullPrompt = sections.join(' \n\n');
+        }
+
+        return {
+          order: spec.order,
+          id: spec.id,
+          group: spec.group,
+          group_label: spec.group_label,
+          filename: spec.filename,
+          title: spec.title,
+          aspect_ratio: spec.aspect_ratio,
+          is_master_anchor: Boolean(spec.is_master_anchor),
+          locked: isLocked,
+          reference_files: refFiles,
+          reference_instruction: refInstr,
+          prompt_text: fullPrompt,
+          negative_prompt: negPrompt,
+        };
+      });
+
+      const exploreRes = this.buildCharacterExplorationPrompt(t);
+      const traitsSummary = (exploreRes.traitsPayload && exploreRes.traitsPayload.summary) || 'Profil Karakter Aktif';
+
+      return {
+        anchor_unlocked: anchorUnlocked,
+        effective_anchor: effectiveAnchor,
+        engine,
+        art_style: artStyle.name || '',
+        neutral_attire: attire.name || '',
+        prop_label: propLabel,
+        traits_summary: traitsSummary,
+        is_hijab: Boolean(exploreRes.isHijab),
+        total_shots: items.length,
+        unlocked_shots: items.filter(it => !it.locked).length,
+        items,
+      };
+    }
+
+    formatMultishotPackMarkdown(pack) {
+      const items = (pack && pack.items) || [];
+      const unlocked = Boolean(pack && pack.anchor_unlocked);
+      const engineLabel = String((pack && pack.engine) || 'google_flow').toUpperCase();
+
+      const lines = [
+        `# 🎬 Character Multi-Shot Asset Pack (${items.length} Gambar Terpisah)`,
+        `**Engine:** ${engineLabel} | **Art Style:** ${(pack && pack.art_style) || ''}`,
+        `**Background:** Solid Chroma-Key Green Screen (\`#00FF00\`) | **Teks di Gambar:** Dilarang Mutlak (Zero Text)`,
+        `**Profil Karakter (7 Trait):** ${(pack && pack.traits_summary) || ''}`,
+        `**Busana:** ${(pack && pack.neutral_attire) || ''} | **Properti:** ${(pack && pack.prop_label) || '-'}`,
+      ];
+
+      if (unlocked) {
+        lines.push(`**✅ Master Close-Up Face Anchor:** \`${pack.effective_anchor || '01_closeup_front.png'}\` (Seluruh ${items.length} prompt terbuka)`);
+      } else {
+        lines.push("**🔒 STATUS GATE (TAHAP 1 WAJIB):** Generate **Shot #01 (`01_closeup_front.png`)** terlebih dahulu sebagai **Master Close-Up Face Anchor**. Setelah gambar Close-Up #01 selesai dibuat, isi path/nama file referensi atau klik **Konfirmasi Anchor** untuk membuka seluruh prompt #02–#20 agar wajah tetap konsisten!");
+      }
+      lines.push('', '---', '');
+
+      let currentGroup = '';
+      for (const item of items) {
+        if (item.group_label !== currentGroup) {
+          currentGroup = item.group_label;
+          lines.push(`## 📸 ${currentGroup}`, '');
+        }
+        const ord = String(item.order).padStart(2, '0');
+        const tot = String(items.length).padStart(2, '0');
+        lines.push(`### [${ord}/${tot}] \`${item.filename}\` — ${item.title} (\`${item.aspect_ratio}\`)`);
+        lines.push(`* **Panduan Referensi:** ${item.reference_instruction}`);
+        if (item.locked) {
+          lines.push('> 🔒 **Terkunci sementara:** Generate & konfirmasi gambar Close-Up Anchor #01 (`01_closeup_front.png`) terlebih dahulu agar referensi wajah pada prompt ini valid dan konsisten.', '');
+        } else {
+          lines.push('', '```text', item.prompt_text, '```');
+          if (item.negative_prompt) {
+            lines.push('', '**Negative Prompt:**', '```text', item.negative_prompt, '```');
+          }
+          lines.push('');
+        }
+        lines.push('---', '');
+      }
+      return lines.join('\n');
+    }
+
     /**
      * Build Style-Shot-Subject-First compacted text-to-image preview payloads
      * for Tier 1 free web providers (Pollinations GET URL & AI Horde POST JSON).

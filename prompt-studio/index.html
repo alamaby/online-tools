@@ -657,10 +657,95 @@
         </div>
       </div>
 
-      <!-- Preview Trait Prompt -->
-      <div style="background:#060911;border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px;margin-top:16px;">
+      <!-- Mode Output: Single vs Multi-Shot Individual Asset Pack -->
+      <div class="form-row two-col" style="margin-top:16px;">
+        <div class="form-group">
+          <label class="form-label" for="select-trait-output-mode">11. Mode Output Prompt</label>
+          <select id="select-trait-output-mode">
+            <option value="single">Single Prompt / Sheet (Standar)</option>
+            <option value="multi_shot_pack">Multi-Shot Asset Pack (20 Gambar Terpisah: #00FF00 &amp; Zero-Text)</option>
+          </select>
+        </div>
+        <div class="form-group" id="group-trait-pack-engine" style="display:none;">
+          <label class="form-label" for="select-trait-pack-engine">Target Engine Multi-Shot Pack</label>
+          <select id="select-trait-pack-engine">
+            <option value="google_flow">Google Flow (Ingredients Reference / Imagen 4)</option>
+            <option value="midjourney">Midjourney v6 / v7 (--cref, --ar)</option>
+            <option value="sdxl_flux">Stable Diffusion / SDXL / Flux (Prompt + Negative)</option>
+            <option value="natural_api">Natural Language API (Gemini / Imagen 3)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Multi-Shot Pack Controls & Close-Up Anchor Gate -->
+      <div id="trait-pack-panel" style="display:none;margin-top:14px;padding:14px;border:1px solid var(--border);border-radius:var(--radius-sm);background:rgba(15,23,42,0.55);">
+        <div class="form-label" style="color:var(--gold);margin-bottom:8px;">📦 Kelompok Shot Aktif (1 Prompt = 1 File Gambar | Background #00FF00 | Zero-Text)</div>
+        <div class="checkbox-grid" style="margin-bottom:12px;">
+          <label class="checkbox-label">
+            <input type="checkbox" id="check-pack-closeup" checked>
+            <span>Close-Up Headshot — 4 Arah (#01 Master Face Anchor Wajib)</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="check-pack-halfbody" checked>
+            <span>Setengah Badan / Half-Body — 4 Arah</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="check-pack-fullbody" checked>
+            <span>Seluruh Badan / Full-Body — 4 Arah</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="check-pack-hero" checked>
+            <span>Hero Pose — 4 Angle Berbeda</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="check-pack-prop" checked>
+            <span>Memegang Properti — 4 Angle Berbeda</span>
+          </label>
+        </div>
+
+        <div class="form-row two-col" style="margin-bottom:12px;">
+          <div class="form-group">
+            <label class="form-label" for="select-pack-prop">🎒 Preset Properti (Kelompok Memegang Properti)</label>
+            <select id="select-pack-prop"></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="input-pack-custom-prop">Properti Kustom <span class="note">(Opsional, override preset)</span></label>
+            <input type="text" id="input-pack-custom-prop" placeholder="misal: a vintage silver film camera">
+          </div>
+        </div>
+
+        <!-- Close-Up Anchor Gate Box -->
+        <div id="trait-pack-anchor-box" style="padding:12px;border:1px solid rgba(250,204,21,0.45);border-radius:var(--radius-sm);background:rgba(30,41,59,0.75);margin-bottom:12px;">
+          <div class="form-label" style="color:#fde68a;margin-bottom:6px;">🔐 Tahap 1 Wajib — Master Close-Up Face Anchor (#01)</div>
+          <div id="trait-pack-anchor-status" style="font-size:12.5px;color:#e2e8f0;margin-bottom:10px;line-height:1.5;"></div>
+          <div class="form-group" style="margin-bottom:10px;">
+            <label class="form-label" for="input-pack-anchor-ref">Nama / Path File Referensi Close-Up #01 (Google Flow / --cref)</label>
+            <input type="text" id="input-pack-anchor-ref" placeholder="misal: 01_closeup_front.png">
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button id="btn-pack-copy-anchor" class="btn btn-outline btn-sm">📋 Salin Prompt Anchor #01</button>
+            <button id="btn-pack-confirm-anchor" class="btn btn-primary btn-sm">✅ Sudah Generate Close-Up #01 (Buka Semua Prompt #02–#20)</button>
+            <button id="btn-pack-reset-anchor" class="btn btn-outline btn-sm">🔒 Kunci Ulang Anchor</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Preview Trait Prompt (Single Mode) -->
+      <div id="trait-single-preview-box" style="background:#060911;border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px;margin-top:16px;">
         <div class="form-label" style="color:var(--gold);">Prompt Potret Acuan Karakter</div>
         <div id="trait-prompt-preview" class="bulk-pre" style="color:#e2e8f0;margin-top:6px;">-</div>
+      </div>
+
+      <!-- Preview Multi-Shot Asset Pack Cards (Multi-Shot Mode) -->
+      <div id="trait-pack-results-box" style="display:none;margin-top:16px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+          <div id="trait-pack-results-title" class="form-label" style="color:var(--gold);margin:0;">Daftar Prompt Multi-Shot (0/20 terbuka)</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button id="btn-copy-all-pack" class="btn btn-outline btn-sm">📋 Salin Bundle Markdown</button>
+            <button id="btn-download-pack-md" class="btn btn-primary btn-sm">📥 Unduh Pack (.md)</button>
+          </div>
+        </div>
+        <div id="trait-pack-items-container" style="display:flex;flex-direction:column;gap:12px;"></div>
       </div>
 
       <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
