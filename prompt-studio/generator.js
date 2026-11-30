@@ -656,7 +656,11 @@
     generateOutfitMatrix(poseId, sceneryId, angleId, lightingId, baseConfig, categoryId) {
       let outfits = this.presets.outfits || [];
       if (categoryId && categoryId !== 'all') {
-        outfits = outfits.filter(o => o.category === categoryId);
+        if (categoryId === 'modest_hijab') {
+          outfits = outfits.filter(o => o.category === 'modest_hijab' || o.modest_compatible === true);
+        } else {
+          outfits = outfits.filter(o => o.category === categoryId);
+        }
       }
 
       const results = [];

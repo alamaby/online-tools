@@ -754,7 +754,8 @@
 
     // 4. Outfit Categories & Outfits
     const catSelect = $('select-outfit-category');
-    catSelect.innerHTML = '<option value="all">🌟 Semua Kategori (103 Busana)</option>';
+    const totalOutfits = (presets.outfits || []).length;
+    catSelect.innerHTML = `<option value="all">🌟 Semua Kategori (${totalOutfits} Busana)</option>`;
     const categories = presets.outfit_categories || {};
     Object.keys(categories).forEach(catId => {
       if (catId === 'all') return;
@@ -858,7 +859,11 @@
     const outfitSelect = $('select-outfit');
     let items = presets.outfits || [];
     if (categoryId && categoryId !== 'all') {
-      items = items.filter(o => o.category === categoryId);
+      if (categoryId === 'modest_hijab') {
+        items = items.filter(o => o.category === 'modest_hijab' || o.modest_compatible === true);
+      } else {
+        items = items.filter(o => o.category === categoryId);
+      }
     }
     populateSelect(outfitSelect, items, state.outfit_id);
     if (items.length > 0 && !items.some(o => o.id === state.outfit_id)) {
@@ -1055,7 +1060,10 @@
     const curCat = $('select-outfit-category').value;
     if (curCat !== 'all') {
       const outfitItem = (presets.outfits || []).find(o => o.id === state.outfit_id);
-      if (outfitItem && outfitItem.category !== curCat) {
+      const belongs = curCat === 'modest_hijab'
+        ? Boolean(outfitItem && (outfitItem.category === 'modest_hijab' || outfitItem.modest_compatible))
+        : Boolean(outfitItem && outfitItem.category === curCat);
+      if (outfitItem && !belongs) {
         $('select-outfit-category').value = 'all';
         updateOutfitDropdown('all');
       }
@@ -2049,6 +2057,10 @@
           $('select-bulk-artstyle').value = syncedStyleId;
           updateBulkArtStyleDesc(syncedStyleId);
         }
+      }
+
+      if (res.isHijab && $('select-fitting-category')) {
+        $('select-fitting-category').value = 'modest_hijab';
       }
 
       updateCharacterTraitsBadges();
