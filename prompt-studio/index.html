@@ -75,7 +75,7 @@
         <button id="btn-quick-traits-random" class="btn btn-gold" title="Pintasan: Tekan Z">🎲 Acak Sifat (Z)</button>
       </div>
       <div class="quick-btn-group">
-        <button id="btn-quick-traits-apply" class="btn btn-primary" title="Pintasan: Tekan G">⚡ Terapkan Rambut (G)</button>
+        <button id="btn-quick-traits-apply" class="btn btn-primary" title="Pintasan: Tekan G">⚡ Terapkan Gaya Karakter (G)</button>
         <button id="btn-quick-traits-copy" class="btn btn-outline" title="Pintasan: Tekan C">📋 Salin Acuan (C)</button>
         <button id="btn-quick-traits-download" class="btn btn-outline" title="Pintasan: Tekan S">📥 Unduh MD (S)</button>
       </div>
@@ -126,6 +126,10 @@
           <div class="form-group" id="group-custom-ref">
             <label class="form-label" for="input-custom-ref">Custom Reference URL / Path <span class="note">(Opsional)</span></label>
             <input type="text" id="input-custom-ref" placeholder="https://... atau path aset gambar">
+          </div>
+          <div id="character-traits-active-badge" class="compat-badge compat-matched" style="display:none;margin-top:10px;width:100%;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span id="character-traits-active-text">🧬 Gaya Karakter Kustom (7 Trait) Aktif</span>
+            <button id="btn-clear-character-traits" class="btn btn-outline btn-sm" style="margin-left:auto;padding:2px 8px;">Reset Kanon</button>
           </div>
         </div>
 
@@ -660,7 +664,7 @@
       </div>
 
       <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
-        <button id="btn-apply-hair-to-studio" class="btn btn-primary">⚡ Terapkan Gaya Rambut Ini ke Studio Utama</button>
+        <button id="btn-apply-hair-to-studio" class="btn btn-primary">⚡ Terapkan Gaya Karakter (7 Trait + Art Style) ke Studio &amp; Bulk</button>
         <button id="btn-copy-trait-prompt" class="btn btn-outline">📋 Salin Prompt Potret Acuan</button>
         <button id="btn-download-trait-md" class="btn btn-outline">📥 Unduh Berkas Markdown</button>
       </div>
@@ -701,6 +705,11 @@
           <label class="form-label">Format Prompt &amp; Engine</label>
           <div style="font-size:12px;color:#94a3b8;padding-top:8px;">Mengikuti Target Engine Studio: <strong id="lbl-bulk-engine-name" style="color:#38bdf8;">Natural API</strong></div>
         </div>
+      </div>
+
+      <div id="bulk-character-traits-badge" class="compat-badge compat-matched" style="display:none;margin-bottom:16px;width:100%;flex-direction:column;align-items:flex-start;gap:4px;">
+        <div id="bulk-character-traits-text">🧬 Gaya Karakter Kustom (7 Trait) Aktif</div>
+        <div id="bulk-character-traits-note" style="font-size:12px;color:#fde68a;display:none;"></div>
       </div>
 
       <!-- Bulk Vibe Settings -->

@@ -44,6 +44,7 @@
     spatial_guard: true,
     custom_details: '',
     custom_hair_trait: '',
+    custom_character_traits: null,
   };
 
   // Modular Wardrobe Slots State
@@ -916,6 +917,7 @@
     const chips = [
       `Engine: <strong>${m.engine}</strong>`,
       `Art Style: <strong>${m.art_style || 'Kanonik'}</strong>`,
+      `Gaya Karakter: <strong>${escapeHtml(m.character_profile || 'Kanon Aluna (Default)')}</strong>`,
       `Rasio: <strong>${m.aspect_ratio}</strong>`,
       `Busana: <strong>${m.outfit}</strong>`,
       `Latar: <strong>${m.scenery}</strong>`,
@@ -1014,10 +1016,12 @@
     state.spatial_guard = true;
     state.custom_details = '';
     state.custom_hair_trait = '';
+    state.custom_character_traits = null;
 
     $('select-outfit-category').value = 'all';
     updateOutfitDropdown('all');
     clearModularAttire(false);
+    updateCharacterTraitsBadges();
 
     syncStateToInputs();
     updateCameraAngleDropdown();
@@ -1264,6 +1268,62 @@
     copyTextToClipboard(combined, `Seluruh ${lastBulkResults.length} batch prompt berhasil disalin!`);
   }
 
+  function updateCharacterTraitsBadges() {
+    const studioBadge = $('character-traits-active-badge');
+    const studioText = $('character-traits-active-text');
+    const bulkBadge = $('bulk-character-traits-badge');
+    const bulkText = $('bulk-character-traits-text');
+    const bulkNote = $('bulk-character-traits-note');
+
+    const ct = state.custom_character_traits;
+    if (ct && typeof ct === 'object') {
+      const isHijab = Boolean(ct.is_hijab);
+      const label = isHijab
+        ? `🧕 Gaya Karakter Hijab Aktif (7 Trait): ${ct.summary || ''}`
+        : `🧬 Gaya Karakter Aktif (7 Trait): ${ct.summary || ''}`;
+
+      if (studioBadge && studioText) {
+        studioText.textContent = label;
+        studioBadge.style.display = 'flex';
+      }
+      if (bulkBadge && bulkText) {
+        bulkText.textContent = label;
+        bulkBadge.style.display = 'flex';
+        if (bulkNote) {
+          const mode = $('select-bulk-mode') ? $('select-bulk-mode').value : 'vibe';
+          const cat = $('select-fitting-category') ? $('select-fitting-category').value : 'all';
+          const notes = [];
+          if (isHijab && mode !== 'vibe' && ['all', 'alluring', 'lingerie_bikini'].includes(cat)) {
+            notes.push('🧕 Catatan Hijab: Mode hijab aktif pada cakupan busana luas; hijab tetap dipertahankan di prompt, namun sebagian busana pada klaster ini bersifat terbuka.');
+          }
+          if (state.image_ref_id && state.image_ref_id !== 'none' && !state.image_ref_id.startsWith('custom_ref_')) {
+            notes.push('💡 Tip: Image Reference kanon masih dipilih; ubah ke "Tanpa Referensi Gambar" jika ingin visual 100% mengikuti teks 7 trait baru.');
+          }
+          if (notes.length) {
+            bulkNote.textContent = notes.join(' | ');
+            bulkNote.style.display = 'block';
+          } else {
+            bulkNote.textContent = '';
+            bulkNote.style.display = 'none';
+          }
+        }
+      }
+    } else {
+      if (studioBadge) studioBadge.style.display = 'none';
+      if (bulkBadge) bulkBadge.style.display = 'none';
+    }
+  }
+
+  function clearCustomCharacterTraits(showMsg = true) {
+    state.custom_character_traits = null;
+    state.custom_hair_trait = '';
+    updateCharacterTraitsBadges();
+    updatePromptOutput();
+    if (showMsg) {
+      showToast('🔄 Gaya karakter dikembalikan ke Kanon Aluna (Default).', 'info');
+    }
+  }
+
   // --- Helper: Download Active Studio Prompt as Markdown ---
   function downloadActivePromptMarkdown() {
     const gen = generator.generate(state);
@@ -1275,6 +1335,7 @@
     let md = `# 🧙‍♀️ Aluna Prompt — Snapshot\n\n`;
     md += `**Waktu Generasi:** ${humanDate} | **Engine:** ${gen.metadata.engine.toUpperCase()} | **Aspek Rasio:** ${gen.metadata.aspect_ratio}\n`;
     md += `**Gaya Seni (Art Style):** ${gen.metadata.art_style || 'Semi-Realistic Anime Light Novel'}\n`;
+    md += `**Gaya Karakter:** ${gen.metadata.character_profile || 'Kanon Aluna (Default)'}\n`;
     md += `**Image Reference:** ${gen.metadata.image_reference} (--cw ${gen.metadata.cw_weight})\n`;
     md += `**Busana:** ${gen.metadata.outfit}\n`;
     md += `**Latar:** ${gen.metadata.scenery}\n`;
@@ -1382,11 +1443,13 @@
       const vibeId = $('select-bulk-vibe').value;
       const vibeName = $('select-bulk-vibe').options[$('select-bulk-vibe').selectedIndex]?.text || vibeId;
       const bulkArtStyleName = (lastBulkResults[0] && lastBulkResults[0].metadata && lastBulkResults[0].metadata.art_style) ? lastBulkResults[0].metadata.art_style : 'Semi-Realistic Anime Light Novel';
+      const bulkCharProfile = (lastBulkResults[0] && lastBulkResults[0].metadata && lastBulkResults[0].metadata.character_profile) ? lastBulkResults[0].metadata.character_profile : 'Kanon Aluna (Default)';
       filename = `bulk_${vibeId}_${timestamp}.md`;
 
       md += `# 📦 Bulk Thematic Vibe: ${vibeName}\n\n`;
       md += `**Waktu Generasi:** ${humanDate} | **Total Prompt:** ${lastBulkResults.length}\n`;
-      md += `**Engine:** ${state.target_engine_id.toUpperCase()} | **Aspek Rasio:** ${state.aspect_ratio_id} | **Art Style:** ${bulkArtStyleName}\n\n`;
+      md += `**Engine:** ${state.target_engine_id.toUpperCase()} | **Aspek Rasio:** ${state.aspect_ratio_id} | **Art Style:** ${bulkArtStyleName}\n`;
+      md += `**Gaya Karakter:** ${bulkCharProfile}\n\n`;
       md += `> Batch prompt Aluna Prompt Studio dihasilkan dengan jaminan anti-duplikasi kombinasi (*sampling without replacement*).\n\n`;
 
       md += `## 📋 Indeks Prompt dalam Batch:\n\n`;
@@ -1411,10 +1474,12 @@
     } else {
       // Virtual Fitting Room
       const bulkArtStyleName = (lastBulkResults[0] && lastBulkResults[0].metadata && lastBulkResults[0].metadata.art_style) ? lastBulkResults[0].metadata.art_style : 'Semi-Realistic Anime Light Novel';
+      const bulkCharProfile = (lastBulkResults[0] && lastBulkResults[0].metadata && lastBulkResults[0].metadata.character_profile) ? lastBulkResults[0].metadata.character_profile : 'Kanon Aluna (Default)';
       filename = `fitting_room_${state.pose_id}_${state.scenery_id}_${timestamp}.md`;
       md += `# 👗 Virtual Fitting Room: Komparasi Busana Aluna (${lastBulkResults.length} Outfits)\n\n`;
       md += `**Waktu Generasi:** ${humanDate} | **Engine:** ${state.target_engine_id.toUpperCase()} | **Aspek Rasio:** ${state.aspect_ratio_id}\n`;
       md += `**🔒 Gaya Seni Tetap:** ${bulkArtStyleName}\n`;
+      md += `**🧬 Gaya Karakter:** ${bulkCharProfile}\n`;
       md += `**🔒 Pose Tetap:** ${$('select-pose').options[$('select-pose').selectedIndex]?.text || state.pose_id}\n`;
       md += `**🔒 Latar Tetap:** ${$('select-scenery').options[$('select-scenery').selectedIndex]?.text || state.scenery_id}\n`;
       md += `**🔒 Kamera & Cahaya:** ${$('select-camera-angle').options[$('select-camera-angle').selectedIndex]?.text || state.camera_angle_id} | ${$('select-lighting').options[$('select-lighting').selectedIndex]?.text || state.lighting_id}\n`;
@@ -1499,8 +1564,12 @@
     }
     $('select-image-ref').addEventListener('change', (e) => {
       state.image_ref_id = e.target.value;
+      updateCharacterTraitsBadges();
       updatePromptOutput();
     });
+    if ($('btn-clear-character-traits')) {
+      $('btn-clear-character-traits').addEventListener('click', () => clearCustomCharacterTraits(true));
+    }
     $('input-custom-ref').addEventListener('input', (e) => {
       state.custom_ref_path = e.target.value;
       updatePromptOutput();
@@ -1855,9 +1924,29 @@
     $('btn-apply-hair-to-studio').addEventListener('click', () => {
       const res = generator.buildCharacterExplorationPrompt(traitsState);
       state.custom_hair_trait = res.hairstylePrompt;
+      state.custom_character_traits = res.traitsPayload ? Object.assign({}, res.traitsPayload) : null;
+
+      // Sinkronkan Art Style dari Explore Karakter ke Studio Utama & Bulk Studio
+      const syncedStyleId = res.artStyleId || traitsState.art_style_id;
+      if (syncedStyleId) {
+        state.art_style_id = syncedStyleId;
+        if ($('select-studio-artstyle')) {
+          $('select-studio-artstyle').value = syncedStyleId;
+          updateStudioArtStyleDesc(syncedStyleId);
+        }
+        if ($('select-bulk-artstyle')) {
+          $('select-bulk-artstyle').value = syncedStyleId;
+          updateBulkArtStyleDesc(syncedStyleId);
+        }
+      }
+
+      updateCharacterTraitsBadges();
       document.querySelector('[data-tab="tab-studio"]').click();
       updatePromptOutput();
-      showToast('⚡ Gaya rambut diterapkan ke prompt Studio Utama!', 'ok');
+      const toastLabel = res.isHijab
+        ? '🧕 Gaya karakter Hijab (7 trait + Art Style) diterapkan ke Studio & Bulk!'
+        : '🧬 Gaya karakter (7 trait + Art Style) diterapkan ke Studio & Bulk!';
+      showToast(toastLabel, 'ok');
     });
 
     $('btn-copy-trait-prompt').addEventListener('click', () => {
@@ -1871,7 +1960,13 @@
       $('bulk-vibe-controls').style.display = isVibe ? 'block' : 'none';
       $('group-bulk-vibe-select').style.display = isVibe ? 'block' : 'none';
       $('fitting-room-controls').style.display = isVibe ? 'none' : 'block';
+      updateCharacterTraitsBadges();
     });
+    if ($('select-fitting-category')) {
+      $('select-fitting-category').addEventListener('change', () => {
+        updateCharacterTraitsBadges();
+      });
+    }
 
     $('btn-generate-bulk-run').addEventListener('click', runBulkGeneration);
     $('btn-copy-all-bulk').addEventListener('click', copyAllBulk);

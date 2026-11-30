@@ -56,8 +56,131 @@
     return array[Math.floor(Math.random() * array.length)];
   }
 
-  // --- Dynamic Trait Binding ---
-  function resolveAlunaPhysicalPrompt(refItem, customHairTrait, concise, presets) {
+  // --- Dynamic Trait Binding (Full 7 Traits + Hijab Guard) ---
+  const HIJAB_NEGATIVE_TOKENS = 'exposed hair, bangs, hair strands, visible neck, cleavage';
+
+  function _cleanFragment(text) {
+    return String(text || '').trim().replace(/\.+$/, '');
+  }
+
+  function _shortTraitLabel(name) {
+    const cleaned = String(name || '').trim();
+    const dotIdx = cleaned.indexOf('.');
+    if (dotIdx > 0 && /^\d+$/.test(cleaned.slice(0, dotIdx).trim())) {
+      return cleaned.slice(dotIdx + 1).trim();
+    }
+    return cleaned;
+  }
+
+  function _findTraitById(list, id) {
+    if (!Array.isArray(list) || !list.length) return null;
+    return list.find(item => item.id === id) || list[0];
+  }
+
+  function resolveActiveCharacterTraits(refItem, customTraits, traitsData) {
+    let source = null;
+    if (customTraits && typeof customTraits === 'object' && Object.keys(customTraits).length > 0) {
+      source = customTraits;
+    } else if (refItem && refItem.extra && refItem.extra.traits && typeof refItem.extra.traits === 'object' && Object.keys(refItem.extra.traits).length > 0) {
+      source = refItem.extra.traits;
+    }
+    if (!source) return null;
+
+    const t = traitsData || {};
+    const hairObj = _findTraitById(t.hairstyles, source.hairstyle_id);
+    const colorObj = _findTraitById(t.hair_colors, source.hair_color_id);
+    const faceObj = _findTraitById(t.face_shapes, source.face_shape_id);
+    const skinObj = _findTraitById(t.skin_complexions, source.complexion_id || source.skin_complexion_id);
+    const eyeObj = _findTraitById(t.eye_types, source.eye_type_id);
+    const detailObj = _findTraitById(t.facial_details, source.facial_detail_id);
+    const exprObj = _findTraitById(t.expressions, source.expression_id);
+
+    const hairPrompt = _cleanFragment(source.hairstyle_prompt) || _cleanFragment(hairObj && hairObj.prompt_fragment);
+    let isHijab = typeof source.is_hijab === 'boolean'
+      ? source.is_hijab
+      : Boolean(hairObj && hairObj.extra && hairObj.extra.is_hijab);
+    if (!isHijab && /\bhijab\b/i.test(hairPrompt)) {
+      isHijab = true;
+    }
+
+    const colorPrompt = _cleanFragment(source.hair_color_prompt) || _cleanFragment(colorObj && colorObj.prompt_fragment);
+    const facePrompt = _cleanFragment(source.face_shape_prompt) || _cleanFragment(faceObj && faceObj.prompt_fragment);
+    const skinPrompt = _cleanFragment(source.complexion_prompt) || _cleanFragment(skinObj && skinObj.prompt_fragment);
+    const eyePrompt = _cleanFragment(source.eye_type_prompt) || _cleanFragment(eyeObj && eyeObj.prompt_fragment);
+    const detailPrompt = _cleanFragment(source.facial_detail_prompt) || _cleanFragment(detailObj && detailObj.prompt_fragment);
+    const exprPrompt = _cleanFragment(source.expression_prompt) || _cleanFragment(exprObj && exprObj.prompt_fragment);
+
+    const hairName = source.hairstyle_name || (hairObj ? hairObj.name : 'Hairstyle');
+    const colorName = source.hair_color_name || (colorObj ? colorObj.name : '');
+    const faceName = source.face_shape_name || (faceObj ? faceObj.name : '');
+    const skinName = source.complexion_name || (skinObj ? skinObj.name : '');
+    const eyeName = source.eye_type_name || (eyeObj ? eyeObj.name : '');
+    const detailName = source.facial_detail_name || (detailObj ? detailObj.name : '');
+    const exprName = source.expression_name || (exprObj ? exprObj.name : '');
+
+    let summary = String(source.summary || '').trim();
+    if (!summary) {
+      const hairPart = isHijab
+        ? `🧕 ${_shortTraitLabel(hairName)}`
+        : `💇 ${_shortTraitLabel(hairName)} (${_shortTraitLabel(colorName)})`;
+      summary = `${hairPart} | ${_shortTraitLabel(faceName)} | ${_shortTraitLabel(skinName)} | ${_shortTraitLabel(eyeName)} | ${_shortTraitLabel(detailName)} | ${_shortTraitLabel(exprName)}`;
+    }
+
+    return {
+      hairstyle_id: source.hairstyle_id || (hairObj ? hairObj.id : ''),
+      hairstyle_name: hairName,
+      hairstyle_prompt: hairPrompt,
+      is_hijab: isHijab,
+      hair_color_id: source.hair_color_id || (colorObj ? colorObj.id : ''),
+      hair_color_name: colorName,
+      hair_color_prompt: colorPrompt,
+      face_shape_id: source.face_shape_id || (faceObj ? faceObj.id : ''),
+      face_shape_name: faceName,
+      face_shape_prompt: facePrompt,
+      complexion_id: source.complexion_id || source.skin_complexion_id || (skinObj ? skinObj.id : ''),
+      complexion_name: skinName,
+      complexion_prompt: skinPrompt,
+      eye_type_id: source.eye_type_id || (eyeObj ? eyeObj.id : ''),
+      eye_type_name: eyeName,
+      eye_type_prompt: eyePrompt,
+      facial_detail_id: source.facial_detail_id || (detailObj ? detailObj.id : ''),
+      facial_detail_name: detailName,
+      facial_detail_prompt: detailPrompt,
+      expression_id: source.expression_id || (exprObj ? exprObj.id : ''),
+      expression_name: exprName,
+      expression_prompt: exprPrompt,
+      summary,
+    };
+  }
+
+  function isHijabActive(refItem, customTraits, customHairTrait, traitsData) {
+    const activeTraits = resolveActiveCharacterTraits(refItem, customTraits, traitsData);
+    if (activeTraits) return Boolean(activeTraits.is_hijab);
+    if (customHairTrait && /\bhijab\b/i.test(String(customHairTrait))) return true;
+    return false;
+  }
+
+  function resolveAlunaPhysicalPrompt(refItem, customHairTrait, concise, presets, customTraits, traitsData) {
+    const activeTraits = resolveActiveCharacterTraits(refItem, customTraits, traitsData);
+    if (activeTraits) {
+      // Aturan Bisnis Hijab & 7 Trait:
+      // Demografi & proporsi tubuh kanon terkunci, sementara seluruh 7 trait eksplorasi
+      // (kulit, wajah, detail, mata, ekspresi, dan rambut/hijab) diterapkan penuh.
+      // Saat hijab aktif, warna rambut diabaikan dan diganti instruksi Headwear & Hijab.
+      const lockedDemo = (traitsData && traitsData.locked_demographics) || '23-year-old Sundanese-Indonesian woman named Aluna Arundati Buana (Teh Luna), mojang Priangan';
+      const lockedFigure = (traitsData && traitsData.locked_figure_proportions) || '162 cm / 50 kg, slender graceful natural hourglass figure with a flattering tapered waistline, poised posture';
+      const lockedConcise = (traitsData && traitsData.locked_figure_concise) || '23-year-old Sundanese woman Aluna Arundati Buana (Teh Luna), 162cm/50kg, slender natural hourglass figure';
+
+      const hairSentence = activeTraits.is_hijab
+        ? `Headwear & Hijab: ${activeTraits.hairstyle_prompt}, with hair, ears, and neck completely concealed underneath.`
+        : `Hair: ${`${activeTraits.hair_color_prompt} ${activeTraits.hairstyle_prompt}`.trim()}.`;
+
+      if (concise) {
+        return `${lockedConcise}. ${activeTraits.complexion_prompt}. ${activeTraits.face_shape_prompt}, ${activeTraits.facial_detail_prompt}, ${activeTraits.eye_type_prompt}. Expression: ${activeTraits.expression_prompt}. ${hairSentence}`;
+      }
+      return `${lockedDemo}, ${lockedFigure}. Skin & Complexion: ${activeTraits.complexion_prompt}. Facial Structure & Features: ${activeTraits.face_shape_prompt}, ${activeTraits.facial_detail_prompt}. Eyes & Gaze: ${activeTraits.eye_type_prompt}. Expression & Mouth: ${activeTraits.expression_prompt}. ${hairSentence}`;
+    }
+
     const baseline = concise ? presets.aluna_physical_concise : presets.aluna_baseline_physical;
     const canonicalHair = concise ? presets.canonical_hair_concise : presets.canonical_hair_baseline;
 
@@ -65,8 +188,17 @@
       return baseline;
     }
 
-    let cleanHair = customHairTrait.trim().replace(/\.+$/, '');
+    const cleanHair = customHairTrait.trim().replace(/\.+$/, '');
+    const isHijabLegacy = /\bhijab\b/i.test(cleanHair);
     let hairSentence = '';
+
+    if (isHijabLegacy) {
+      hairSentence = `Headwear & Hijab: ${cleanHair}, with hair, ears, and neck completely concealed underneath.`;
+      if (baseline.includes(canonicalHair)) {
+        return baseline.replace(canonicalHair, hairSentence);
+      }
+      return `${baseline} ${hairSentence}`;
+    }
 
     if (concise) {
       hairSentence = (cleanHair.charAt(0).toUpperCase() + cleanHair.slice(1)) + '.';
@@ -292,8 +424,17 @@
       // 2. Scene Environment & Lighting
       const sceneSection = `Scene & Setting: ${sceneTextMain}`;
 
-      // 3. Character & Pose (with dynamic trait binding if custom hairstyle provided)
-      const alunaPhysical = resolveAlunaPhysicalPrompt(selectedRef, config.custom_hair_trait || '', false, this.presets);
+      // 3. Character & Pose (with full 7-trait + hijab dynamic binding)
+      const activeTraits = resolveActiveCharacterTraits(selectedRef, config.custom_character_traits, this.traits);
+      const hijabActive = isHijabActive(selectedRef, config.custom_character_traits, config.custom_hair_trait, this.traits);
+      const alunaPhysical = resolveAlunaPhysicalPrompt(
+        selectedRef,
+        config.custom_hair_trait || '',
+        false,
+        this.presets,
+        config.custom_character_traits,
+        this.traits
+      );
       const characterSection = `Character & Pose: ${alunaPhysical} ${posePrompt}`;
 
       // 4. Attire & Optional Accessories
@@ -347,7 +488,14 @@
         const sdxlStyleStr = (selectedStyle.extra && selectedStyle.extra.sdxl) ? selectedStyle.extra.sdxl : `official art, ${this.presets.art_style_concise}`;
         const sdxlHeader = `masterpiece, best quality, ultra-detailed 8k, ${sdxlStyleStr}. ${angle.prompt_text || ''}`;
         const sdxlScene = `Setting: ${sceneTextSdxl}`;
-        const alunaPhysicalConcise = resolveAlunaPhysicalPrompt(selectedRef, config.custom_hair_trait || '', true, this.presets);
+        const alunaPhysicalConcise = resolveAlunaPhysicalPrompt(
+          selectedRef,
+          config.custom_hair_trait || '',
+          true,
+          this.presets,
+          config.custom_character_traits,
+          this.traits
+        );
         const sdxlCharacter = `Character: ${alunaPhysicalConcise} ${posePrompt}`;
         let sdxlAttire = `Attire: ${outfitPrompt}`;
         if (config.include_clan_regalia) {
@@ -366,6 +514,11 @@
           negativePrompt = `${this.presets.negative_prompt_default}, pregnant Aluna, chubby Aluna, hunched woman, wrinkled woman, wrinkled skin on Aluna, age spots on female subject, visible man face, man face reveal, extra arms, extra hands, fused fingers, three hands, extra legs, fused legs, mutated limbs`;
         } else {
           negativePrompt = this.presets.negative_prompt_default;
+        }
+
+        // Aturan Bisnis Hijab (SDXL/Flux): cegah rambut, poni, atau leher terbuka muncul saat hijab aktif.
+        if (hijabActive) {
+          negativePrompt = `${negativePrompt}, ${HIJAB_NEGATIVE_TOKENS}`;
         }
 
         const negStyleExtra = (selectedStyle.extra && selectedStyle.extra.neg) ? selectedStyle.extra.neg.trim() : '';
@@ -393,7 +546,13 @@
 
         fullPrompt = `An ultra-detailed ${styleIntro} with an aspect ratio of ${arRatio}. \n\n${basePrompt}`;
         if (crefPath) {
-          fullPrompt += ` Maintain strict visual identity, hairstyle, and facial consistency with reference image: ${crefPath}.`;
+          if (hijabActive) {
+            fullPrompt += ` Maintain strict visual identity and facial consistency with reference image: ${crefPath}, while faithfully keeping the specified modest hijab headwear concealing all hair, ears, and neck.`;
+          } else if (activeTraits) {
+            fullPrompt += ` Maintain strict visual identity and facial consistency with reference image: ${crefPath}, while faithfully applying the specified custom hairstyle, facial details, eyes, complexion, and expression.`;
+          } else {
+            fullPrompt += ` Maintain strict visual identity, hairstyle, and facial consistency with reference image: ${crefPath}.`;
+          }
         }
         negativePrompt = null;
       }
@@ -401,6 +560,8 @@
       const metadata = {
         aspect_ratio: ar.name || '',
         art_style: selectedStyle.name || '',
+        character_profile: activeTraits ? activeTraits.summary : 'Kanon Aluna (Default)',
+        is_hijab: hijabActive ? 'Ya (Hijab Aktif)' : 'Tidak',
         image_reference: crefPath ? crefPath : 'None',
         cw_weight: String(config.cw_weight || 80),
         outfit: outfitName,
@@ -719,9 +880,41 @@
       // Lighting & backdrop
       parts.push(`soft neutral studio portrait lighting with clean warm highlights, plain studio backdrop`);
 
+      const traitsPayload = resolveActiveCharacterTraits(null, {
+        hairstyle_id: hairstyle ? hairstyle.id : '',
+        hairstyle_name: hairstyle ? hairstyle.name : '',
+        hairstyle_prompt: hairStyleText,
+        is_hijab: Boolean(isHijab),
+        hair_color_id: hairColor ? hairColor.id : '',
+        hair_color_name: hairColor ? hairColor.name : '',
+        hair_color_prompt: colorText,
+        face_shape_id: faceShape ? faceShape.id : '',
+        face_shape_name: faceShape ? faceShape.name : '',
+        face_shape_prompt: faceText,
+        complexion_id: complexion ? complexion.id : '',
+        complexion_name: complexion ? complexion.name : '',
+        complexion_prompt: compText,
+        eye_type_id: eyeType ? eyeType.id : '',
+        eye_type_name: eyeType ? eyeType.name : '',
+        eye_type_prompt: eyeText,
+        facial_detail_id: facialDetail ? facialDetail.id : '',
+        facial_detail_name: facialDetail ? facialDetail.name : '',
+        facial_detail_prompt: (facialDetail && facialDetail.prompt_fragment) || (this.traits.facial_details && this.traits.facial_details[0] ? this.traits.facial_details[0].prompt_fragment : ''),
+        expression_id: expression ? expression.id : '',
+        expression_name: expression ? expression.name : '',
+        expression_prompt: exprText,
+      }, this.traits);
+      if (traitsPayload) {
+        traitsPayload.art_style_id = artStyle ? artStyle.id : (t.art_style_id || 'style_semi_realistic_ln');
+        traitsPayload.art_style_name = artStyle ? artStyle.name : '';
+      }
+
       return {
         promptText: parts.join(', '),
         hairstylePrompt: isHijab ? hairstyle.prompt_fragment : (hairstyle ? `${colorText} ${hairStyleText}` : ''),
+        traitsPayload,
+        isHijab: Boolean(isHijab),
+        artStyleId: artStyle ? artStyle.id : (t.art_style_id || 'style_semi_realistic_ln'),
       };
     }
 
@@ -767,14 +960,18 @@
         resolved.selectedRef,
         cfg.custom_hair_trait || '',
         true,
-        this.presets
+        this.presets,
+        cfg.custom_character_traits,
+        this.traits
       );
       const physicalClean = sanitizeVisualFragment(physicalRaw);
       let hairPhrase = 'wavy black hair in high bun with wooden hairpin';
       const sentences = physicalClean.split(/\.\s+/).map((s) => s.trim()).filter(Boolean);
-      const hairSentence = sentences.find((s) => /\b(hair|bun|braid|hijab|chignon|ponytail)\b/i.test(s));
+      const hairSentence = sentences.find((s) => /\b(hijab|headwear|hair|bun|braid|chignon|ponytail)\b/i.test(s));
       if (hairSentence) {
         hairPhrase = hairSentence
+          .replace(/^Headwear\s*&\s*Hijab:\s*/i, '')
+          .replace(/^Hair:\s*/i, '')
           .replace(/^Her\s+/i, '')
           .replace(/\bGlossy wavy black hair\b/i, 'wavy black hair')
           .replace(/\bsecured with a carved rustic dark acacia wulung\b/gi, 'with')
@@ -1045,6 +1242,8 @@
   return {
     PromptGenerator,
     resolveAlunaPhysicalPrompt,
+    resolveActiveCharacterTraits,
+    isHijabActive,
     PREVIEW_DIMENSIONS,
     getPreviewDimensions,
     compactPromptForWebImage,
