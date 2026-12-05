@@ -648,29 +648,46 @@
 
       <!-- Pusaka & Aksesori Kanon -->
       <div style="margin-top:16px;">
-        <div class="form-label" style="margin-bottom:8px;">🔮 Pusaka Klan Arcana &amp; Aksesori:</div>
+        <div class="form-label" style="margin-bottom:8px;">🔮 Pusaka Klan Arcana &amp; Aksesori (Opsi Per-Item):</div>
         <div class="checkbox-grid">
-          <label class="checkbox-label">
+          <label class="checkbox-label" style="font-weight:600;">
             <input type="checkbox" id="check-trait-regalia" checked>
-            <span>Sertakan 4 Pusaka Klan Arcana (Tusuk Rambut Akasia, Gelang Tridatu, Cincin Perak, Anklet)</span>
+            <span>Sertakan Semua 4 Pusaka Klan Arcana (Master Toggle)</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="check-trait-acacia-hairpin" checked>
+            <span>Tusuk Rambut Akasia Wulung / Bros Pin Hijab</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="check-trait-tridatu" checked>
+            <span>Gelang Benang Tridatu (Pergelangan Tangan Kiri)</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="check-trait-silver-ring" checked>
+            <span>Cincin Perak Eterik Polos (Kelingking Kiri)</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="check-trait-silent-anklet" checked>
+            <span>The Silent Anklet (Mata Kaki Kanan)</span>
           </label>
         </div>
       </div>
 
-      <!-- Mode Output: Single vs Multi-Shot Individual Asset Pack -->
+      <!-- Mode Output: Single vs Multi-Shot Asset Pack vs Hairstyle Matrix -->
       <div class="form-row two-col" style="margin-top:16px;">
         <div class="form-group">
           <label class="form-label" for="select-trait-output-mode">11. Mode Output Prompt</label>
           <select id="select-trait-output-mode">
             <option value="single">Single Prompt / Sheet (Standar)</option>
             <option value="multi_shot_pack">Multi-Shot Asset Pack (20 Gambar Terpisah: #00FF00 &amp; Zero-Text)</option>
+            <option value="hairstyle_matrix">Matrix Semua Gaya Rambut &amp; Hijab — Half-Body 4 Sudut (Tanpa Master Ref)</option>
           </select>
         </div>
         <div class="form-group" id="group-trait-pack-engine" style="display:none;">
-          <label class="form-label" for="select-trait-pack-engine">Target Engine Multi-Shot Pack</label>
+          <label class="form-label" for="select-trait-pack-engine" id="label-trait-pack-engine">Target Engine Output Batch</label>
           <select id="select-trait-pack-engine">
-            <option value="google_flow">Google Flow (Ingredients Reference / Imagen 4)</option>
-            <option value="midjourney">Midjourney v6 / v7 (--cref, --ar)</option>
+            <option value="google_flow">Google Flow (Imagen 4 / Natural Prompt)</option>
+            <option value="midjourney">Midjourney v6 / v7 (--ar, --stylize)</option>
             <option value="sdxl_flux">Stable Diffusion / SDXL / Flux (Prompt + Negative)</option>
             <option value="natural_api">Natural Language API (Gemini / Imagen 3)</option>
           </select>
@@ -730,6 +747,58 @@
         </div>
       </div>
 
+      <!-- Hairstyle & Hijab Matrix Controls (Half-Body 4 Angles, Strict No Master Reference) -->
+      <div id="trait-matrix-panel" style="display:none;margin-top:14px;padding:14px;border:1px solid rgba(52,211,153,0.45);border-radius:var(--radius-sm);background:rgba(15,23,42,0.55);">
+        <div class="form-label" style="color:#6ee7b7;margin-bottom:8px;">💇‍♀️🧕 Matrix Semua Gaya Rambut &amp; Hijab — Pose Setengah Badan 4 Sudut (Tanpa Master Reference)</div>
+        <div id="trait-matrix-status" style="font-size:12.5px;color:#e2e8f0;margin-bottom:12px;line-height:1.5;padding:10px;border-radius:6px;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.3);"></div>
+
+        <div class="form-row two-col" style="margin-bottom:12px;">
+          <div class="form-group">
+            <label class="form-label" for="select-matrix-scope">Cakupan Gaya Rambut &amp; Hijab</label>
+            <select id="select-matrix-scope">
+              <option value="all">Semua Gaya (24 Gaya: 18 Non-Hijab + 6 Hijab)</option>
+              <option value="non_hijab">Hanya Non-Hijab (18 Gaya)</option>
+              <option value="hijab">Hanya Hijab (6 Gaya)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="select-matrix-backdrop">🎨 Pilihan Backdrop Studio</label>
+            <select id="select-matrix-backdrop"></select>
+          </div>
+        </div>
+
+        <div class="form-label" style="margin-bottom:6px;">📐 Sudut Pose Setengah Badan (Half-Body 2:3):</div>
+        <div class="checkbox-grid" style="margin-bottom:12px;">
+          <label class="checkbox-label">
+            <input type="checkbox" id="check-matrix-front" checked>
+            <span>Tampak Depan (Front)</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="check-matrix-3q" checked>
+            <span>Agak Menyamping (3/4 View)</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="check-matrix-side" checked>
+            <span>Side Profile (Samping 90°)</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="check-matrix-back" checked>
+            <span>Tampak Belakang (Back 180°)</span>
+          </label>
+        </div>
+
+        <div class="form-row two-col">
+          <div class="form-group">
+            <label class="form-label" for="select-matrix-hijab-attire">🧕 Busana Fallback Khusus Hijab <span class="note">(Jika Slot 8 Non-Modest)</span></label>
+            <select id="select-matrix-hijab-attire"></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="input-matrix-seed">🌱 Fixed Seed Opsional <span class="note">(Angka, untuk Midjourney --seed)</span></label>
+            <input type="text" id="input-matrix-seed" placeholder="Opsional: misal 4242">
+          </div>
+        </div>
+      </div>
+
       <!-- Preview Trait Prompt (Single Mode) -->
       <div id="trait-single-preview-box" style="background:#060911;border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px;margin-top:16px;">
         <div class="form-label" style="color:var(--gold);">Prompt Potret Acuan Karakter</div>
@@ -746,6 +815,36 @@
           </div>
         </div>
         <div id="trait-pack-items-container" style="display:flex;flex-direction:column;gap:12px;"></div>
+      </div>
+
+      <!-- Preview Hairstyle & Hijab Matrix Results (Hairstyle Matrix Mode) -->
+      <div id="trait-matrix-results-box" style="display:none;margin-top:16px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+          <div id="trait-matrix-results-title" class="form-label" style="color:#6ee7b7;margin:0;">Daftar Prompt Matrix Gaya Rambut &amp; Hijab (96 prompt — Tanpa Master Ref)</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button id="btn-copy-all-matrix" class="btn btn-outline btn-sm">📋 Salin Bundle Markdown</button>
+            <button id="btn-download-matrix-md" class="btn btn-primary btn-sm">📥 Unduh Matrix (.md)</button>
+          </div>
+        </div>
+        <div class="form-row two-col" style="margin-bottom:12px;">
+          <div class="form-group">
+            <label class="form-label" for="select-matrix-filter-hair">Filter Tampilan Gaya Rambut / Hijab</label>
+            <select id="select-matrix-filter-hair">
+              <option value="all">📋 Semua Gaya Rambut &amp; Hijab</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="select-matrix-filter-angle">Filter Tampilan Sudut Pose</label>
+            <select id="select-matrix-filter-angle">
+              <option value="all">📐 Semua Sudut Aktif</option>
+              <option value="front">Tampak Depan (Front)</option>
+              <option value="three_quarter">Agak Menyamping (3/4 View)</option>
+              <option value="side_profile">Side Profile (Samping 90°)</option>
+              <option value="back">Tampak Belakang (Back 180°)</option>
+            </select>
+          </div>
+        </div>
+        <div id="trait-matrix-items-container" style="display:flex;flex-direction:column;gap:12px;"></div>
       </div>
 
       <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">

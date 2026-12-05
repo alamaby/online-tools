@@ -72,6 +72,10 @@
     neutral_attire_id: 'attire_fitted_ivory_mockneck',
     shot_type_id: 'shot_turnaround_4views',
     include_clan_regalia: true,
+    include_acacia_hairpin: true,
+    include_tridatu: true,
+    include_silver_ring: true,
+    include_silent_anklet: true,
   };
 
   // Multi-Shot Individual Asset Pack State (20 Shots + Close-Up Anchor Gate + Google Flow)
@@ -89,6 +93,21 @@
     anchor_confirmed: false,
     anchor_trait_signature: null,
     last_pack: null,
+  };
+
+  // Hairstyle & Hijab Matrix State (Half-Body 4 Angles, Pure T2I Without Master Reference)
+  const traitMatrixState = {
+    scope: 'all',
+    include_front: true,
+    include_three_quarter: true,
+    include_side_profile: true,
+    include_back: true,
+    backdrop_id: 'backdrop_neutral_studio',
+    hijab_fallback_attire_id: 'attire_modest_ivory_longsleeve_mockneck',
+    seed: '',
+    filter_hairstyle_id: 'all',
+    filter_angle_id: 'all',
+    last_matrix_pack: null,
   };
 
   // Bulk Results Storage
@@ -818,9 +837,30 @@
     if ($('check-trait-regalia')) {
       traitsState.include_clan_regalia = $('check-trait-regalia').checked;
     }
+    if ($('check-trait-acacia-hairpin')) {
+      traitsState.include_acacia_hairpin = $('check-trait-acacia-hairpin').checked;
+    }
+    if ($('check-trait-tridatu')) {
+      traitsState.include_tridatu = $('check-trait-tridatu').checked;
+    }
+    if ($('check-trait-silver-ring')) {
+      traitsState.include_silver_ring = $('check-trait-silver-ring').checked;
+    }
+    if ($('check-trait-silent-anklet')) {
+      traitsState.include_silent_anklet = $('check-trait-silent-anklet').checked;
+    }
     if ($('select-pack-prop') && Array.isArray(traits.pack_prop_presets)) {
       populateSelect($('select-pack-prop'), traits.pack_prop_presets, traitPackState.prop_id);
       traitPackState.prop_id = $('select-pack-prop').value;
+    }
+    if ($('select-matrix-backdrop') && Array.isArray(traits.hairstyle_matrix_backdrops)) {
+      populateSelect($('select-matrix-backdrop'), traits.hairstyle_matrix_backdrops, traitMatrixState.backdrop_id);
+      traitMatrixState.backdrop_id = $('select-matrix-backdrop').value;
+    }
+    if ($('select-matrix-hijab-attire') && Array.isArray(traits.neutral_attires)) {
+      const modestAttires = traits.neutral_attires.filter(a => a.extra && a.extra.modest_compatible);
+      populateSelect($('select-matrix-hijab-attire'), modestAttires, traitMatrixState.hijab_fallback_attire_id);
+      traitMatrixState.hijab_fallback_attire_id = $('select-matrix-hijab-attire').value;
     }
 
     // 12. Bulk Vibe & Fitting Categories
@@ -1201,20 +1241,34 @@
   }
 
   function updateTraitPromptPreview() {
-    const isPackMode = traitPackState.output_mode === 'multi_shot_pack';
-    if ($('group-trait-pack-engine')) $('group-trait-pack-engine').style.display = isPackMode ? 'block' : 'none';
+    const mode = traitPackState.output_mode;
+    const isPackMode = mode === 'multi_shot_pack';
+    const isMatrixMode = mode === 'hairstyle_matrix';
+    const isBatchMode = isPackMode || isMatrixMode;
+
+    if ($('group-trait-pack-engine')) $('group-trait-pack-engine').style.display = isBatchMode ? 'block' : 'none';
     if ($('trait-pack-panel')) $('trait-pack-panel').style.display = isPackMode ? 'block' : 'none';
-    if ($('trait-single-preview-box')) $('trait-single-preview-box').style.display = isPackMode ? 'none' : 'block';
+    if ($('trait-matrix-panel')) $('trait-matrix-panel').style.display = isMatrixMode ? 'block' : 'none';
+    if ($('trait-single-preview-box')) $('trait-single-preview-box').style.display = isBatchMode ? 'none' : 'block';
     if ($('trait-pack-results-box')) $('trait-pack-results-box').style.display = isPackMode ? 'block' : 'none';
+    if ($('trait-matrix-results-box')) $('trait-matrix-results-box').style.display = isMatrixMode ? 'block' : 'none';
 
     const res = generator.buildCharacterExplorationPrompt(traitsState);
     $('trait-prompt-preview').textContent = res.promptText;
 
-    if (!isPackMode) {
+    if (isMatrixMode) {
       traitPackState.last_pack = null;
+      renderHairstyleMatrixPreview();
       return;
     }
 
+    if (!isPackMode) {
+      traitPackState.last_pack = null;
+      traitMatrixState.last_matrix_pack = null;
+      return;
+    }
+
+    traitMatrixState.last_matrix_pack = null;
     const pack = generator.buildCharacterMultishotPack(traitsState, traitPackState);
     traitPackState.last_pack = pack;
 
@@ -1272,6 +1326,136 @@
       }
       container.appendChild(card);
     });
+  }
+
+  function renderHairstyleMatrixPreview() {
+    const mConfig = Object.assign({}, traitMatrixState, {
+      target_engine_id: traitPackState.target_engine_id,
+    });
+    const mPack = generator.buildHairstyleMatrixPack(traitsState, mConfig);
+    traitMatrixState.last_matrix_pack = mPack;
+
+    // Status Banner
+    const statusEl = $('trait-matrix-status');
+    if (statusEl) {
+      const seedTxt = mPack.seed ? ` | Seed: <code>${escapeHtml(mPack.seed)}</code>` : '';
+      const attireBanner = mPack.modest_fallback_applied
+        ? `<div style="color:#fde68a;margin-top:4px;">🧕 <strong>Auto-Fallback Busana Hijab Aktif:</strong> Busana Slot 8 non-modest; khusus gaya Hijab memakai <code>${escapeHtml(mPack.hijab_fallback_attire_name)}</code>.</div>`
+        : `<div style="color:#86efac;margin-top:4px;">✅ <strong>Busana Seragam:</strong> Seluruh gaya rambut &amp; hijab memakai busana yang sama (<code>${escapeHtml(mPack.base_attire_name)}</code>).</div>`;
+      statusEl.innerHTML = `<strong style="color:#6ee7b7;">✅ Standalone Text-to-Image (Tanpa Master Reference):</strong> ${mPack.total_shots} prompt siap pakai (${mPack.total_hairstyles} gaya &times; ${mPack.total_angles} sudut Half-Body 2:3 — Engine: <strong>${escapeHtml(mPack.engine.toUpperCase())}</strong>${seedTxt})${attireBanner}`;
+    }
+
+    // Sync filter hairstyle dropdown preserving current selection if still valid
+    const filterHairEl = $('select-matrix-filter-hair');
+    if (filterHairEl) {
+      const prevVal = traitMatrixState.filter_hairstyle_id || 'all';
+      filterHairEl.innerHTML = '';
+      const allOpt = document.createElement('option');
+      allOpt.value = 'all';
+      allOpt.textContent = `📋 Semua Gaya (${mPack.total_hairstyles} Gaya — ${mPack.total_shots} Prompt)`;
+      filterHairEl.appendChild(allOpt);
+      mPack.hairstyle_groups.forEach(g => {
+        const opt = document.createElement('option');
+        opt.value = g.hairstyle_id;
+        opt.textContent = `${g.is_hijab ? '🧕' : '💇'} ${g.hairstyle_name} (${g.shot_count} sudut)`;
+        filterHairEl.appendChild(opt);
+      });
+      const validIds = new Set(['all', ...mPack.hairstyle_groups.map(g => g.hairstyle_id)]);
+      traitMatrixState.filter_hairstyle_id = validIds.has(prevVal) ? prevVal : 'all';
+      filterHairEl.value = traitMatrixState.filter_hairstyle_id;
+    }
+
+    const activeHairFilter = traitMatrixState.filter_hairstyle_id || 'all';
+    const activeAngleFilter = traitMatrixState.filter_angle_id || 'all';
+
+    const visibleItems = mPack.items.filter(it => {
+      if (activeHairFilter !== 'all' && it.hairstyle_id !== activeHairFilter) return false;
+      if (activeAngleFilter !== 'all' && it.angle_id !== activeAngleFilter) return false;
+      return true;
+    });
+
+    if ($('trait-matrix-results-title')) {
+      $('trait-matrix-results-title').textContent = `Daftar Prompt Matrix Gaya Rambut & Hijab (Menampilkan ${visibleItems.length}/${mPack.total_shots} prompt | Half-Body 2:3 | Tanpa Master Ref)`;
+    }
+
+    const container = $('trait-matrix-items-container');
+    if (!container) return;
+    container.innerHTML = '';
+
+    // Group visible items by hairstyle for clean, navigable UI
+    const groupedMap = new Map();
+    visibleItems.forEach((item) => {
+      if (!groupedMap.has(item.hairstyle_id)) {
+        groupedMap.set(item.hairstyle_id, {
+          hairstyle_id: item.hairstyle_id,
+          hairstyle_name: item.hairstyle_name,
+          is_hijab: item.is_hijab,
+          attire_name: item.attire_name,
+          used_modest_fallback: item.used_modest_fallback,
+          shots: [],
+        });
+      }
+      groupedMap.get(item.hairstyle_id).shots.push(item);
+    });
+
+    groupedMap.forEach((grp) => {
+      const details = document.createElement('details');
+      details.open = (activeHairFilter !== 'all' || groupedMap.size <= 3);
+      details.style.cssText = 'border:1px solid var(--border);border-radius:var(--radius-sm);background:rgba(15,23,42,0.5);padding:10px 12px;';
+
+      const icon = grp.is_hijab ? '🧕' : '💇';
+      const fallbackBadge = grp.used_modest_fallback
+        ? ' <span style="font-size:11px;color:#fde68a;background:rgba(250,204,21,0.12);padding:2px 6px;border-radius:4px;margin-left:6px;">Modest Fallback</span>'
+        : '';
+
+      const summary = document.createElement('summary');
+      summary.style.cssText = 'cursor:pointer;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;list-style:none;font-weight:600;color:#f1f5f9;';
+      summary.innerHTML = `
+        <span>${icon} ${escapeHtml(grp.hairstyle_name)} <span style="font-size:12px;color:var(--text-muted);font-weight:400;">(${grp.shots.length} sudut)</span>${fallbackBadge}</span>
+        <button type="button" class="btn btn-outline btn-sm btn-copy-matrix-group" data-hair-id="${escapeHtml(grp.hairstyle_id)}">📋 Salin ${grp.shots.length} Sudut (.md)</button>
+      `;
+      details.appendChild(summary);
+
+      const shotsWrap = document.createElement('div');
+      shotsWrap.style.cssText = 'display:flex;flex-direction:column;gap:10px;margin-top:10px;';
+
+      grp.shots.forEach((item) => {
+        const card = document.createElement('div');
+        card.className = 'bulk-item-card';
+        const ord = String(item.order).padStart(2, '0');
+        const tot = String(mPack.total_shots).padStart(2, '0');
+        const negHtml = item.negative_prompt
+          ? `<div style="margin-top:8px;font-size:11.5px;color:#fca5a5;"><strong>Negative Prompt:</strong></div><div class="bulk-pre" style="margin-top:4px;color:#fecaca;">${escapeHtml(item.negative_prompt)}</div>`
+          : '';
+        card.innerHTML = `
+          <div class="bulk-header">
+            <span><strong>[${ord}/${tot}] ${escapeHtml(item.filename)}</strong> &bull; ${escapeHtml(item.angle_label)} (${escapeHtml(item.aspect_ratio)})</span>
+            <button type="button" class="btn btn-outline btn-sm btn-copy-matrix-shot" data-shot-id="${escapeHtml(item.id)}">📋 Salin Prompt</button>
+          </div>
+          <div style="font-size:11.5px;color:#94a3b8;margin-bottom:6px;">👗 ${escapeHtml(item.attire_name)} &bull; 🚫 Tanpa Master Reference</div>
+          <div class="bulk-pre">${escapeHtml(item.prompt_text)}</div>
+          ${negHtml}
+        `;
+        shotsWrap.appendChild(card);
+      });
+
+      details.appendChild(shotsWrap);
+      container.appendChild(details);
+    });
+  }
+
+  function downloadHairstyleMatrixMarkdown() {
+    const mConfig = Object.assign({}, traitMatrixState, {
+      target_engine_id: traitPackState.target_engine_id,
+    });
+    const mPack = traitMatrixState.last_matrix_pack || generator.buildHairstyleMatrixPack(traitsState, mConfig);
+    const activeHairFilter = traitMatrixState.filter_hairstyle_id || 'all';
+    const md = generator.formatHairstyleMatrixMarkdown(mPack, activeHairFilter);
+    const now = new Date();
+    const pad = (n) => String(n).padStart(2, '0');
+    const timestamp = `${now.getFullYear()}${pad(now.getMonth() + 1)}${pad(now.getDate())}_${pad(now.getHours())}${pad(now.getMinutes())}${pad(now.getSeconds())}`;
+    const suffix = activeHairFilter === 'all' ? mPack.scope : activeHairFilter;
+    downloadMarkdown(`hairstyle_matrix_${suffix}_${timestamp}.md`, md);
   }
 
   function downloadCharacterPackMarkdown() {
@@ -2008,12 +2192,34 @@
       });
     });
 
+    const regaliaSubControls = [
+      ['check-trait-acacia-hairpin', 'include_acacia_hairpin'],
+      ['check-trait-tridatu', 'include_tridatu'],
+      ['check-trait-silver-ring', 'include_silver_ring'],
+      ['check-trait-silent-anklet', 'include_silent_anklet'],
+    ];
     if ($('check-trait-regalia')) {
       $('check-trait-regalia').addEventListener('change', (e) => {
-        traitsState.include_clan_regalia = e.target.checked;
+        const checked = e.target.checked;
+        traitsState.include_clan_regalia = checked;
+        regaliaSubControls.forEach(([elId, key]) => {
+          traitsState[key] = checked;
+          if ($(elId)) $(elId).checked = checked;
+        });
         updateTraitPromptPreview();
       });
     }
+    regaliaSubControls.forEach(([elId, key]) => {
+      if ($(elId)) {
+        $(elId).addEventListener('change', (e) => {
+          traitsState[key] = e.target.checked;
+          const anyOn = regaliaSubControls.some(([, k]) => Boolean(traitsState[k]));
+          traitsState.include_clan_regalia = anyOn;
+          if ($('check-trait-regalia')) $('check-trait-regalia').checked = anyOn;
+          updateTraitPromptPreview();
+        });
+      }
+    });
 
     $('btn-random-traits').addEventListener('click', () => {
       const pick = (arr) => arr && arr.length ? arr[Math.floor(Math.random() * arr.length)].id : '';
@@ -2076,6 +2282,12 @@
       if (traitPackState.output_mode === 'multi_shot_pack' && traitPackState.last_pack) {
         const md = generator.formatMultishotPackMarkdown(traitPackState.last_pack);
         copyTextToClipboard(md, 'Bundle Multi-Shot Pack disalin!');
+      } else if (traitPackState.output_mode === 'hairstyle_matrix' && traitMatrixState.last_matrix_pack) {
+        const md = generator.formatHairstyleMatrixMarkdown(
+          traitMatrixState.last_matrix_pack,
+          traitMatrixState.filter_hairstyle_id || 'all'
+        );
+        copyTextToClipboard(md, 'Bundle Matrix Gaya Rambut & Hijab disalin!');
       } else {
         copyTextToClipboard($('trait-prompt-preview').textContent, 'Prompt potret acuan disalin!');
       }
@@ -2083,6 +2295,8 @@
     $('btn-download-trait-md').addEventListener('click', () => {
       if (traitPackState.output_mode === 'multi_shot_pack') {
         downloadCharacterPackMarkdown();
+      } else if (traitPackState.output_mode === 'hairstyle_matrix') {
+        downloadHairstyleMatrixMarkdown();
       } else {
         downloadCharacterTraitMarkdown();
       }
@@ -2189,6 +2403,96 @@
         const item = traitPackState.last_pack.items[idx];
         if (item && !item.locked) {
           copyTextToClipboard(item.prompt_text, `📋 Shot [${String(item.order).padStart(2, '0')}] ${item.filename} disalin!`);
+        }
+      });
+    }
+
+    // Hairstyle & Hijab Matrix Events (Half-Body 4 Angles, Strict No Master Reference)
+    if ($('select-matrix-scope')) {
+      $('select-matrix-scope').addEventListener('change', (e) => {
+        traitMatrixState.scope = e.target.value;
+        traitMatrixState.filter_hairstyle_id = 'all';
+        updateTraitPromptPreview();
+      });
+    }
+    if ($('select-matrix-backdrop')) {
+      $('select-matrix-backdrop').addEventListener('change', (e) => {
+        traitMatrixState.backdrop_id = e.target.value;
+        updateTraitPromptPreview();
+      });
+    }
+    if ($('select-matrix-hijab-attire')) {
+      $('select-matrix-hijab-attire').addEventListener('change', (e) => {
+        traitMatrixState.hijab_fallback_attire_id = e.target.value;
+        updateTraitPromptPreview();
+      });
+    }
+    if ($('input-matrix-seed')) {
+      $('input-matrix-seed').addEventListener('input', (e) => {
+        traitMatrixState.seed = e.target.value;
+        updateTraitPromptPreview();
+      });
+    }
+    [
+      ['check-matrix-front', 'include_front'],
+      ['check-matrix-3q', 'include_three_quarter'],
+      ['check-matrix-side', 'include_side_profile'],
+      ['check-matrix-back', 'include_back'],
+    ].forEach(([elId, key]) => {
+      if ($(elId)) {
+        $(elId).addEventListener('change', (e) => {
+          traitMatrixState[key] = e.target.checked;
+          updateTraitPromptPreview();
+        });
+      }
+    });
+    if ($('select-matrix-filter-hair')) {
+      $('select-matrix-filter-hair').addEventListener('change', (e) => {
+        traitMatrixState.filter_hairstyle_id = e.target.value;
+        renderHairstyleMatrixPreview();
+      });
+    }
+    if ($('select-matrix-filter-angle')) {
+      $('select-matrix-filter-angle').addEventListener('change', (e) => {
+        traitMatrixState.filter_angle_id = e.target.value;
+        renderHairstyleMatrixPreview();
+      });
+    }
+    if ($('btn-copy-all-matrix')) {
+      $('btn-copy-all-matrix').addEventListener('click', () => {
+        if (traitMatrixState.last_matrix_pack) {
+          const md = generator.formatHairstyleMatrixMarkdown(
+            traitMatrixState.last_matrix_pack,
+            traitMatrixState.filter_hairstyle_id || 'all'
+          );
+          copyTextToClipboard(md, '📋 Bundle Matrix Gaya Rambut & Hijab berhasil disalin!');
+        }
+      });
+    }
+    if ($('btn-download-matrix-md')) {
+      $('btn-download-matrix-md').addEventListener('click', downloadHairstyleMatrixMarkdown);
+    }
+    if ($('trait-matrix-items-container')) {
+      $('trait-matrix-items-container').addEventListener('click', (e) => {
+        const groupBtn = e.target.closest('.btn-copy-matrix-group');
+        if (groupBtn && traitMatrixState.last_matrix_pack) {
+          e.preventDefault();
+          e.stopPropagation();
+          const hairId = groupBtn.getAttribute('data-hair-id');
+          const md = generator.formatHairstyleMatrixMarkdown(traitMatrixState.last_matrix_pack, hairId);
+          copyTextToClipboard(md, '📋 4 Sudut untuk gaya rambut terpilih disalin!');
+          return;
+        }
+        const shotBtn = e.target.closest('.btn-copy-matrix-shot');
+        if (shotBtn && traitMatrixState.last_matrix_pack) {
+          const shotId = shotBtn.getAttribute('data-shot-id');
+          const item = traitMatrixState.last_matrix_pack.items.find(it => it.id === shotId);
+          if (item) {
+            const text = item.negative_prompt
+              ? `${item.prompt_text}\n\n--- NEGATIVE PROMPT ---\n${item.negative_prompt}`
+              : item.prompt_text;
+            copyTextToClipboard(text, `📋 Prompt ${item.filename} (${item.angle_label}) disalin!`);
+          }
         }
       });
     }

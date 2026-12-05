@@ -805,6 +805,49 @@
       };
     }
 
+    _getEffectiveRegaliaFlags(traitsConfig) {
+      // Aturan Bisnis Pusaka Klan Per-Item:
+      // Jika master toggle include_clan_regalia === false, keempat pusaka otomatis nonaktif.
+      // Jika true (default), masing-masing item dapat dikontrol secara independen.
+      const t = traitsConfig || {};
+      if (t.include_clan_regalia === false) {
+        return {
+          acacia_hairpin: false,
+          tridatu: false,
+          silver_ring: false,
+          silent_anklet: false,
+        };
+      }
+      return {
+        acacia_hairpin: t.include_acacia_hairpin !== false,
+        tridatu: t.include_tridatu !== false,
+        silver_ring: t.include_silver_ring !== false,
+        silent_anklet: t.include_silent_anklet !== false,
+      };
+    }
+
+    _resolveHairstyleFragment(hair, includeAcaciaHairpin) {
+      if (!hair) return '';
+      if (includeAcaciaHairpin) return hair.prompt_fragment || '';
+      if (hair.extra && hair.extra.no_regalia) return hair.extra.no_regalia;
+      return hair.prompt_fragment || '';
+    }
+
+    _sanitizeBackFramingForRegalia(framing, includeAcaciaHairpin) {
+      if (includeAcaciaHairpin) return String(framing || '');
+      return String(framing || '')
+        .replace('back hair styling/hairpin placement', 'back hair styling and clean natural contour')
+        .replace('hairpin or braid detail', 'clean back hair contours or braid detail');
+    }
+
+    _buildRegaliaDetailsString(flags, includeAnklet = true) {
+      const items = [];
+      if (flags.tridatu) items.push('hand-braided red-white-black Tridatu cord bracelet on left wrist');
+      if (flags.silver_ring) items.push('minimalist plain 925 sterling silver band ring on slender left pinky finger');
+      if (includeAnklet && flags.silent_anklet) items.push('whisper-thin silver chain with a tiny kemuning leaf charm on right ankle');
+      return items.length ? `Regalia & Details: ${items.join(', ')}.` : '';
+    }
+
     buildCharacterExplorationPrompt(traitsConfig) {
       const t = traitsConfig || {};
       const hairstyle = (this.traits.hairstyles || []).find(x => x.id === t.hairstyle_id);
@@ -854,13 +897,18 @@
         parts.push(this.traits.facial_details[0].prompt_fragment);
       }
 
-      // Hair / Hijab
+      // Hair / Hijab (respecting per-item Acacia Hairpin / Brooch toggle)
+      const regaliaFlags = this._getEffectiveRegaliaFlags(t);
       const isHijab = hairstyle && hairstyle.extra && hairstyle.extra.is_hijab;
       const colorText = hairColor ? hairColor.prompt_fragment : (this.traits.hair_colors && this.traits.hair_colors[0] ? this.traits.hair_colors[0].prompt_fragment : 'glossy raven-black');
-      const hairStyleText = hairstyle ? hairstyle.prompt_fragment : (this.traits.hairstyles && this.traits.hairstyles[0] ? this.traits.hairstyles[0].prompt_fragment : 'hair styled in an elegant high barista bun');
+      const fallbackHair = (this.traits.hairstyles && this.traits.hairstyles[0]) || null;
+      const resolvedHairObj = hairstyle || fallbackHair;
+      const hairStyleText = resolvedHairObj
+        ? this._resolveHairstyleFragment(resolvedHairObj, regaliaFlags.acacia_hairpin)
+        : 'hair styled in an elegant high barista bun';
       let hairOrHijabPrompt = '';
       if (isHijab) {
-        hairOrHijabPrompt = `Headwear & Hijab: ${hairstyle.prompt_fragment}, with hair, ears, and neck completely concealed underneath`;
+        hairOrHijabPrompt = `Headwear & Hijab: ${hairStyleText}, with hair, ears, and neck completely concealed underneath`;
       } else {
         hairOrHijabPrompt = `Hair: ${colorText} ${hairStyleText}`;
       }
@@ -873,12 +921,16 @@
         parts.push(`Attire: ${this.traits.neutral_attires[0].prompt_fragment}`);
       }
 
-      // Regalia
-      if (t.include_clan_regalia !== false) {
-        if (!isHijab && this.presets.clan_regalia_accessories) {
-          parts.push(`Sacred Hairpin: 15cm carved rustic dark acacia wulung wooden hairpin (Pasak Pangeker Mana limiter)`);
-        }
-        parts.push(`Sacred Clan Regalia: hand-braided red-white-black Tridatu cord bracelet on left wrist, minimalist plain 925 sterling silver band ring on left pinky finger, and subtle silver kemuning leaf charm anklet on right ankle`);
+      // Regalia (per-item)
+      if (regaliaFlags.acacia_hairpin && !isHijab && this.presets.clan_regalia_accessories) {
+        parts.push(`Sacred Hairpin: 15cm carved rustic dark acacia wulung wooden hairpin (Pasak Pangeker Mana limiter)`);
+      }
+      const regaliaItems = [];
+      if (regaliaFlags.tridatu) regaliaItems.push('hand-braided red-white-black Tridatu cord bracelet on left wrist');
+      if (regaliaFlags.silver_ring) regaliaItems.push('minimalist plain 925 sterling silver band ring on left pinky finger');
+      if (regaliaFlags.silent_anklet) regaliaItems.push('subtle silver kemuning leaf charm anklet on right ankle');
+      if (regaliaItems.length) {
+        parts.push(`Sacred Clan Regalia: ${regaliaItems.join(', ')}`);
       }
 
       // Lighting & backdrop
@@ -915,7 +967,7 @@
 
       return {
         promptText: parts.join(', '),
-        hairstylePrompt: isHijab ? hairstyle.prompt_fragment : (hairstyle ? `${colorText} ${hairStyleText}` : ''),
+        hairstylePrompt: isHijab ? hairStyleText : (hairstyle ? `${colorText} ${hairStyleText}` : ''),
         traitsPayload,
         isHijab: Boolean(isHijab),
         artStyleId: artStyle ? artStyle.id : (t.art_style_id || 'style_semi_realistic_ln'),
@@ -936,6 +988,9 @@
       const detail = _findTraitById(this.traits.facial_details, t.facial_detail_id) || {};
       const expr = _findTraitById(this.traits.expressions, t.expression_id) || {};
       const hijab = Boolean(hair.extra && hair.extra.is_hijab);
+      const regaliaFlags = this._getEffectiveRegaliaFlags(t);
+      const includePin = regaliaFlags.acacia_hairpin;
+      let hairFrag = this._resolveHairstyleFragment(hair, includePin);
 
       const lockedDemo = this.traits.locked_demographics || '23-year-old Sundanese-Indonesian woman named Aluna Arundati Buana (Teh Luna), mojang Priangan';
       const lockedFigure = this.traits.locked_figure_proportions || '162 cm / 50 kg, slender graceful natural hourglass figure with a flattering tapered waistline, poised posture';
@@ -945,12 +1000,22 @@
       let hairDesc = '';
       if (hijab) {
         hairDesc = angleVisibility === 'back'
-          ? `Headwear & Hijab (Rear View): ${hair.prompt_fragment || ''}, viewed from behind with smooth modest fabric drapes completely concealing the back of her head, hair, ears, and nape`
-          : `Headwear & Hijab: ${hair.prompt_fragment || ''}, with hair, ears, and neck completely concealed underneath`;
+          ? `Headwear & Hijab (Rear View): ${hairFrag}, viewed from behind with smooth modest fabric drapes completely concealing the back of her head, hair, ears, and nape`
+          : `Headwear & Hijab: ${hairFrag}, with hair, ears, and neck completely concealed underneath`;
       } else {
+        if (includePin && angleVisibility === 'back' && hair.id === 'hair_unbound_prana_flow') {
+          // Pada tampak belakang 180°, sesuaikan detail tangan agar posisi tetap alami dilihat dari belakang.
+          hairFrag = hairFrag.replace(
+            'holding the dark acacia wulung hairpin in her right hand',
+            'with the carved dark acacia wulung hairpin held naturally in her right hand resting slightly at her side'
+          );
+        }
+        const rearTail = includePin
+          ? 'clearly displaying the back styling, hair texture, and hairpin/braid structure from behind'
+          : 'clearly displaying the clean back hair styling, natural hair texture, and uncluttered silhouette from behind';
         hairDesc = angleVisibility === 'back'
-          ? `Hair (Rear View): ${color.prompt_fragment || ''} ${hair.prompt_fragment || ''}, clearly displaying the back styling, hair texture, and hairpin/braid structure from behind`
-          : `Hair: ${color.prompt_fragment || ''} ${hair.prompt_fragment || ''}`;
+          ? `Hair (Rear View): ${color.prompt_fragment || ''} ${hairFrag}, ${rearTail}`
+          : `Hair: ${color.prompt_fragment || ''} ${hairFrag}`;
       }
 
       if (angleVisibility === 'back') {
@@ -1023,9 +1088,9 @@
       const chromaBackdrop = this.traits.chroma_green_backdrop || 'Backdrop & Lighting: Solid uniform flat pure chroma-key green screen background (#00FF00, pure RGB 0,255,0 green) seamlessly covering the entire background and ground plane with zero gradients, zero textures, zero furniture, and zero background clutter. Clean neutral even studio key lighting on the subject with crisp edge separation and strictly zero green color spill onto skin, hair, hijab, or attire. Strictly no text, no letters, no logos, no captions, and no watermarks anywhere in the image.';
 
       // Aturan Bisnis Zero-Text: nametag bertuliskan 'ALUNA' tidak disertakan di Multi-Shot Asset Pack.
-      const regaliaStr = t.include_clan_regalia !== false
-        ? 'Regalia & Details: hand-braided red-white-black Tridatu cord bracelet on left wrist, minimalist plain 925 sterling silver band ring on slender left pinky finger, whisper-thin silver chain with a tiny kemuning leaf charm on right ankle.'
-        : '';
+      const regaliaFlags = this._getEffectiveRegaliaFlags(t);
+      const noHairpinNeg = this.traits.no_hairpin_negative_tokens || 'wooden hairpin, hairpin, hair stick, kanzashi, hair ornament, hair brooch';
+      const regaliaStr = this._buildRegaliaDetailsString(regaliaFlags, true);
 
       const catalog = Array.isArray(this.traits.pack_shot_catalog) ? this.traits.pack_shot_catalog : [];
       const selectedSpecs = catalog.filter(spec => {
@@ -1043,7 +1108,10 @@
         const useDualBodyRef = !spec.is_master_anchor && Boolean(spec.needs_body_anchor) && Boolean(p.include_fullbody);
         const refFiles = spec.is_master_anchor ? [] : (useDualBodyRef ? [effectiveAnchor, bodyAnchorFile] : [effectiveAnchor]);
 
-        const framing = String(spec.framing_prompt || '').replace('{prop_desc}', propFrag);
+        const framing = this._sanitizeBackFramingForRegalia(
+          String(spec.framing_prompt || '').replace('{prop_desc}', propFrag),
+          regaliaFlags.acacia_hairpin
+        );
         const charInfo = this._buildAngleAwareCharacterBlock(t, spec.angle_visibility, engine === 'sdxl_flux');
         const charBlock = charInfo.text;
         const hijabFlag = charInfo.isHijab;
@@ -1111,6 +1179,7 @@
 
           negPrompt = `${this.presets.negative_prompt_default || ''}, ${singleNegGuard}, western features, heavy makeup, tan skin, sunburn, dark skin, distorted fingers, bad hands, cluttered background`;
           if (hijabFlag) negPrompt = `${negPrompt}, ${HIJAB_NEGATIVE_TOKENS}`;
+          if (!regaliaFlags.acacia_hairpin) negPrompt = `${negPrompt}, ${noHairpinNeg}`;
           const negExtra = (artStyle.extra && artStyle.extra.neg) ? artStyle.extra.neg.trim() : '';
           if (negExtra) negPrompt = `${negPrompt}, ${negExtra}`;
         } else if (engine === 'midjourney') {
@@ -1231,6 +1300,334 @@
         }
         lines.push('---', '');
       }
+      return lines.join('\n');
+    }
+
+    _resolveMatrixAttire(selectedAttireId, hijabFlag, fallbackAttireId) {
+      // Aturan Bisnis Kompatibilitas Busana Hijab (Auto-Fallback Modest):
+      // Jika busana pilihan sudah modest_compatible=true, semua gaya rambut & hijab memakai 1 busana yang sama.
+      // Jika busana pilihan non-modest, khusus 6 gaya Hijab otomatis fallback ke busana modest agar tetap syar'i/konsisten.
+      const attires = Array.isArray(this.traits.neutral_attires) ? this.traits.neutral_attires : [];
+      const selected = _findTraitById(attires, selectedAttireId) || attires[0] || { id: '', name: 'Neutral Attire', prompt_fragment: '', extra: {} };
+      if (!hijabFlag) return { attire: selected, usedFallback: false };
+      if (selected.extra && selected.extra.modest_compatible) {
+        return { attire: selected, usedFallback: false };
+      }
+      const defaultFallbackId = this.traits.default_hijab_fallback_attire_id || 'attire_modest_ivory_longsleeve_mockneck';
+      let fallback = _findTraitById(attires, fallbackAttireId);
+      if (!fallback || !(fallback.extra && fallback.extra.modest_compatible)) {
+        fallback = _findTraitById(attires, defaultFallbackId) || attires.find(a => a.extra && a.extra.modest_compatible) || selected;
+      }
+      return { attire: fallback, usedFallback: true };
+    }
+
+    _adaptAttireForHalfbody(attireFragment) {
+      // Aturan Bisnis Framing Half-Body: hilangkan penyebutan alas kaki agar model tidak zoom-out ke full-body.
+      const cleaned = String(attireFragment || '')
+        .replace(', and sleek minimalist footwear', '')
+        .trim()
+        .replace(/\.+$/, '');
+      return `Upper Attire (Half-Body Framing): ${cleaned} (framed cleanly from top of head down to upper thighs and hips; lower legs and footwear outside frame).`;
+    }
+
+    buildHairstyleMatrixPack(traitsConfig, matrixConfig) {
+      // Aturan Bisnis Mode Matrix Gaya Rambut & Hijab Tanpa Master Reference:
+      // 1. Murni text-to-image standalone: DILARANG menyisipkan Reference Image / Ingredients / --cref / IP-Adapter.
+      // 2. Framing terkunci setengah badan (Half-Body 2:3) dari 4 sudut (Depan, 3/4, Side Profile, Belakang).
+      // 3. Silent Anklet, Aki Bolang, dan nametag teks disupresi otomatis agar framing half-body & zero-text terjaga.
+      const t = traitsConfig || {};
+      const m = Object.assign({
+        scope: 'all',
+        include_front: true,
+        include_three_quarter: true,
+        include_side_profile: true,
+        include_back: true,
+        backdrop_id: 'backdrop_neutral_studio',
+        hijab_fallback_attire_id: this.traits.default_hijab_fallback_attire_id || 'attire_modest_ivory_longsleeve_mockneck',
+        target_engine_id: 'google_flow',
+        seed: '',
+      }, matrixConfig || {});
+
+      const scope = ['all', 'non_hijab', 'hijab'].includes(String(m.scope || '').toLowerCase())
+        ? String(m.scope).toLowerCase()
+        : 'all';
+
+      const allHairstyles = Array.isArray(this.traits.hairstyles) ? this.traits.hairstyles : [];
+      const selectedHairstyles = [];
+      allHairstyles.forEach((hair, idx) => {
+        const isHijab = Boolean(hair.extra && hair.extra.is_hijab);
+        if (scope === 'non_hijab' && isHijab) return;
+        if (scope === 'hijab' && !isHijab) return;
+        selectedHairstyles.push({ index: idx + 1, hair, isHijab });
+      });
+
+      const allAngles = Array.isArray(this.traits.hairstyle_matrix_angles) && this.traits.hairstyle_matrix_angles.length
+        ? this.traits.hairstyle_matrix_angles
+        : [
+          {
+            id: 'front',
+            code: 'a',
+            label: 'Tampak Depan (Front)',
+            filename_suffix: 'front',
+            angle_visibility: 'front',
+            aspect_ratio: '2:3',
+            framing_prompt: 'Medium half-body studio portrait framed cleanly from top of head down to upper thighs and hips, facing directly straight forward toward the camera at eye level',
+          },
+          {
+            id: 'three_quarter',
+            code: 'b',
+            label: 'Agak Menyamping (3/4 View)',
+            filename_suffix: '3q',
+            angle_visibility: 'three_quarter',
+            aspect_ratio: '2:3',
+            framing_prompt: 'Medium half-body studio portrait framed cleanly from top of head down to upper thighs and hips, turned gracefully at a 35-to-45-degree three-quarter (3/4) angle',
+          },
+          {
+            id: 'side_profile',
+            code: 'c',
+            label: 'Side Profile (Samping 90°)',
+            filename_suffix: 'side_profile',
+            angle_visibility: 'side_profile',
+            aspect_ratio: '2:3',
+            framing_prompt: 'Medium half-body studio portrait framed cleanly from top of head down to upper thighs and hips in a strict 90-degree side profile view looking sideways',
+          },
+          {
+            id: 'back',
+            code: 'd',
+            label: 'Tampak Belakang (Back 180°)',
+            filename_suffix: 'back',
+            angle_visibility: 'back',
+            aspect_ratio: '2:3',
+            framing_prompt: 'Medium half-body studio rear study framed cleanly from back of head down to upper thighs and hips viewed strictly from directly behind (180-degree back view), face not visible',
+          },
+        ];
+
+      let selectedAngles = allAngles.filter(ang => {
+        if (ang.id === 'front') return Boolean(m.include_front);
+        if (ang.id === 'three_quarter') return Boolean(m.include_three_quarter);
+        if (ang.id === 'side_profile') return Boolean(m.include_side_profile);
+        if (ang.id === 'back') return Boolean(m.include_back);
+        return false;
+      });
+      if (!selectedAngles.length) selectedAngles = [allAngles[0]];
+
+      const artStyle = _findTraitById(this.traits.art_styles, t.art_style_id) || { name: 'Semi-Realistic', prompt_fragment: this.presets.art_style_master || '', extra: {} };
+      const backdrops = Array.isArray(this.traits.hairstyle_matrix_backdrops) ? this.traits.hairstyle_matrix_backdrops : [];
+      const backdrop = _findTraitById(backdrops, m.backdrop_id) || backdrops[0] || {
+        id: 'backdrop_neutral_studio',
+        name: '1. Clean Neutral Warm Studio',
+        prompt_fragment: 'Backdrop & Studio Lighting: Clean neutral warm-cream studio backdrop with soft seamless diffused studio key lighting, zero furniture, zero background clutter. Strictly no text, no letters, no logos, no captions, and no watermarks anywhere in the image.',
+        extra: { sdxl: 'clean neutral warm studio backdrop, soft diffused studio lighting', neg_extra: '' },
+      };
+
+      const baseAttire = _findTraitById(this.traits.neutral_attires, t.neutral_attire_id) || { id: '', name: 'Neutral Attire', prompt_fragment: '', extra: {} };
+      const baseAttireIsModest = Boolean(baseAttire.extra && baseAttire.extra.modest_compatible);
+      const fallbackResolved = this._resolveMatrixAttire('__force_fallback__', true, m.hijab_fallback_attire_id).attire;
+      const engine = String(m.target_engine_id || 'google_flow').toLowerCase();
+
+      const rawSeed = String(m.seed || '').trim();
+      const cleanSeed = /^\d+$/.test(rawSeed) ? rawSeed : '';
+
+      const singlePosGuard = this.traits.single_frame_positive_guard || 'Single standalone image of one solo person only, centered full-frame composition, no split screen, no multi-angle grid, no turnaround sheet, no collage, no duplicate character. Strictly NO text anywhere in the image: no letters, no words, no labels, no titles, no banners, no captions, no typography, no logos, no watermarks, no signatures, no numbers, and no written name tags.';
+      const singleNegGuard = this.traits.single_frame_negative_guard || 'multiple views, split screen, collage, grid, turnaround sheet, character sheet, multiple people, duplicate character, inset panel, text, text overlay, letters, words, typography, title, header, banner, label, caption, subtitle, logo, watermark, signature, name tag, writing, numbers, UI, gradient background, textured background, studio furniture, room interior, patterned backdrop, green color spill';
+
+      // Half-body regalia only (omit Silent Anklet on ankle & text nametag)
+      const regaliaFlags = this._getEffectiveRegaliaFlags(t);
+      const noHairpinNeg = this.traits.no_hairpin_negative_tokens || 'wooden hairpin, hairpin, hair stick, kanzashi, hair ornament, hair brooch';
+      const regaliaStr = this._buildRegaliaDetailsString(regaliaFlags, false);
+
+      const items = [];
+      const hairstyleGroups = [];
+      let orderCounter = 0;
+      let anyModestFallback = false;
+
+      const stripNum = (s) => String(s || '').replace(/^\d+\.\s*/, '').trim();
+
+      selectedHairstyles.forEach(({ index: hairIdx, hair, isHijab }) => {
+        const resolvedAttire = this._resolveMatrixAttire(t.neutral_attire_id, isHijab, m.hijab_fallback_attire_id);
+        const attireOpt = resolvedAttire.attire;
+        const usedFallback = resolvedAttire.usedFallback;
+        if (usedFallback) anyModestFallback = true;
+
+        const attireBlock = this._adaptAttireForHalfbody(attireOpt.prompt_fragment || '');
+        const hairSlug = String(hair.id || 'style').toLowerCase().replace(/^hair_/, '') || 'style';
+        const iterTraits = Object.assign({}, t, {
+          hairstyle_id: hair.id,
+          neutral_attire_id: attireOpt.id,
+        });
+
+        hairstyleGroups.push({
+          hairstyle_id: hair.id,
+          hairstyle_index: hairIdx,
+          hairstyle_name: hair.name,
+          is_hijab: isHijab,
+          attire_name: attireOpt.name,
+          used_modest_fallback: usedFallback,
+          shot_count: selectedAngles.length,
+        });
+
+        selectedAngles.forEach((ang) => {
+          orderCounter += 1;
+          const framingText = this._sanitizeBackFramingForRegalia(ang.framing_prompt, regaliaFlags.acacia_hairpin);
+          const charInfo = this._buildAngleAwareCharacterBlock(iterTraits, ang.angle_visibility, engine === 'sdxl_flux');
+          const charBlock = charInfo.text;
+
+          let fullPrompt = '';
+          let negPrompt = null;
+
+          if (engine === 'sdxl_flux') {
+            const sdxlStyleStr = (artStyle.extra && artStyle.extra.sdxl) ? artStyle.extra.sdxl : `official art, ${this.presets.art_style_concise || ''}`;
+            const sdxlBackdrop = (backdrop.extra && backdrop.extra.sdxl) ? backdrop.extra.sdxl : 'clean neutral warm studio backdrop, soft studio lighting';
+            const sections = [
+              `masterpiece, best quality, ultra-detailed 8k, ${sdxlStyleStr}. ${framingText}. ${singlePosGuard}`,
+              charBlock,
+              attireBlock,
+            ];
+            if (regaliaStr) sections.push(regaliaStr);
+            sections.push(`Setting: ${sdxlBackdrop}. Strictly no text, no watermark.`);
+            fullPrompt = sections.join(' \n\n');
+
+            negPrompt = `${this.presets.negative_prompt_default || ''}, ${singleNegGuard}, full body, shoes, feet visible, western features, heavy makeup, tan skin, sunburn, dark skin, distorted fingers, bad hands, cluttered background`;
+            if (isHijab) negPrompt = `${negPrompt}, ${HIJAB_NEGATIVE_TOKENS}`;
+            if (!regaliaFlags.acacia_hairpin) negPrompt = `${negPrompt}, ${noHairpinNeg}`;
+            const negExtra = (artStyle.extra && artStyle.extra.neg) ? artStyle.extra.neg.trim() : '';
+            if (negExtra) negPrompt = `${negPrompt}, ${negExtra}`;
+            const backdropNeg = (backdrop.extra && backdrop.extra.neg_extra) ? backdrop.extra.neg_extra.trim() : '';
+            if (backdropNeg && !negPrompt.includes(backdropNeg)) negPrompt = `${negPrompt}, ${backdropNeg}`;
+          } else if (engine === 'midjourney') {
+            const params = [`--ar ${ang.aspect_ratio}`, '--stylize 250'];
+            if (cleanSeed) params.push(`--seed ${cleanSeed}`);
+            const sections = [
+              `${artStyle.prompt_fragment}. ${framingText}. ${singlePosGuard}`,
+              charBlock,
+              attireBlock,
+            ];
+            if (regaliaStr) sections.push(regaliaStr);
+            sections.push(backdrop.prompt_fragment);
+            fullPrompt = `${sections.join(' \n\n')} \n\n${params.join(' ')}`;
+          } else if (engine === 'google_flow') {
+            const sections = [
+              `${artStyle.prompt_fragment}. ${framingText}. ${singlePosGuard}`,
+              charBlock,
+              attireBlock,
+            ];
+            if (regaliaStr) sections.push(regaliaStr);
+            sections.push(`${backdrop.prompt_fragment} Frame specification: ${ang.aspect_ratio} vertical portrait aspect ratio.`);
+            fullPrompt = sections.join(' \n\n');
+          } else {
+            const sections = [
+              `Aspect ratio ${ang.aspect_ratio}. ${artStyle.prompt_fragment}. ${framingText}. ${singlePosGuard}`,
+              charBlock,
+              attireBlock,
+            ];
+            if (regaliaStr) sections.push(regaliaStr);
+            sections.push(backdrop.prompt_fragment);
+            fullPrompt = sections.join(' \n\n');
+          }
+
+          const filename = `${String(hairIdx).padStart(2, '0')}${ang.code}_${hairSlug}_${ang.filename_suffix}.png`;
+          items.push({
+            order: orderCounter,
+            id: `matrix_${hair.id}_${ang.id}`,
+            hairstyle_id: hair.id,
+            hairstyle_index: hairIdx,
+            hairstyle_name: hair.name,
+            is_hijab: isHijab,
+            angle_id: ang.id,
+            angle_label: ang.label,
+            filename,
+            title: `${stripNum(hair.name)} — ${ang.label}`,
+            aspect_ratio: ang.aspect_ratio,
+            attire_id: attireOpt.id,
+            attire_name: attireOpt.name,
+            used_modest_fallback: usedFallback,
+            prompt_text: fullPrompt,
+            negative_prompt: negPrompt,
+          });
+        });
+      });
+
+      const colorOpt = _findTraitById(this.traits.hair_colors, t.hair_color_id) || {};
+      const faceOpt = _findTraitById(this.traits.face_shapes, t.face_shape_id) || {};
+      const skinOpt = _findTraitById(this.traits.skin_complexions, t.skin_complexion_id || t.complexion_id) || {};
+      const eyeOpt = _findTraitById(this.traits.eye_types, t.eye_type_id) || {};
+      const detailOpt = _findTraitById(this.traits.facial_details, t.facial_detail_id) || {};
+      const exprOpt = _findTraitById(this.traits.expressions, t.expression_id) || {};
+      const physicalSummary = `Warna Rambut (Non-Hijab): ${stripNum(colorOpt.name)} | Wajah: ${stripNum(faceOpt.name)} | Kulit: ${stripNum(skinOpt.name)} | Mata: ${stripNum(eyeOpt.name)} | Detail: ${stripNum(detailOpt.name)} | Ekspresi: ${stripNum(exprOpt.name)}`;
+
+      const scopeLabels = {
+        all: 'Semua Gaya (18 Non-Hijab + 6 Hijab)',
+        non_hijab: 'Hanya Non-Hijab (18 Gaya)',
+        hijab: 'Hanya Hijab (6 Gaya)',
+      };
+
+      return {
+        mode: 'hairstyle_matrix',
+        no_reference: true,
+        engine,
+        art_style: artStyle.name || '',
+        scope,
+        scope_label: scopeLabels[scope] || scope,
+        backdrop_id: backdrop.id,
+        backdrop_label: backdrop.name || '',
+        base_attire_name: baseAttire.name || '',
+        base_attire_is_modest: baseAttireIsModest,
+        hijab_fallback_attire_name: (fallbackResolved && fallbackResolved.name) || '',
+        modest_fallback_applied: anyModestFallback,
+        seed: cleanSeed,
+        physical_summary: physicalSummary,
+        total_hairstyles: selectedHairstyles.length,
+        total_angles: selectedAngles.length,
+        total_shots: items.length,
+        hairstyle_groups: hairstyleGroups,
+        items,
+      };
+    }
+
+    formatHairstyleMatrixMarkdown(pack, filterHairstyleId = 'all') {
+      const allItems = (pack && pack.items) || [];
+      const items = (filterHairstyleId && filterHairstyleId !== 'all')
+        ? allItems.filter(it => it.hairstyle_id === filterHairstyleId)
+        : allItems;
+      const engineLabel = String((pack && pack.engine) || 'google_flow').toUpperCase();
+      const seedNote = (pack && pack.seed) ? ` | **Seed:** \`${pack.seed}\`` : '';
+
+      const lines = [
+        `# 💇‍♀️🧕 Matrix Eksplorasi Semua Gaya Rambut & Hijab — Setengah Badan 4 Sudut (${items.length} Prompt)`,
+        `**Mode:** Standalone Text-to-Image (**Tanpa Master Reference Image**) | **Engine:** ${engineLabel}${seedNote}`,
+        `**Art Style:** ${(pack && pack.art_style) || ''} | **Framing:** Half-Body (\`2:3\`) | **Teks di Gambar:** Dilarang Mutlak (Zero Text)`,
+        `**Cakupan:** ${(pack && pack.scope_label) || ''} | **Backdrop:** ${(pack && pack.backdrop_label) || ''}`,
+        `**Atribut Fisik Identik:** ${(pack && pack.physical_summary) || ''}`,
+        `**Busana Utama:** ${(pack && pack.base_attire_name) || ''}`,
+      ];
+      if (pack && pack.modest_fallback_applied) {
+        lines.push(`**🧕 Auto-Fallback Busana Hijab Aktif:** Busana utama non-modest; khusus gaya Hijab otomatis memakai \`${pack.hijab_fallback_attire_name || ''}\`.`);
+      } else {
+        lines.push('**✅ Busana Seragam:** Seluruh gaya rambut & hijab memakai busana yang identik.');
+      }
+      lines.push('', '---', '');
+
+      let currentHairId = '';
+      const totalCount = items.length;
+      items.forEach((item, idx) => {
+        if (item.hairstyle_id !== currentHairId) {
+          currentHairId = item.hairstyle_id;
+          const icon = item.is_hijab ? '🧕' : '💇';
+          const fallbackTag = item.used_modest_fallback ? ' *(Auto-Fallback Busana Modest)*' : '';
+          lines.push(`## ${icon} ${item.hairstyle_name}${fallbackTag}`);
+          lines.push(`* **Busana:** ${item.attire_name}`, '');
+        }
+        const ord = String(idx + 1).padStart(2, '0');
+        const tot = String(totalCount).padStart(2, '0');
+        lines.push(`### [${ord}/${tot}] \`${item.filename}\` — ${item.angle_label} (\`${item.aspect_ratio}\`)`);
+        lines.push('* **Mode Referensi:** Tanpa Master Reference (Standalone Text-to-Image)', '');
+        lines.push('```text', item.prompt_text, '```');
+        if (item.negative_prompt) {
+          lines.push('', '**Negative Prompt:**', '```text', item.negative_prompt, '```');
+        }
+        lines.push('', '---', '');
+      });
+
       return lines.join('\n');
     }
 
