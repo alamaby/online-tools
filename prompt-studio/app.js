@@ -876,7 +876,7 @@
     });
 
     const fitCatSelect = $('select-fitting-category');
-    fitCatSelect.innerHTML = '<option value="all">🌟 Semua Koleksi (103 Busana Penuh)</option>';
+    fitCatSelect.innerHTML = `<option value="all">🌟 Semua Koleksi (${totalOutfits} Busana Penuh)</option>`;
     Object.keys(categories).forEach(catId => {
       if (catId === 'all') return;
       const cat = categories[catId];

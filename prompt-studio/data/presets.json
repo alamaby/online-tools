@@ -5,7 +5,7 @@
   "aluna_physical_concise": "23-year-old Sundanese woman Aluna Arundati Buana (Teh Luna), 162cm/50kg, slender natural hourglass figure with tapered waist. Radiant porcelain-bright fair skin (kulit putih cerah berseri), flawless translucent glow, warm walnut-brown almond eyes, welcoming retail smile with subtle right cheek dimple. Glossy wavy black hair in high neat bun secured with a carved rustic dark acacia wulung wooden hairpin (Pasak Pangeker Mana limiter).",
   "canonical_hair_baseline": "Her glossy raven-black wavy hair is swept up into a neat high barista bun fastened securely by a 15cm carved rustic dark acacia wulung wooden hairpin (Pasak Pangeker Mana limiter), with delicate loose tendrils framing her temples and porcelain collarbone.",
   "canonical_hair_concise": "Glossy wavy black hair in high neat bun secured with a carved rustic dark acacia wulung wooden hairpin (Pasak Pangeker Mana limiter).",
-  "clan_regalia_accessories": "Left wrist wears the sacred hand-braided red-white-black Tridatu cord bracelet (The Tridatu Reservoir); slender left pinky finger wears the minimalist plain 925 sterling silver band ring (Ali-ali Panyirep); and hidden on her right ankle beneath trousers/skirt is the whisper-thin silver chain with a tiny kemuning leaf charm (The Silent Anklet).",
+  "clan_regalia_accessories": "Left wrist wears the sacred hand-braided red-white-black Tridatu cord bracelet (The Tridatu Reservoir); slender left pinky finger wears the minimalist plain 925 sterling silver band ring (Ali-ali Panyirep); and resting delicately around her right ankle is the whisper-thin silver chain with a tiny kemuning leaf charm (The Silent Anklet).",
   "clan_regalia_concise": "Left wrist wears sacred braided red-white-black Tridatu bracelet, slender left pinky wears minimalist plain silver ring, and hidden silver leaf anklet on right ankle.",
   "familiar_aki_bolang": "Accompanied by Aki Bolang, a very chubby 7.2-kilogram fluffy calico cat (three-color patched fur) with a thick plush tail curled around paws and calm, wise, comically grumpy golden-amber eyes.",
   "familiar_bolang_concise": "Accompanied by Aki Bolang, a chubby 7.2kg fluffy three-color calico cat with wise amber-gold eyes.",
@@ -72,9 +72,14 @@
   ],
   "outfit_categories": {
     "all": {
-      "name": "🌟 Seluruh Katalog Busana (156 Outfits - Full Catalog)",
-      "badge": "Full Catalog (156)",
-      "desc": "Menguji seluruh 156 busana yang tersedia secara komparatif dari outfit #1 sampai #156."
+      "name": "🌟 Seluruh Katalog Busana (162 Outfits - Full Catalog)",
+      "badge": "Full Catalog (162)",
+      "desc": "Menguji seluruh 162 busana yang tersedia secara komparatif dari outfit #1 sampai #162."
+    },
+    "arcane_armor": {
+      "name": "🛡️ Koleksi Light Armor Magis & Zirah Arcana (6 Outfits)",
+      "badge": "Light Armor Arcana (6)",
+      "desc": "6 set light armor tempur magis Klan Arcana-Parahyangan yang fitted, sensual, menonjolkan Lunar Aperture, dan menjaga akses penuh 4 pusaka klan serta silat Maenpo."
     },
     "modest_hijab": {
       "name": "🧕 Koleksi Modest & Hijab-Ready Fitted (22 Outfits)",
@@ -1404,6 +1409,54 @@
       "extra": {
         "modest_compatible": true
       }
+    },
+    {
+      "id": "armor_srikandi_bayu_arcana",
+      "name": "157. [Light Armor] Zirah Stagen Parahyangan — Srikandi Bayu Arcana",
+      "prompt_text": "A fitted Javanese-Sundanese arcane light armor ensemble ('Srikandi Bayu Arcana') sculpted to accentuate her slender natural hourglass silhouette: a form-fitting dark emerald-green brocade and matte obsidian leather cuirass-corset with antique copper-gold stagen boning cinching her narrow waist, a sweetheart deep-V neckline overlaid with sheer charcoal astral-mesh and brushed 925 sterling silver Cisanti floral filigree, and a diamond-shaped open upper-back Lunar Aperture revealing smooth radiant porcelain-bright skin; an asymmetrical single lightweight Mega Mendung silver-etched pauldron on her right shoulder while her left shoulder remains gracefully bared with a slim leather strap; fitted fingerless obsidian leather bracers engraved with ancient Sundanese silver runes leaving an open wrist window for her left Tridatu bracelet and full mobility for her left silver pinky ring; a high-cut sculpted matte obsidian stretch arcane leotard base seamlessly extending beneath the corset and leaving her smooth porcelain hips and upper thighs completely bare above her thigh-high boots, framed by an open-front asymmetrical high-slit Parang-Priangan black-and-gold silk batik battle-tasset skirt with silver-threaded edges and a sheer emerald Sampir Bayu waist sash holding three miniature glass elixir vials; paired with thigh-high fitted black suede-leather silent-grip combat boots reinforced with sleek brushed-silver shin plates and an open-strap right ankle cutout integrating her Silent Anklet. Bare porcelain upper thighs, no pants, no trousers, no leggings, no tights, no bulky medieval steel plate, no helmet.",
+      "category": "arcane_armor",
+      "modest_compatible": false,
+      "extra": null
+    },
+    {
+      "id": "armor_shadow_weave_tactician",
+      "name": "158. [Light Armor] Zirah Malam Dipatiukur — Shadow-Weave Lunar Tactician",
+      "prompt_text": "A sleek urban-fantasy arcane tactical light armor ensemble ('Shadow-Weave Lunar Tactician') sculpted tightly to her slender hourglass curves: a second-skin matte obsidian and deep emerald-teal compression bodysuit subtly patterned with microscopic Parang batik weave, featuring a dramatic full backless rear design exposing her entire smooth radiant porcelain back all the way down to her lower back and waistline, paired with a collarbone keyhole cutout and continuous sculpted sheer obsidian-mesh side panels running uninterruptedly from the sides of her midriff and narrow waist down over her curved hips all the way to her mid-thighs, all rimmed with faint glowing sapphire-silver Lunar Ward threads against her porcelain-bright skin; layered with a sleek open-back underbust dark acacia-wood and brushed sterling silver ribcage harness fastening cleanly at the front-sides without obstructing her bare back, sleek fingerless tactical obsidian vambraces with a left-wrist Tridatu cutout and free pinky ring articulation, a functional matte-black leather thigh garter-holster holding miniature crystal catalyst vials, and over-the-knee silent-grip black tactical stretch boots with a sturdy low 3cm block heel and silver ankle conduit. No bulky steel plate, no helmet.",
+      "category": "arcane_armor",
+      "modest_compatible": false,
+      "extra": null
+    },
+    {
+      "id": "armor_purnama_sidhi_valkyrie",
+      "name": "159. [Light Armor] Zirah Purnama Sidhi — Celestial Silver Valkyrie",
+      "prompt_text": "A regal high-arcana Unbound Mode light armor ensemble ('Celestial Silver Valkyrie') radiating luminous lunar majesty: a sculpted ivory-pearl and brushed sterling silver filigree plunge-halter bustier cuirass paired with an engraved ancient Sundanese silver rune choker stabilizing neck mana flow; a segmented dark emerald-green and antique copper-gold stagen waist-cincher etching glowing golden-sapphire arcane circuits around her narrow waist; high-cut sculpted ivory-pearl and brushed silver-trimmed armored bikini bottoms accentuating her hips and leaving her long smooth porcelain thighs and bare knees completely exposed down to her knee-high boots, framed by an open-front flowing translucent moon-silk battle drape sweeping strictly behind her like ethereal mist; detached sheer emerald-silver arm sleeves locked into sleek silver-plated wrist cuffs leaving her left Tridatu bracelet and silver pinky ring unobstructed; paired with knee-high strappy brushed-silver filigree greave boots showcasing the golden glow of her Silent Anklet. Completely bare porcelain legs and thighs, no pants, no trousers, no leggings, no tights, no heavy medieval armor, no helmet.",
+      "category": "arcane_armor",
+      "modest_compatible": false,
+      "extra": null
+    },
+    {
+      "id": "armor_tirta_salju_sentinel",
+      "name": "160. [Light Armor] Zirah Embun Safir — Tirta Salju Frost Sentinel",
+      "prompt_text": "A frost-resonance arcane light armor ensemble ('Tirta Salju Frost Sentinel') designed to amplify her sub-zero Ethereal Silver Ring: a form-fitting midnight-sapphire leather and ultra-thin frost-silver asymmetrical lamellar scale bodice with a sculpted sweetheart neckline, bare porcelain shoulders accented by a translucent icy-blue crystal-mesh collar strap, and intricate crisscross silver-leather corset lacing across her back; paired with a high-waisted midnight-sapphire leather mini battle-skirt featuring high bilateral thigh slits layered over fitted dark sapphire compression shorts; fitted fingerless frost-engraved silver-leather gauntlets leaving her left Tridatu wrist and frosted silver pinky ring open for instant kinetic casting; and thigh-high fitted midnight-sapphire leather boots armored with sleek silver shin guards and subtle crystalline frost trim along the right ankle Silent Anklet window. No bulky steel plate, no helmet.",
+      "category": "arcane_armor",
+      "modest_compatible": false,
+      "extra": null
+    },
+    {
+      "id": "armor_maenpo_cikalong_striker",
+      "name": "161. [Light Armor] Zirah Kinetik Silat — Maenpo Cikalong Duelist",
+      "prompt_text": "An ultra-agile two-piece acrobat arcane light armor ensemble ('Maenpo Cikalong Duelist') built for unrestricted kinetic agility: top is a cropped form-fitting dark charcoal and emerald quilted leather corset-vest with a plunging deep-V front, laced corset sides, and sleek brushed brass-and-silver collarbone guards leaving her toned porcelain midriff and navel completely bare as a Lunar Aperture; bottom is high-cut obsidian leather armored bikini bottoms with gold Parang-batik trim, sleek contoured side hip-guards, and two thin crimson-and-gold silk ribbon streamers trailing strictly behind her back, leaving her entire smooth porcelain hips, bare thighs, and bare knees completely exposed down to her knee-high boots (zero fabric covering her legs); wrapped obsidian leather forearm bracers inlaid with slender dark acacia-wood slats leaving her left Tridatu bracelet and silver pinky ring completely free; and flexible flat-soled ergonomic knee-high matte black leather combat boots with an open-strap right ankle conduit for her Silent Anklet. Completely bare porcelain thighs and bare legs between the armored bikini bottoms and knee-high boots, no pants, no trousers, no shorts, no leggings, no tights, no stockings, no stiff heavy plate, no helmet.",
+      "category": "arcane_armor",
+      "modest_compatible": false,
+      "extra": null
+    },
+    {
+      "id": "armor_akasia_wulung_sovereign",
+      "name": "162. [Light Armor] Zirah Pasak Sukma — Akasia Wulung Sovereign",
+      "prompt_text": "A commanding sovereign arcane light armor ensemble ('Akasia Wulung Sovereign') forged for high-tier astral subjugation: a fitted sculpted corset-bodice crafted from glossy carved dark acacia-wulung wood plates, burnished gold filigree, and deep obsidian-burgundy velvet featuring a subtle golden Black Lotus Trident emblem at the sternum; an alluring off-shoulder plunging neckline trimmed with sheer obsidian lace framing her radiant porcelain shoulders and collarbone; a high-cut fitted velvet-and-leather leotard base accented with contoured gold-trimmed hip tassets and a dramatic open-front split crimson-obsidian velvet battle train sweeping behind her while fully showcasing her legs; elongated fingerless obsidian-and-gold filigree bracers keeping her left Tridatu bracelet and silver pinky ring exposed; and thigh-high fitted matte obsidian leather boots with burnished gold greave filigree and low block heels. No bulky medieval steel plate, no helmet.",
+      "category": "arcane_armor",
+      "modest_compatible": false,
+      "extra": null
     }
   ],
   "sceneries": [
@@ -4435,6 +4488,70 @@
         "sunset_amber",
         "golden_hour_backlight_flare",
         "monsoon_rainy_overcast"
+      ]
+    },
+    "vibe_arcane_battle_armor": {
+      "name": "🛡️ 18. Zirah Tempur Arcana & Pertarungan Magis (Light Armor)",
+      "outfits": [
+        "armor_srikandi_bayu_arcana",
+        "armor_shadow_weave_tactician",
+        "armor_purnama_sidhi_valkyrie",
+        "armor_tirta_salju_sentinel",
+        "armor_maenpo_cikalong_striker",
+        "armor_akasia_wulung_sovereign"
+      ],
+      "sceneries": [
+        "dipatiukur_night",
+        "attic_altar",
+        "snowy_mountain_shrine",
+        "bioluminescent_crystal_forest",
+        "celestial_gothic_library",
+        "maribaya_springs",
+        "kebun_teh_rancabali",
+        "cyberpunk_neon_alley",
+        "basement_parking_structure",
+        "neutral_studio"
+      ],
+      "poses": [
+        "pose_unbound_hair",
+        "pose_lunar_ward_barrier",
+        "pose_dual_hand_frost_weave",
+        "pose_ancient_sundanese_mudra",
+        "pose_telekinetic_levitation_channel",
+        "pose_celestial_moon_invocation",
+        "pose_frost_ring",
+        "pose_golden_sight",
+        "pose_kinetic_defensive",
+        "pose_silat_pasang_sembah",
+        "pose_silat_kembangan_ibing_penca",
+        "pose_silat_tangkisan_gedig_kucing",
+        "pose_silat_cakar_harimau_lodaya",
+        "pose_silat_sapuan_bawah_tendangan_t",
+        "pose_action_thug_wrist_lock_disarm",
+        "pose_action_thug_low_sweep_airborne",
+        "pose_action_sparring_forearm_clash",
+        "pose_action_sparring_duck_high_kick",
+        "pose_action_sparring_back_to_back_ready",
+        "pose_master_reference_sheet_hero_angles"
+      ],
+      "camera_angles": [
+        "low_angle_hero",
+        "dutch_angle",
+        "angle_extreme_worms_eye",
+        "full_body",
+        "angle_anamorphic_widescreen",
+        "angle_three_quarter_profile",
+        "medium_shot",
+        "macro_extreme"
+      ],
+      "lightings": [
+        "magical_glow",
+        "moonlit_celestial",
+        "volumetric_fog_god_rays",
+        "moody_neon",
+        "cyberpunk_duotone_neon",
+        "bioluminescent_tide_moonlit",
+        "chiaroscuro_candlelight"
       ]
     }
   },

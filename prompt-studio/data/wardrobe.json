@@ -3279,6 +3279,128 @@
       "default_color_id": null,
       "color_template": null,
       "id_name_template": null
+    },
+    {
+      "id": "outer_top_armor_srikandi_cuirass",
+      "name": "144. [Light Armor] Korset Zirah Stagen Obsidian-Zamrud Srikandi Bayu (Outfit 157)",
+      "category": "outer_top",
+      "description": "Korset zirah fitted kulit obsidian matte & brokat hijau zamrud bertulang stagen tembaga-emas, leher sweetheart deep-V astral-mesh filigree perak, bukaan punggung wajik Lunar Aperture, dan bracer fingerless aksara Sunda.",
+      "prompt_fragment": "a form-fitting dark emerald-green brocade and matte obsidian leather cuirass-corset with antique copper-gold stagen boning, sweetheart deep-V neckline overlaid with sheer charcoal astral-mesh and brushed 925 silver Cisanti floral filigree, a diamond-shaped open upper-back Lunar Aperture revealing smooth porcelain skin, and fitted fingerless obsidian bracers with ancient Sundanese silver runes leaving the left Tridatu wrist and pinky ring free",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "corset",
+        "emerald",
+        "fitted",
+        "sensual"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_armor_shadow_weave_bodysuit",
+      "name": "145. [One-Piece Light Armor] Bodysuit Kompresi Full-Backless & Long Side-Sheer Shadow-Weave (Outfit 158)",
+      "category": "outer_top",
+      "description": "Bodysuit kompresi second-skin obsidian & zamrud gelap bermotif Parang mikro dengan punggung full backless mengekspos seluruh punggung hingga belakang pinggang, panel sheer mesh samping memanjang dari samping perut & pinggang terus hingga tengah paha berpendar safir-perak Lunar Ward, dan vambrace fingerless.",
+      "prompt_fragment": "a second-skin matte obsidian and deep emerald-teal arcane compression bodysuit subtly patterned with microscopic Parang batik weave, featuring a dramatic full backless rear design exposing her entire smooth porcelain back all the way down to her lower back and waistline, a collarbone keyhole cutout, and continuous sculpted sheer obsidian-mesh side panels running uninterruptedly from the sides of her midriff and narrow waist down over her curved hips to her mid-thighs rimmed with faint glowing sapphire-silver Lunar Ward threads, paired with sleek fingerless obsidian vambraces keeping her left Tridatu wrist and silver pinky ring unobstructed",
+      "is_one_piece": true,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "bodysuit",
+        "backless",
+        "sheer_side",
+        "tactical",
+        "one_piece",
+        "sensual"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_armor_purnama_silver_bustier",
+      "name": "146. [Light Armor] Bustier Cuirass Putih Mutiara & Filigree Perak Purnama Sidhi (Outfit 159)",
+      "category": "outer_top",
+      "description": "Bustier cuirass putih mutiara & filigree perak bulan berpotongan plunge-halter dengan stagen zamrud-tembaga segmental berpendar sirkuit emas-safir.",
+      "prompt_fragment": "a sculpted ivory-pearl and brushed sterling silver filigree plunge-halter bustier cuirass paired with a segmented dark emerald-green and antique copper-gold stagen waist-cincher etching glowing golden-sapphire arcane circuits around her narrow waist",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "lunar",
+        "silver",
+        "bustier",
+        "sensual"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_armor_tirta_salju_bodice",
+      "name": "147. [Light Armor] Bodice Lamellar Sisik Safir Malam & Perak Embun Tirta Salju (Outfit 160)",
+      "category": "outer_top",
+      "description": "Bodice lamellar sisik perak-safir tipis berpotongan sweetheart bahu terbuka dengan tali kerah kristal es, corset-lacing perak punggung, dan gauntlet fingerless ukir es.",
+      "prompt_fragment": "a form-fitting midnight-sapphire leather and ultra-thin frost-silver asymmetrical lamellar scale bodice with a sculpted sweetheart neckline, bare porcelain shoulders accented by a translucent icy-blue crystal-mesh collar strap, crisscross silver-leather back corset lacing, and fitted fingerless frost-engraved gauntlets leaving her left Tridatu wrist and frosted silver pinky ring open",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "frost",
+        "sapphire",
+        "corset",
+        "sensual"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_armor_maenpo_cropped_vest",
+      "name": "148. [Light Armor] Rompi Korset Zirah Quilted Cropped Deep-V Maenpo Cikalong (Outfit 161)",
+      "category": "outer_top",
+      "description": "Rompi korset zirah kulit quilted arang-zamrud cropped deep-V bertali korset samping dengan midriff Lunar Aperture porselen terbuka, pelindung selangka kuningan-perak, dan bracer lilit akasia.",
+      "prompt_fragment": "a cropped form-fitting dark charcoal and emerald quilted leather corset-vest with a plunging deep-V front, laced corset sides, sleek brushed brass-and-silver collarbone guards leaving her toned porcelain midriff and navel completely bare as a Lunar Aperture, and wrapped obsidian leather forearm bracers inlaid with dark acacia-wood slats leaving her left Tridatu bracelet and silver pinky ring free",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "silat",
+        "cropped",
+        "agile",
+        "sensual"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_armor_akasia_sovereign_corset",
+      "name": "149. [Light Armor] Korset Kayu Akasia Wulung & Beludru Burgundy Sovereign (Outfit 162)",
+      "category": "outer_top",
+      "description": "Korset zirah pelat kayu akasia wulung hitam ukir & filigree emas bakar berpadu beludru obsidian-burgundy, emblem Trisula Teratai Hitam, potongan off-shoulder plunge berenda hitam, dan bracer panjang obsidian-emas.",
+      "prompt_fragment": "a fitted sculpted corset-bodice crafted from glossy carved dark acacia-wulung wood plates, burnished gold filigree, and deep obsidian-burgundy velvet with a subtle golden Black Lotus Trident emblem at the sternum, an alluring off-shoulder plunging neckline trimmed with sheer obsidian lace framing her porcelain shoulders, and elongated fingerless obsidian-and-gold filigree bracers keeping her left Tridatu bracelet and silver pinky ring exposed",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "sovereign",
+        "acacia",
+        "corset",
+        "sensual"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
     }
   ],
   "inner_bottoms": [
@@ -5838,6 +5960,105 @@
       "default_color_id": null,
       "color_template": null,
       "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_armor_parang_tasset_shorts",
+      "name": "106. [Light Armor] High-Cut Obsidian Leotard Base & Rok Tasset Batik Parang Belah Tinggi (Outfit 157)",
+      "category": "outer_bottom",
+      "description": "High-cut sculpted obsidian stretch arcane leotard base menyatu mulus di balik korset stagen dengan paha porselen terbuka, dibalut rok tasset open-front asimetris sutra Batik Parang-Priangan hitam-emas bertepi benang perak.",
+      "prompt_fragment": "a high-cut sculpted matte obsidian stretch arcane leotard lower base leaving her smooth porcelain hips and upper thighs completely bare, framed by an open-front asymmetrical high-slit Parang-Priangan black-and-gold silk batik battle-tasset skirt with silver-threaded edges (no pants, no trousers, no leggings)",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "parang",
+        "tasset",
+        "leotard",
+        "high_slit"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_armor_purnama_moonsilk_drape",
+      "name": "107. [Light Armor] High-Cut Armored Bikini Bottoms Perak & Tirai Kabut Bulan Open-Front (Outfit 159)",
+      "category": "outer_bottom",
+      "description": "High-cut armored bikini bottoms putih mutiara berlist perak mengekspos paha & lutut porselen penuh, dibingkai tirai sutra kabut bulan open-front yang mengalir di belakang.",
+      "prompt_fragment": "high-cut sculpted ivory-pearl and brushed silver-trimmed armored bikini bottoms leaving her hips, smooth porcelain thighs, and knees completely bare, framed by an open-front flowing translucent moon-silk battle drape sweeping strictly behind her like ethereal mist (no pants, no trousers, no leggings)",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "lunar",
+        "drape",
+        "bikini_cut",
+        "high_slit"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_armor_tirta_sapphire_miniskirt",
+      "name": "108. [Light Armor] Rok Mini Tempur Kulit Safir Belah Paha & Compression Shorts (Outfit 160)",
+      "category": "outer_bottom",
+      "description": "Rok mini tempur kulit biru safir malam high-waist dengan belahan paha ganda kanan-kiri tinggi di atas celana kompresi safir gelap.",
+      "prompt_fragment": "a high-waisted midnight-sapphire leather mini battle-skirt with high bilateral thigh slits layered over fitted dark sapphire compression shorts",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "frost",
+        "sapphire",
+        "miniskirt",
+        "shorts"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_armor_maenpo_martial_shorts",
+      "name": "109. [Light Armor] High-Cut Armored Bikini Bottoms Obsidian Parang Emas & Hip-Guards (Outfit 161)",
+      "category": "outer_bottom",
+      "description": "High-cut obsidian leather armored bikini bottoms berlist Parang emas mengekspos paha hingga lutut porselen sepenuhnya, dilengkapi pelindung pinggul ramping & dua pita sutra merah-emas di belakang.",
+      "prompt_fragment": "high-cut obsidian leather armored bikini bottoms with gold Parang-batik trim, sleek contoured side hip-guards, and two thin crimson-and-gold silk ribbon streamers trailing strictly behind her back, leaving her entire smooth porcelain hips, bare thighs, and bare knees completely exposed down to her boots (zero fabric on legs, no pants, no trousers, no shorts, no leggings, no tights)",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "silat",
+        "bikini_cut",
+        "agile"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_armor_akasia_openfront_train",
+      "name": "110. [Light Armor] Leotard Beludru-Kulit High-Cut, Hip Tassets Emas & Jubah Rok Open-Front (Outfit 162)",
+      "category": "outer_bottom",
+      "description": "Dasar leotard beludru-kulit high-cut berpadu hip tassets ukiran emas dan jubah rok belakang open-front beludru merah-obsidian dramatis yang membuka kaki depan penuh.",
+      "prompt_fragment": "a high-cut fitted obsidian velvet-and-leather leotard lower base accented with contoured gold-trimmed hip tassets and a dramatic open-front split crimson-obsidian velvet battle train sweeping behind her",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "sovereign",
+        "tasset",
+        "train",
+        "sensual"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
     }
   ],
   "layer_accessories": [
@@ -7030,6 +7251,64 @@
       "default_color_id": null,
       "color_template": null,
       "id_name_template": null
+    },
+    {
+      "id": "layer_armor_megamendung_pauldron_sash",
+      "name": "68. [Light Armor] Pauldron Asimetris Mega Mendung, Selendang Sampir Bayu & 3 Ether Vials (Outfit 157)",
+      "category": "layer_accessory",
+      "description": "Pelindung bahu kanan asimetris ukiran awan Mega Mendung perak-akasia, bahu kiri bertali kulit tipis, selendang sutra tipis zamrud Sampir Bayu, dan 3 botol mikro katalis eterik.",
+      "prompt_fragment": "an asymmetrical single lightweight Mega Mendung silver-etched pauldron on her right shoulder with a slim leather strap on her bared left shoulder, plus a sheer emerald Sampir Bayu waist sash holding three miniature glass elixir vials",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "pauldron",
+        "sash",
+        "vials"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "layer_armor_lunar_underbust_harness",
+      "name": "69. [Light Armor] Open-Back Underbust Harness Akasia-Perak & Garter-Holster Paha Katalis (Outfit 158)",
+      "category": "layer_accessory",
+      "description": "Pelindung rusuk open-back underbust pahatan kayu akasia hitam & perak 925 yang tidak menutupi punggung terbuka, dipadu sabuk paha garter-holster kulit matte penyimpan botol kristal katalis.",
+      "prompt_fragment": "a sleek open-back underbust dark acacia-wood and brushed sterling silver ribcage harness fastening cleanly at the front-sides without obstructing her bare back, paired with a functional matte-black leather thigh garter-holster holding miniature crystal catalyst vials",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "harness",
+        "open_back",
+        "garter",
+        "tactical"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "layer_armor_purnama_silk_drape_choker",
+      "name": "70. [Light Armor] Silver Rune Choker & Detached Sheer Moon-Silk Sleeves (Outfit 159)",
+      "category": "layer_accessory",
+      "description": "Choker perak ukir aksara Sunda penstabil aliran mana leher berpadu lengan sutra zamrud-perak terpisah bermanset pelat perak yang membiarkan Tridatu & cincin perak bebas.",
+      "prompt_fragment": "an engraved ancient Sundanese silver rune choker stabilizing neck mana flow paired with detached sheer emerald-silver arm sleeves locked into sleek silver-plated wrist cuffs leaving her left Tridatu bracelet and silver pinky ring unobstructed",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "choker",
+        "sleeves",
+        "lunar"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
     }
   ],
   "footwear": [
@@ -7817,6 +8096,63 @@
         "pumps",
         "stiletto",
         "espresso"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "footwear_armor_obsidian_silver_thigh_boots",
+      "name": "46. [Light Armor] Thigh-High Obsidian Suede Silent-Grip Boots & Pelat Perak (Outfit 157/158/160/162)",
+      "category": "footwear",
+      "description": "Sepatu bot tempur thigh-high kulit suede obsidian pas paha bersol karet senyap Cikalong hak balok rendah dengan pelat tulang kering perak tipis dan celah tali mata kaki Silent Anklet.",
+      "prompt_fragment": "thigh-high fitted matte obsidian suede-leather silent-grip combat boots with sturdy low 3cm block heels, sleek brushed-silver shin plates, and an open-strap right ankle cutout integrating her Silent Anklet",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "boots",
+        "thigh_high",
+        "silent"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "footwear_armor_celestial_silver_greave_boots",
+      "name": "47. [Light Armor] Knee-High Strappy Brushed-Silver Filigree Greave Boots (Outfit 159)",
+      "category": "footwear",
+      "description": "Sepatu bot greave bertali setinggi lutut berfiligree perak bulan yang memamerkan pendaran emas The Silent Anklet di mata kaki kanan.",
+      "prompt_fragment": "knee-high strappy brushed-silver filigree greave combat boots showcasing the golden glow of her Silent Anklet",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "boots",
+        "silver",
+        "lunar"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "footwear_armor_maenpo_cikalong_combat_boots",
+      "name": "48. [Light Armor] Knee-High Flat Flexible Agile Combat Boots (Outfit 161)",
+      "category": "footwear",
+      "description": "Sepatu bot tempur setinggi lutut kulit hitam matte bersol datar ergonomis ultra-fleksibel untuk kelincahan penuh dengan celah konduktor Silent Anklet.",
+      "prompt_fragment": "flexible flat-soled ergonomic knee-high matte black leather combat boots with an open-strap right ankle conduit for her Silent Anklet",
+      "is_one_piece": false,
+      "style_tags": [
+        "armor",
+        "arcana",
+        "boots",
+        "silat",
+        "flat"
       ],
       "color_palette": null,
       "default_color_id": null,
@@ -9866,6 +10202,90 @@
         "outer_bottom": "outer_bottom_asia_korea_organza_chima",
         "layer_accessory": null,
         "footwear": "footwear_biz_cream_pointed_slingbacks",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_armor_srikandi_bayu_arcana",
+      "name": "147. [Light Armor] Zirah Stagen Parahyangan — Srikandi Bayu Arcana (Outfit 157)",
+      "description": "Korset zirah stagen obsidian-zamrud + high-cut obsidian leotard base & rok tasset Parang belah tinggi + pauldron Mega Mendung & Sampir Bayu + thigh-high silent-grip boots perak.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_armor_srikandi_cuirass",
+        "outer_bottom": "outer_bottom_armor_parang_tasset_shorts",
+        "layer_accessory": "layer_armor_megamendung_pauldron_sash",
+        "footwear": "footwear_armor_obsidian_silver_thigh_boots",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_armor_shadow_weave_tactician",
+      "name": "148. [Light Armor] Zirah Malam Dipatiukur — Shadow-Weave Lunar Tactician (Outfit 158)",
+      "description": "Bodysuit kompresi obsidian-zamrud full-backless & panel sheer samping perut hingga tengah paha (one-piece) + open-back underbust harness akasia-perak & garter-holster + thigh-high silent-grip boots.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_armor_shadow_weave_bodysuit",
+        "outer_bottom": null,
+        "layer_accessory": "layer_armor_lunar_underbust_harness",
+        "footwear": "footwear_armor_obsidian_silver_thigh_boots",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_armor_purnama_sidhi_valkyrie",
+      "name": "149. [Light Armor] Zirah Purnama Sidhi — Celestial Silver Valkyrie (Outfit 159)",
+      "description": "Bustier cuirass mutiara-perak + high-cut armored bikini briefs perak & tirai kabut bulan belah dua + rune choker & detached sheer sleeves + knee-high silver greave boots.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_armor_purnama_silver_bustier",
+        "outer_bottom": "outer_bottom_armor_purnama_moonsilk_drape",
+        "layer_accessory": "layer_armor_purnama_silk_drape_choker",
+        "footwear": "footwear_armor_celestial_silver_greave_boots",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_armor_tirta_salju_sentinel",
+      "name": "150. [Light Armor] Zirah Embun Safir — Tirta Salju Frost Sentinel (Outfit 160)",
+      "description": "Bodice lamellar sisik safir-perak bahu terbuka + rok mini tempur kulit safir belah tinggi & compression shorts + thigh-high boots pelat perak.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_black_lace_cheeky",
+        "outer_top": "outer_top_armor_tirta_salju_bodice",
+        "outer_bottom": "outer_bottom_armor_tirta_sapphire_miniskirt",
+        "layer_accessory": null,
+        "footwear": "footwear_armor_obsidian_silver_thigh_boots",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_armor_maenpo_cikalong_striker",
+      "name": "151. [Light Armor] Zirah Kinetik Silat — Maenpo Cikalong Duelist (Outfit 161)",
+      "description": "Rompi zirah silat quilted cropped deep-V + high-cut armored bikini-cut battle bottom Parang emas berpelindung pinggul & selendang Tridatu + boots silat sol datar fleksibel.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_armor_maenpo_cropped_vest",
+        "outer_bottom": "outer_bottom_armor_maenpo_martial_shorts",
+        "layer_accessory": null,
+        "footwear": "footwear_armor_maenpo_cikalong_combat_boots",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_armor_akasia_wulung_sovereign",
+      "name": "152. [Light Armor] Zirah Pasak Sukma — Akasia Wulung Sovereign (Outfit 162)",
+      "description": "Korset kayu akasia wulung & beludru burgundy off-shoulder + leotard high-cut hip tassets emas & jubah rok open-front + thigh-high boots pelat perak.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_black_lace_cheeky",
+        "outer_top": "outer_top_armor_akasia_sovereign_corset",
+        "outer_bottom": "outer_bottom_armor_akasia_openfront_train",
+        "layer_accessory": null,
+        "footwear": "footwear_armor_obsidian_silver_thigh_boots",
         "inner_visibility": "hidden"
       }
     }
