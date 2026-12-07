@@ -1202,7 +1202,7 @@
       "id": "shot_turnaround_4views",
       "name": "1. Master Turnaround Sheet (4 Sudut Pandang Konsisten - 16:9)",
       "description": "Tampak Depan, 3/4, Samping, dan Belakang dalam satu lembar acuan proporsional.",
-      "prompt_fragment": "horizontal wide composition displaying 4 full-body views in consistent proportions: Front View, Three-Quarter (3/4) View, Side Profile View, and Back View of the same character on a clean neutral studio backdrop",
+      "prompt_fragment": "horizontal wide composition displaying 4 full-body views in consistent proportions: Front View, Three-Quarter (3/4) View, Side Profile View (facing strictly to the right in one unified direction from head to toe—nose, chest, waist, hips, knees, and toes all aligned rightward with zero torso or pelvis twist), and 180-degree Back View of the same character on a clean neutral studio backdrop with straight upper-to-lower anatomical alignment",
       "category": "shot_type",
       "extra": {
         "ar": "16:9",
@@ -1257,7 +1257,7 @@
       "id": "shot_pose_master_reference_sheet",
       "name": "6. Pose Master Reference Sheet (Hero Pose & Berbagai Sudut - 16:9)",
       "description": "Lembar acuan pose master memadukan 1 hero pose utama penuh wibawa dengan berbagai sudut pandang konsisten (depan, 3/4, samping, dan belakang).",
-      "prompt_fragment": "horizontal 16:9 pose master character reference sheet featuring one prominent full-body dynamic hero pose centerpiece alongside consistent multi-angle full-body turnaround views (Front View, Three-Quarter 3/4 View, Side Profile View, and Back View) and a close-up expression inset of the exact same character in identical proportions and attire on a clean neutral studio backdrop",
+      "prompt_fragment": "horizontal 16:9 pose master character reference sheet featuring one prominent full-body dynamic hero pose centerpiece alongside consistent multi-angle full-body turnaround views (Front View, Three-Quarter 3/4 View, Side Profile View facing strictly to the right with head, chest, waist, hips, knees, and toes aligned in one unified rightward direction and zero torso or pelvis twist, and 180-degree Back View) and a close-up expression inset of the exact same character in identical proportions, straight upper-to-lower anatomical alignment, and attire on a clean neutral studio backdrop",
       "category": "shot_type",
       "extra": {
         "ar": "16:9",
@@ -1571,7 +1571,7 @@
       "title": "Close-Up Headshot — Tampak Samping 90° (Side Profile)",
       "angle_visibility": "side_profile",
       "aspect_ratio": "1:1",
-      "framing_prompt": "Close-up studio facial portrait capturing head, neck, and upper shoulders in a strict 90-degree side profile view, looking directly sideways across the frame, clearly defining nose bridge silhouette, eyelashes, chin profile, and side hair/headwear silhouette",
+      "framing_prompt": "Close-up studio facial portrait capturing head, neck, and upper shoulders in a strict 90-degree side profile view facing strictly to the right, looking directly to the right across the frame with head, neck, and shoulders aligned in the same rightward direction (zero neck or shoulder twist), clearly defining nose bridge silhouette, eyelashes, chin profile, and side hair/headwear silhouette",
       "is_master_anchor": false,
       "needs_body_anchor": false
     },
@@ -1623,7 +1623,7 @@
       "title": "Setengah Badan — Tampak Samping 90° (Side Profile)",
       "angle_visibility": "side_profile",
       "aspect_ratio": "2:3",
-      "framing_prompt": "Medium half-body studio portrait framed from top of head down to upper thighs in a strict 90-degree side profile view, standing upright facing sideways, clearly showcasing side posture, sleeve drape, and upper-body side silhouette",
+      "framing_prompt": "Medium half-body studio portrait framed from top of head down to upper thighs in a strict 90-degree side profile view facing strictly to the right, standing upright with head, chest, waist, hips, and upper thighs all aligned in the exact same rightward direction with zero torso or hip twist, clearly showcasing side posture, sleeve drape, and upper-body side silhouette",
       "is_master_anchor": false,
       "needs_body_anchor": false
     },
@@ -1675,7 +1675,7 @@
       "title": "Full-Body — Tampak Samping 90° (Side Profile)",
       "angle_visibility": "side_profile",
       "aspect_ratio": "2:3",
-      "framing_prompt": "Full-length vertical full-body standing studio shot capturing the entire figure from head to toe in a strict 90-degree side profile view, body and face facing directly sideways, clearly revealing full-length side silhouette, posture alignment, and footwear profile",
+      "framing_prompt": "Full-length vertical full-body standing studio shot capturing the entire figure from head to toe in a strict 90-degree side profile view facing strictly to the right, with nose, chest, waist, hips, knees, and toes all aligned continuously facing to the right in one straight anatomical plane (zero torso twist, zero reversed pelvis or legs), clearly revealing full-length side silhouette, posture alignment, and footwear profile",
       "is_master_anchor": false,
       "needs_body_anchor": true
     },
@@ -1727,7 +1727,7 @@
       "title": "Hero Pose — Side Profile Action Silhouette",
       "angle_visibility": "side_profile",
       "aspect_ratio": "2:3",
-      "framing_prompt": "Full-length dramatic hero pose shot in a crisp 90-degree side profile angle, forward-stepping heroic silhouette with poised shoulders, subtle wind motion in attire, and strong dramatic rim lighting along her profile from head to toe",
+      "framing_prompt": "Full-length dramatic hero pose shot in a crisp 90-degree side profile angle facing strictly to the right, forward-stepping heroic silhouette with head, torso, hips, knees, and feet aligned cohesively facing to the right (zero anatomically reversed torso or pelvis twist), poised shoulders, subtle wind motion in attire, and strong dramatic rim lighting along her profile from head to toe",
       "is_master_anchor": false,
       "needs_body_anchor": true
     },
@@ -1779,7 +1779,7 @@
       "title": "Memegang Properti — Tampak Samping 90° (Side Profile)",
       "angle_visibility": "side_profile",
       "aspect_ratio": "2:3",
-      "framing_prompt": "Medium-to-three-quarter body studio character shot in a clean 90-degree side profile view, {prop_desc}, showing the prop held clearly in front of her silhouette with natural arm extension and hand anatomy",
+      "framing_prompt": "Medium-to-three-quarter body studio character shot in a clean 90-degree side profile view facing strictly to the right, {prop_desc}, with head, chest, waist, and hips aligned cohesively in the same rightward direction (zero torso or hip twist), showing the prop held clearly in front of her silhouette with natural arm extension and hand anatomy",
       "is_master_anchor": false,
       "needs_body_anchor": true
     },
@@ -1798,7 +1798,7 @@
     }
   ],
   "single_frame_positive_guard": "Single standalone image of one solo person only, centered full-frame composition, no split screen, no multi-angle grid, no turnaround sheet, no collage, no duplicate character. Strictly NO text anywhere in the image: no letters, no words, no labels, no titles, no banners, no captions, no typography, no logos, no watermarks, no signatures, no numbers, and no written name tags.",
-  "single_frame_negative_guard": "multiple views, split screen, collage, grid, turnaround sheet, character sheet, multiple people, duplicate character, inset panel, text, text overlay, letters, words, typography, title, header, banner, label, caption, subtitle, logo, watermark, signature, name tag, writing, numbers, UI, gradient background, textured background, studio furniture, room interior, patterned backdrop, green color spill",
+  "single_frame_negative_guard": "multiple views, split screen, collage, grid, turnaround sheet, character sheet, multiple people, duplicate character, inset panel, twisted torso, backwards pelvis, reversed hips, upper and lower body facing opposite directions, broken spine, anatomically reversed legs, text, text overlay, letters, words, typography, title, header, banner, label, caption, subtitle, logo, watermark, signature, name tag, writing, numbers, UI, gradient background, textured background, studio furniture, room interior, patterned backdrop, green color spill",
   "chroma_green_backdrop": "Backdrop & Lighting: Solid uniform flat pure chroma-key green screen background (#00FF00, pure RGB 0,255,0 green) seamlessly covering the entire background and ground plane with zero gradients, zero textures, zero furniture, and zero background clutter. Clean neutral even studio key lighting on the subject with crisp edge separation and strictly zero green color spill onto skin, hair, hijab, or attire. Strictly no text, no letters, no logos, no captions, and no watermarks anywhere in the image.",
   "no_hairpin_negative_tokens": "wooden hairpin, hairpin, hair stick, kanzashi, hair ornament, hair brooch",
   "default_hijab_fallback_attire_id": "attire_modest_ivory_longsleeve_mockneck",
@@ -1828,7 +1828,7 @@
       "filename_suffix": "side_profile",
       "angle_visibility": "side_profile",
       "aspect_ratio": "2:3",
-      "framing_prompt": "Medium half-body studio portrait framed cleanly from top of head down to upper thighs and hips in a strict 90-degree side profile view, standing upright facing directly sideways without turning toward camera, clearly defining nose bridge silhouette, chin contour, side posture, and the complete side profile of her hairstyle or hijab"
+      "framing_prompt": "Medium half-body studio portrait framed cleanly from top of head down to upper thighs and hips in a strict 90-degree side profile view facing strictly to the right, standing upright with head, nose, chest, waist, and hips all aligned continuously in the exact same rightward direction without turning toward camera (zero torso twist, zero reversed hips), clearly defining nose bridge silhouette, chin contour, side posture, and the complete side profile of her hairstyle or hijab"
     },
     {
       "id": "back",

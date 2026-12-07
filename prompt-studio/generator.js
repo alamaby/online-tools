@@ -1026,7 +1026,7 @@
       }
       if (angleVisibility === 'side_profile') {
         return {
-          text: `Character: ${baseId}. Skin & Complexion: ${skin.prompt_fragment || ''}. Facial Profile: ${face.prompt_fragment || ''}, ${detail.prompt_fragment || ''}, seen in strict 90-degree side profile looking sideways. Eyes & Expression (Profile): ${eyes.prompt_fragment || ''}; ${expr.prompt_fragment || ''}, viewed strictly from the side without turning toward camera. ${hairDesc}.`,
+          text: `Character: ${baseId}. Skin & Complexion: ${skin.prompt_fragment || ''}. Facial Profile: ${face.prompt_fragment || ''}, ${detail.prompt_fragment || ''}, seen in strict 90-degree side profile facing strictly to the right. Eyes & Expression (Profile): ${eyes.prompt_fragment || ''}; ${expr.prompt_fragment || ''}, viewed strictly from the side facing right without turning toward camera. Body Alignment Lock (Anti-Twist): entire body from head, nose, chest, waist, and hips down to knees and toes strictly facing the exact same rightward direction in one unified plane, zero torso twist, zero reversed pelvis or legs. ${hairDesc}.`,
           isHijab: hijab,
         };
       }
@@ -1389,7 +1389,7 @@
             filename_suffix: 'side_profile',
             angle_visibility: 'side_profile',
             aspect_ratio: '2:3',
-            framing_prompt: 'Medium half-body studio portrait framed cleanly from top of head down to upper thighs and hips in a strict 90-degree side profile view looking sideways',
+            framing_prompt: 'Medium half-body studio portrait framed cleanly from top of head down to upper thighs and hips in a strict 90-degree side profile view facing strictly to the right, head, chest, waist, and hips aligned continuously rightward with zero torso or hip twist',
           },
           {
             id: 'back',

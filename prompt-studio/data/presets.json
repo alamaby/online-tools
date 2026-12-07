@@ -11,7 +11,7 @@
   "familiar_bolang_concise": "Accompanied by Aki Bolang, a chubby 7.2kg fluffy three-color calico cat with wise amber-gold eyes.",
   "lunar_ward_layer": "Passive Lunar Ward porcelain-light veil: a faint serene silvery-blue translucent sheen resting on her radiant porcelain-bright fair skin, cool celestial glow like moonlight on translucent complexion, never a hard geometric combat dome.",
   "lunar_ward_concise": "Faint passive Lunar Ward silvery-blue porcelain-skin glow.",
-  "negative_prompt_default": "low quality, blurry, distorted anatomy, bad hands, missing fingers, extra fingers, disfigured face, deformed eyes, flat cel-shaded 2D cartoon, turnaround diagram, blueprint, watermark, signature, text error, cropped out, tan skin, dark skin, yellowish skin, sunburn, heavy makeup, vulgarity, western features",
+  "negative_prompt_default": "low quality, blurry, distorted anatomy, twisted torso, backwards pelvis, reversed hips, upper and lower body facing opposite directions, broken spine, bad hands, missing fingers, extra fingers, disfigured face, deformed eyes, flat cel-shaded 2D cartoon, turnaround diagram, blueprint, watermark, signature, text error, cropped out, tan skin, dark skin, yellowish skin, sunburn, heavy makeup, vulgarity, western features",
   "aspect_ratios": [
     {
       "id": "16:9",
@@ -1421,7 +1421,7 @@
     {
       "id": "armor_shadow_weave_tactician",
       "name": "158. [Light Armor] Zirah Malam Dipatiukur — Shadow-Weave Lunar Tactician",
-      "prompt_text": "A sleek urban-fantasy arcane tactical light armor ensemble ('Shadow-Weave Lunar Tactician') sculpted tightly to her slender hourglass curves: a second-skin matte obsidian and deep emerald-teal compression bodysuit subtly patterned with microscopic Parang batik weave, featuring a dramatic full backless rear design exposing her entire smooth radiant porcelain back all the way down to her lower back and waistline, paired with a collarbone keyhole cutout and continuous sculpted sheer obsidian-mesh side panels running uninterruptedly from the sides of her midriff and narrow waist down over her curved hips all the way to her mid-thighs, all rimmed with faint glowing sapphire-silver Lunar Ward threads against her porcelain-bright skin; layered with a sleek open-back underbust dark acacia-wood and brushed sterling silver ribcage harness fastening cleanly at the front-sides without obstructing her bare back, sleek fingerless tactical obsidian vambraces with a left-wrist Tridatu cutout and free pinky ring articulation, a functional matte-black leather thigh garter-holster holding miniature crystal catalyst vials, and over-the-knee silent-grip black tactical stretch boots with a sturdy low 3cm block heel and silver ankle conduit. No bulky steel plate, no helmet.",
+      "prompt_text": "A sleek urban-fantasy arcane tactical light armor ensemble ('Shadow-Weave Lunar Tactician') sculpted tightly to her slender hourglass curves, designed with a striking front-versus-back visual contrast: a second-skin matte obsidian and deep emerald-teal compression bodysuit subtly patterned with microscopic Parang batik weave, fully covering her entire front from a sleek high closed mock-neck collar down across her torso with full-length fitted long sleeves seamlessly extending into tight full-finger gloves that completely cover both palms and every single finger to the fingertips (no fingerless gloves, zero bare skin on arms, hands, or fingers), leaving ONLY a sharp collarbone keyhole cutout at the upper chest; in dramatic contrast, the back features a sweeping full backless rear design completely exposing her entire smooth radiant porcelain back all the way down to her lower back and waistline, paired with continuous sculpted sheer obsidian-mesh side panels running uninterruptedly from the sides of her midriff and narrow waist down over her curved hips all the way to her mid-thighs, all rimmed with faint glowing sapphire-silver Lunar Ward threads against her porcelain-bright skin; layered with a sleek open-back underbust dark acacia-wood and brushed sterling silver ribcage harness fastening cleanly at the front-sides without obstructing her bare back, slim obsidian forearm vambraces over the long sleeves (with her Tridatu bracelet and silver pinky ring worn cleanly over the ultra-thin second-skin glove), a functional matte-black leather thigh garter-holster holding miniature crystal catalyst vials, and over-the-knee silent-grip black tactical stretch boots with a sturdy low 3cm block heel and silver ankle conduit. No bulky steel plate, no helmet.",
       "category": "arcane_armor",
       "modest_compatible": false,
       "extra": null
@@ -2816,7 +2816,7 @@
     {
       "id": "pose_master_reference_sheet_hero_angles",
       "name": "160. [Reference Sheet] Master Pose Reference Sheet (Hero Pose & Berbagai Sudut)",
-      "prompt_text": "Master character reference sheet with hero pose and multi-angle views. Clean organized character design model sheet layout featuring one prominent full-body dynamic hero pose centerpiece alongside four consistent smaller full-body turnaround views (front view, three-quarter 3/4 view, side profile view, and back view) and a crisp upper-body expression inset, maintaining strict anatomical proportions, facial identity, hairstyle, and identical outfit continuity across every angle.",
+      "prompt_text": "Master character reference sheet with hero pose and multi-angle views. Clean organized character design model sheet layout featuring one prominent full-body dynamic hero pose centerpiece alongside four consistent smaller full-body turnaround views (front view, three-quarter 3/4 view, strict 90-degree side profile view facing strictly to the right with head, chest, waist, hips, knees, and toes aligned in one unified rightward direction and zero torso or pelvis twist, and 180-degree back view) and a crisp upper-body expression inset, maintaining strict anatomical proportions, straight upper-to-lower body alignment, facial identity, hairstyle, and identical outfit continuity across every angle.",
       "category": null,
       "extra": null
     }
@@ -2923,7 +2923,7 @@
     {
       "id": "angle_golden_hour_rim_side",
       "name": "15. [Medsos] Pure Side Profile Rim-Lit (Profil Samping Siluet Cahaya)",
-      "prompt_text": "Exact side profile silhouette shot rim-lit by golden sunset rays, tracing the contour of long eyelashes, nose bridge, lips, chin, and slender neckline.",
+      "prompt_text": "Exact 90-degree pure side profile silhouette shot facing strictly to the right, rim-lit by golden sunset rays, tracing the contour of long eyelashes, nose bridge, lips, chin, and slender neckline, with head, shoulders, torso, hips, knees, and feet strictly aligned facing the same rightward direction with zero torso or hip twist.",
       "category": null,
       "extra": null
     },

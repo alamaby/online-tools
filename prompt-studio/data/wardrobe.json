@@ -3302,15 +3302,16 @@
     },
     {
       "id": "outer_top_armor_shadow_weave_bodysuit",
-      "name": "145. [One-Piece Light Armor] Bodysuit Kompresi Full-Backless & Long Side-Sheer Shadow-Weave (Outfit 158)",
+      "name": "145. [One-Piece Light Armor] Bodysuit Full-Glove Depan Tertutup, Full-Backless & Long Side-Sheer Shadow-Weave (Outfit 158)",
       "category": "outer_top",
-      "description": "Bodysuit kompresi second-skin obsidian & zamrud gelap bermotif Parang mikro dengan punggung full backless mengekspos seluruh punggung hingga belakang pinggang, panel sheer mesh samping memanjang dari samping perut & pinggang terus hingga tengah paha berpendar safir-perak Lunar Ward, dan vambrace fingerless.",
-      "prompt_fragment": "a second-skin matte obsidian and deep emerald-teal arcane compression bodysuit subtly patterned with microscopic Parang batik weave, featuring a dramatic full backless rear design exposing her entire smooth porcelain back all the way down to her lower back and waistline, a collarbone keyhole cutout, and continuous sculpted sheer obsidian-mesh side panels running uninterruptedly from the sides of her midriff and narrow waist down over her curved hips to her mid-thighs rimmed with faint glowing sapphire-silver Lunar Ward threads, paired with sleek fingerless obsidian vambraces keeping her left Tridatu wrist and silver pinky ring unobstructed",
+      "description": "Bodysuit kompresi second-skin obsidian & zamrud gelap bermotif Parang mikro dengan efek kontras depan tertutup penuh berkerah tinggi & lengan panjang menyatu sarung tangan menutup seluruh telapak hingga setiap ujung jari (hanya menyisakan keyhole dada), punggung full backless mengekspos seluruh punggung hingga belakang pinggang, dan panel sheer mesh samping dari samping perut hingga tengah paha.",
+      "prompt_fragment": "a second-skin matte obsidian and deep emerald-teal arcane compression bodysuit subtly patterned with microscopic Parang batik weave creating a striking front-versus-back contrast: fully covered across her entire front from a sleek high closed mock-neck collar with full-length fitted sleeves seamlessly extending into tight full-finger gloves covering both palms and every single fingertip (no fingerless gloves, zero bare skin on arms, hands, or fingers), leaving ONLY a sharp collarbone keyhole cutout at the upper chest; in dramatic contrast, featuring a sweeping full backless rear design exposing her entire smooth porcelain back all the way down to her lower back and waistline, and continuous sculpted sheer obsidian-mesh side panels running uninterruptedly from the sides of her midriff and narrow waist down over her curved hips to her mid-thighs rimmed with faint glowing sapphire-silver Lunar Ward threads, paired with slim obsidian forearm vambraces worn over the long sleeves",
       "is_one_piece": true,
       "style_tags": [
         "armor",
         "arcana",
         "bodysuit",
+        "full_gloves",
         "backless",
         "sheer_side",
         "tactical",
@@ -10222,7 +10223,7 @@
     {
       "id": "recipe_armor_shadow_weave_tactician",
       "name": "148. [Light Armor] Zirah Malam Dipatiukur — Shadow-Weave Lunar Tactician (Outfit 158)",
-      "description": "Bodysuit kompresi obsidian-zamrud full-backless & panel sheer samping perut hingga tengah paha (one-piece) + open-back underbust harness akasia-perak & garter-holster + thigh-high silent-grip boots.",
+      "description": "Bodysuit kompresi obsidian-zamrud depan tertutup full-glove hingga ujung jari, punggung full-backless & panel sheer samping perut hingga tengah paha (one-piece) + open-back underbust harness akasia-perak & garter-holster + thigh-high silent-grip boots.",
       "slots": {
         "inner_top": "inner_top_none",
         "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
