@@ -901,6 +901,8 @@
     if (categoryId && categoryId !== 'all') {
       if (categoryId === 'modest_hijab') {
         items = items.filter(o => o.category === 'modest_hijab' || o.modest_compatible === true);
+      } else if (categoryId === 'backless_openback') {
+        items = items.filter(o => o.category === 'backless_openback' || o.backless_openback === true);
       } else {
         items = items.filter(o => o.category === categoryId);
       }
@@ -1102,7 +1104,9 @@
       const outfitItem = (presets.outfits || []).find(o => o.id === state.outfit_id);
       const belongs = curCat === 'modest_hijab'
         ? Boolean(outfitItem && (outfitItem.category === 'modest_hijab' || outfitItem.modest_compatible))
-        : Boolean(outfitItem && outfitItem.category === curCat);
+        : curCat === 'backless_openback'
+          ? Boolean(outfitItem && (outfitItem.category === 'backless_openback' || outfitItem.backless_openback))
+          : Boolean(outfitItem && outfitItem.category === curCat);
       if (outfitItem && !belongs) {
         $('select-outfit-category').value = 'all';
         updateOutfitDropdown('all');

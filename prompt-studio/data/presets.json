@@ -72,9 +72,14 @@
   ],
   "outfit_categories": {
     "all": {
-      "name": "🌟 Seluruh Katalog Busana (162 Outfits - Full Catalog)",
-      "badge": "Full Catalog (162)",
-      "desc": "Menguji seluruh 162 busana yang tersedia secara komparatif dari outfit #1 sampai #162."
+      "name": "🌟 Seluruh Katalog Busana (167 Outfits - Full Catalog)",
+      "badge": "Full Catalog (167)",
+      "desc": "Menguji seluruh 167 busana yang tersedia secara komparatif dari outfit #1 sampai #167."
+    },
+    "backless_openback": {
+      "name": "🦋 Koleksi Backless & Open-Back Elegance (24 Outfits)",
+      "badge": "Backless & Open-Back (24)",
+      "desc": "24 busana punggung terbuka (5 koleksi baru Modest-Front Full-Backless #163–#167 + 19 busana eksisting non-pantai yang eksplisit backless/open-back)."
     },
     "arcane_armor": {
       "name": "🛡️ Koleksi Light Armor Magis & Zirah Arcana (6 Outfits)",
@@ -144,6 +149,7 @@
       "prompt_text": "A tailored slim-fit mint sage-green V-neck retail vest featuring princess seams and cream edge trim, fitting snugly around her slender waist with an adjustable back-cinch buckle; layered over a fitted ivory-white short-sleeved collared polo shirt; magnetic acrylic nametag pinned to the LEFT CHEST reading 'ALUNA'; an espresso-brown canvas barista half-apron tied with a neat bow at the natural high waist with an enamel 'Pojok Bumi' pin; high-waisted black stretch slim-straight cotton trousers cut cleanly at the ankle; and sleek black canvas sneakers with ergonomic white soles.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -152,6 +158,7 @@
       "prompt_text": "A form-fitting ribbed sand-beige mock-neck long-sleeve knit top tucked into high-waisted dark caramel corduroy slim-straight trousers with a slender dark brown leather belt, layered with a tailored cropped washed-indigo vintage denim jacket hitting cleanly at the waistline, paired with sleek black leather low-ankle boots, and an off-white canvas tote bag.",
       "category": "canon_bumimart",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -160,6 +167,7 @@
       "prompt_text": "A form-fitting ribbed sleeveless black knit crew-neck top accentuating her slender waist; a lightweight light denim-blue cotton linen shirt tied casually around her narrow waist with sleeves knotted neatly in front; high-waisted sand-beige relaxed-straight cotton culotte trousers cinched with a slim woven belt; sleek black canvas sneakers, and a canvas tote bag.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -168,6 +176,7 @@
       "prompt_text": "A form-fitting vanilla-cream ribbed knit mock-neck top with three-quarter sleeves; a high-waisted charcoal-gray A-line pleated midi-skirt falling gracefully to mid-calf with a slim leather belt; an espresso-brown canvas half-apron tied neatly at the natural high waist featuring an enamel 'Pojok Bumi' pin; magnetic acrylic name tag on the LEFT CHEST; and clean black canvas sneakers.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -176,6 +185,7 @@
       "prompt_text": "A form-fitting stealth black ribbed knit crew-neck top tucked into tailored dark charcoal stretch cargo trousers with reinforced knees, fitted tactical canvas belt, and silent low-profile black grip sneakers.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -184,6 +194,7 @@
       "prompt_text": "A traditional dark emerald-green Kutubaru kebaya with intricate gold floral embroidery hugging her natural curves, a golden-copper woven stagen sash binding her waist, a tailored straight Parang-Priangan black-and-gold batik wrap skirt, and dark emerald velvet slippers.",
       "category": "canon_bumimart",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -192,6 +203,7 @@
       "prompt_text": "A fitted modern snow-white French lace encim kebaya with delicate floral embroidery and miniature pearl buttons, semi-translucent over modest lining; paired with a navy-blue silk Mega Mendung Parahyangan batik wrap skirt with an elegant side slit revealing a graceful glimpse of leg, barefoot on warm polished wood.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -200,6 +212,7 @@
       "prompt_text": "A backless terracotta-orange silk halter top tying gracefully behind her slender neck, revealing a smooth radiant porcelain-bright back; paired with a high-waisted black tailored pencil skirt with a high side thigh slit; minimalist strappy black block-heel sandals.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -208,6 +221,7 @@
       "prompt_text": "A soft baby-blue off-shoulder Sabrina neckline ribbed bodycon knit dress hugging her slender feminine hourglass silhouette cleanly to mid-thigh, paired with white slip-on canvas shoes.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -216,6 +230,7 @@
       "prompt_text": "A fitted pastel sage-mint cropped athletic tank top paired with high-waisted raw-hem distressed light blue denim shorts and white running sneakers.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -224,6 +239,7 @@
       "prompt_text": "A comfortable fitted soft ribbed heather-gray cotton camisole tank top tucked into loose breathable cream flannel drawstring lounge shorts, barefoot.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -232,6 +248,7 @@
       "prompt_text": "A seductive form-fitting black floral lace corset bustier with delicate structured boning accentuating her slender tapered waist, a scalloped sweetheart neckline framing her smooth radiant porcelain decolletage, paired with an ultra-high thigh-slit flowing black silk maxi skirt revealing her long fair legs, and strappy black stiletto heels.",
       "category": "alluring_party",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -240,6 +257,7 @@
       "prompt_text": "A body-hugging ruby-red silk jacquard cheongsam qipao with intricate golden floral embroidery, featuring an alluring teardrop keyhole chest cutout, a sleeveless cut showing porcelain shoulders, and daring hip-high side slits revealing radiant fair thighs and feminine curves, paired with red satin ankle-strap pumps.",
       "category": "alluring_party",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -248,6 +266,7 @@
       "prompt_text": "A fitted midnight-navy sheer mesh illusion halter mini bodycon dress, featuring seductive sheer geometric panels along the ribs and tapered waist, a deep open back exposing porcelain skin, plunging halter neckline, hugging every natural hourglass curve cleanly to mid-thigh, paired with minimalist metallic silver heels.",
       "category": "alluring_party",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -256,6 +275,7 @@
       "prompt_text": "A strapless form-fitting champagne-gold silk kemben bustier tightly contouring her bust and slender waist, leaving porcelain shoulders and collarbone fully bare; paired with a sheer chiffon-lined golden Songket wrap skirt with a daring high side slit, delicate gold anklet, barefoot on polished teakwood.",
       "category": "alluring_party",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -264,6 +284,7 @@
       "prompt_text": "A revealing deep emerald-green minimalist triangle halter bikini top accentuating feminine contours, matching low-rise side-tie bikini bottoms, draped loosely with an unbelted translucent white floral silk kimono robe slipping sensually off one porcelain shoulder, dewy glowing sunlit skin.",
       "category": "alluring_party",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -272,6 +293,7 @@
       "prompt_text": "A tight, semi-translucent white ribbed scoop-neck cropped tank top clinging to her feminine curves and revealing a toned midriff; paired with ultra-short frayed light-wash denim daisy dukes hugging her hips and thighs; glistening dewy porcelain skin, barefoot.",
       "category": "alluring_party",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -280,6 +302,7 @@
       "prompt_text": "A high-fashion glossy obsidian-black monokini with dramatic geometric front and waist cutouts emphasizing her narrow hourglass waistline, a deep plunging neckline, draped around the hips with a sheer fluttering black chiffon sarong wrap, radiant porcelain skin.",
       "category": "alluring_party",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -288,6 +311,7 @@
       "prompt_text": "A tight, figure-sculpting champagne-blush ruched mesh off-shoulder mini dress, Bardot neckline revealing smooth porcelain shoulders, an ultra-short hemline accentuating long fair legs, body-hugging gather folds tracing every curve, paired with nude strappy heels.",
       "category": "alluring_party",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -296,6 +320,7 @@
       "prompt_text": "An alluring sheer black Chantilly lace and mulberry silk babydoll nightgown, featuring a deep scalloped V-neckline, open crisscross back straps, fluttering semi-sheer pleated hem barely skimming the upper thighs, revealing soft glowing porcelain skin, barefoot.",
       "category": "alluring_party",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -304,6 +329,7 @@
       "prompt_text": "A skin-tight matte black and violet leatherette bodysuit with provocative sheer mesh panels along the sides, a deep sweetheart zipper neckline, form-sculpting tailored seams accentuating her feminine hourglass silhouette, paired with thigh-high sleek black boots.",
       "category": "alluring_party",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -312,6 +338,7 @@
       "prompt_text": "An alluring deep crimson-red floral eyelash lace bralette with delicate double cage strappy accents framing her porcelain decolletage, paired with matching high-waisted sheer lace bottoms with slender crisscross hip straps accentuating her narrow waist and feminine curves, glistening fair skin, barefoot.",
       "category": "lingerie_bikini",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -320,6 +347,7 @@
       "prompt_text": "A luxurious royal sapphire-blue silk satin balconette bra with delicate scalloped black lace trimming along the contoured cups, paired with matching high-cut cheeky silk bottoms with thin side straps elongating her long porcelain legs, sleek and form-sculpting, glowing fair skin, barefoot.",
       "category": "lingerie_bikini",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -328,6 +356,7 @@
       "prompt_text": "A breathtaking pure snow-white sheer French floral lace soft-cup triangle bra, unlined and semi-translucent over radiant porcelain skin; matching ultra-delicate sheer lace garter belt cinching her tapered waist with slender hanging straps, low-rise string lace thong bottoms, barefoot.",
       "category": "lingerie_bikini",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -336,6 +365,7 @@
       "prompt_text": "A dazzling champagne-gold metallic foil micro string bikini, featuring minimalist sliding triangle cups hugging her natural bust, ultra-thin side-tie bikini bottoms sitting low on slender hips, exposing glistening sun-kissed porcelain curves, wet dewy skin finish, barefoot.",
       "category": "lingerie_bikini",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -344,6 +374,7 @@
       "prompt_text": "A daring onyx-black sheer micro-mesh bralette framed with sleek architectural faux-leather cage straps and miniature silver O-rings contouring her slender ribcage, matching high-cut sheer mesh thong bottoms with dual hip straps accentuating her feminine waist, radiant porcelain skin, barefoot.",
       "category": "lingerie_bikini",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -352,6 +383,7 @@
       "prompt_text": "An exquisitely fitted dusty-rose sheer silk chiffon and Chantilly lace plunge teddy bodysuit, featuring a deep scalloped V-neckline plunging to the navel, an entirely bare back with delicate crisscross ribbon ties, high-leg Brazilian cut framing soft porcelain hips, barefoot on warm wood.",
       "category": "lingerie_bikini",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -360,6 +392,7 @@
       "prompt_text": "A vibrant electric cobalt-blue underwire halter bikini top offering sculpted balconette lift with a centered cutout bridge, paired with seamless high-waisted 90s French-cut bikini bottoms accentuating her slender waistline and long fair legs, water droplets glistening on smooth porcelain skin.",
       "category": "lingerie_bikini",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -368,6 +401,7 @@
       "prompt_text": "A sultry pastel lavender crushed velvet plunge bra with contrasting sheer black eyelash lace overlays, hugging her natural curves with soft luxurious sheen, paired with matching cheeky crushed velvet bottoms with sheer lace side panels resting softly on smooth porcelain hips, barefoot.",
       "category": "lingerie_bikini",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -376,6 +410,7 @@
       "prompt_text": "A sizzling scarlet-red ruched strapless bandeau bikini top joined by a polished tortoiseshell central ring, revealing flawless bare porcelain shoulders and collarbone; paired with matching low-slung cheeky bikini bottoms with side O-ring accents, glistening sunlit skin, barefoot.",
       "category": "lingerie_bikini",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -384,6 +419,7 @@
       "prompt_text": "A form-fitting midnight-plum stretch satin corset chemise with subtle flexible boning sculpting an hourglass waist, sheer black lace cups, finished with an ultra-short scalloped hemline and attached garter clips barely reaching upper thighs, radiant fair skin, barefoot.",
       "category": "lingerie_bikini",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -392,6 +428,7 @@
       "prompt_text": "Cosplay attire of Yor Forger's Thorn Princess assassin dress: a body-hugging backless black silk mini dress with a plunging sweetheart neckline framed by delicate golden rose thorns, exposing smooth radiant porcelain skin; matching fingerless black leather opera gloves, fitted thigh-high black leather boots with red rosebud lining, and a golden thorn tiara crowning her dark hair bun with the dark acacia hairpin.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -400,6 +437,7 @@
       "prompt_text": "Cosplay attire of Tifa Lockhart from Final Fantasy VII: a form-fitting white ribbed cropped tank top showing a slender toned midriff, paired with a high-waisted black leather mini skirt supported by black tactical suspenders; black-and-red fingerless combat brawler gloves with red elbow guards, sheer black thigh-high socks, and red combat boots, athletic hourglass poise with radiant porcelain complexion.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -408,6 +446,7 @@
       "prompt_text": "Cosplay attire of apprentice mage Fern from Frieren: Beyond Journey's End: an elegant pristine-white high-collar hooded traveling trench coat draped gracefully over a tailored slim-fitting floor-length black inner gown with long sleeves, fastened at the throat with an ornate silver butterfly brooch; sturdy dark brown leather lace-up boots, carrying an arcane wooden staff, serene intelligent mage poise.",
       "category": "cosplay",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -416,6 +455,7 @@
       "prompt_text": "Cosplay attire of Pirate Empress Boa Hancock from One Piece: a daring scarlet-red and gold silk brocade cheongsam gown featuring an ultra-high hip-high side slit revealing long porcelain legs and feminine waist, a plunging scalloped neckline, draped with an imperial white officer's cape lined with plush fur, and gold snake serpent drop earrings.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -424,6 +464,7 @@
       "prompt_text": "Cozy modern cosplay attire of young witch Kiki from Studio Ghibli: a comfortable, flowy dark navy-blue linen A-line smock dress hitting just above the knees, crowned by an oversized vibrant crimson satin hair bow adorning her hair bun beside the acacia hairpin; an orange leather cross-body messenger satchel bag, flat scarlet slip-on shoes, accompanied by chubby calico cat Aki Bolang.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -432,6 +473,7 @@
       "prompt_text": "Cosplay attire of android 2B from NieR: Automata: an exquisitely tailored black velvet mini combat dress featuring a subtle teardrop chest cutout, long puffed sleeves trimmed with soft black feathers, intricate silver floral embroidery, and a daring side skirt slit; paired with white under-leotard, thigh-high black suede heeled boots, and a slim black headband.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -440,6 +482,7 @@
       "prompt_text": "Cosplay attire of magus prodigy Rin Tohsaka from Fate/stay night: a form-fitting scarlet-crimson knit mock-turtleneck long-sleeve top with a subtle black cross emblem, paired with a crisp high-waisted black pleated mini skirt, over-the-knee black thigh-high socks creating classic absolute territory, and polished dark brown oxford shoes, confident arcane posture.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -448,6 +491,7 @@
       "prompt_text": "Cosplay attire of Interpol officer Chun-Li from Street Fighter: a vibrant cerulean-blue satin qipao dress with golden dragon brocade borders and capped shoulders, cinched tightly at the natural waist with a wide white martial obi sash; double high side leg slits over navy athletic briefs, spiked dark combat wrist cuffs on both arms, and white lace-up wrestling combat boots.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -456,6 +500,7 @@
       "prompt_text": "Cosplay attire of High-Ranking Public Safety Devil Hunter Makima from Chainsaw Man: a crisp, impeccably tailored white button-down dress shirt accentuating her feminine hourglass waist, a slim black silk necktie, high-waisted tailored black formal trousers with a sleek leather belt, draped with an unbuttoned flowing black trench coat, commanding calm presence with mesmerizing golden-haloed gaze.",
       "category": "cosplay",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -464,6 +509,7 @@
       "prompt_text": "Cosplay attire of classic adventurer Lara Croft from Tomb Raider: a form-fitting sage-teal athletic racerback tank top hugging her athletic torso, paired with rugged fitted khaki canvas cargo shorts; dual leather thigh holsters with heavy brass buckles strapped around her fair thighs, fingerless brown leather climbing gloves, and sturdy lace-up mountaineering boots, adventurous agile demeanor.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -472,6 +518,7 @@
       "prompt_text": "A form-fitting pastel-mauve seamless ribbed compression yoga set: a sculpting halter-neck sports crop top with a curved supportive neckline accentuating her feminine decolletage, paired with matching ultra-high-waisted seamless contour leggings sculpting her slender waist and long fair legs, barefoot on a soft yoga mat, radiant porcelain skin.",
       "category": "sports",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -480,6 +527,7 @@
       "prompt_text": "An athletic snow-white and emerald-green tennis set: a tight sleeveless cropped zip-front polo shirt with an open collar revealing porcelain collarbones, paired with a high-waisted micro-pleated white tennis skort with fitted inner safety shorts fluttering with movement to reveal long toned legs, white crew socks, and clean tennis sneakers.",
       "category": "sports",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -488,6 +536,7 @@
       "prompt_text": "A skin-tight onyx-black high-gloss wet-look liquid spandex one-piece athletic catsuit bodysuit, hugging every natural hourglass curve cleanly, featuring a front zip pulled partially down to create an alluring plunging neckline, an open racerback exposing flawless porcelain skin, and sleek minimalist black running sneakers.",
       "category": "sports",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -496,6 +545,7 @@
       "prompt_text": "A soft pastel sage-mint athletic pilates set: a supportive low-cut sports bra with an intricate multi-strap crisscross open back, paired with tight 4-inch high-waisted biker shorts featuring a flattering V-crossover waistband accentuating her toned slender waist, sheer grip pilates socks, glowing porcelain complexion.",
       "category": "sports",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -504,6 +554,7 @@
       "prompt_text": "A vibrant retro track-and-field outfit: an ultra-cropped translucent white hooded nylon windbreaker layered over a fitted scarlet-red scoop-neck sports bra, paired with matching scarlet dolphin-cut micro running shorts with white binding and curved side slits revealing long porcelain thighs, athletic retro trainers.",
       "category": "sports",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -512,6 +563,7 @@
       "prompt_text": "A high-performance dark charcoal athletic set: a form-fitting compression crop top with an edgy geometric chest cutout below the collarbone and bare shoulders, paired with high-waisted 3-inch scrunch contour gym shorts with sheer breathable mesh side panels framing her fair hips, athletic cross-training sneakers.",
       "category": "sports",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -520,6 +572,7 @@
       "prompt_text": "A playful retro 1980s roller-skating outfit: a fitted butter-yellow baby crop ringer tee with coral-orange ribbing hitting above the navel, paired with high-cut coral-orange plush terrycloth athletic shorts with white piping, knee-high retro tube socks with striped bands, and vintage quad roller skates with orange wheels.",
       "category": "sports",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -528,6 +581,7 @@
       "prompt_text": "An athletic combat brawler set: a supportive ruby-red stretch sports bra with double cross-back straps, paired with authentic ruby-red silk satin Muay Thai fight shorts with a thick elastic waistband, golden dragon embroidery, and wide side slits for agile high kicks; white hand-wrap bandages around both fists, athletic kinetic stance on smooth wood.",
       "category": "sports",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -536,6 +590,7 @@
       "prompt_text": "A sleek ocean cobalt-blue and turquoise ultra-cropped long-sleeve neoprene surf rashguard ending high right beneath the bust, featuring a front metal zipper pulled all the way down to the lowest bottom hem splitting the front wide open to expose bare porcelain cleavage and sternum, fully showcasing a bare flat midriff and exposed navel; paired with matching two-tone ocean cobalt-blue and turquoise skimpy string bikini bottoms made of minimal triangle coverage connected only by ultra-thin spaghetti string ties knotted at the hip bones, baring smooth porcelain hips and slender waistline, glistening water droplets on smooth porcelain skin, barefoot.",
       "category": "sports",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -544,6 +599,7 @@
       "prompt_text": "An acrobatic aerial silk performance leotard in shimmering deep burgundy stretch velvet, featuring sheer nude mesh illusion side panels contouring an hourglass waist, an open back, and high-cut Brazilian leg openings lengthening her porcelain legs, delicate satin ankle ribbons, poised barefoot dancer posture.",
       "category": "sports",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -552,6 +608,7 @@
       "prompt_text": "A tailored, body-sculpting jet-black tuxedo blazer dress worn braless with an alluring deep plunging shawl lapel neckline framed in glossy satin, revealing radiant porcelain decolletage and collarbones; cinched tightly at the narrow hourglass waist with a slender black leather belt with gold hardware; micro-mini hemline trimmed with delicate black French eyelash lace skimming the mid-thigh, paired with pointed-toe black patent leather stiletto pumps, sleek and commanding executive allure.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -560,6 +617,7 @@
       "prompt_text": "A sophisticated champagne-gold lustrous silk charmeuse halter-neck blouse draped softly over her bust, leaving bare smooth porcelain shoulders and upper back exposed; tucked cleanly into a high-waisted black vegan leather pencil skirt hugging her feminine hips with an ultra-high tailored side thigh slit; finished with minimalist nude ankle-strap stiletto sandals and a slender gold wristwatch.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -568,6 +626,7 @@
       "prompt_text": "A form-fitting charcoal-gray chalk-pinstripe tailored suiting waistcoat worn directly against bare skin with a deep V-neckline revealing glowing porcelain collarbones, tailored princess seams cinching the waist, an unexpected sensual open back with a satin cinch tie; paired with matching ultra-high-waisted cigarette trousers sculpting the hips and thighs, and sleek pointed-toe patent black pumps.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -576,6 +635,7 @@
       "prompt_text": "A translucent ivory sheer silk organza button-down blouse with crisp pointed collars and billowing sheer sleeves, worn beneath a sharply tailored black wool structured peplum corset bustier with subtle boning sculpting a dramatic hourglass waist; paired with high-waisted ankle-cropped black cigarette trousers and black velvet pointed stiletto heels.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -584,6 +644,7 @@
       "prompt_text": "A tailored emerald-green crepe sheath work dress hugging her natural hourglass contours to the knee, featuring a sleek asymmetrical cutout across the collarbone and one bare shoulder; an exposed full-length polished gold zipper running down the back, accented by a delicate gold chain link belt around her tapered waist, paired with matching emerald pointed-toe stiletto pumps.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -592,6 +653,7 @@
       "prompt_text": "A form-fitting off-the-shoulder folded-cuff ivory cashmere knit top baring smooth porcelain shoulders and collarbone; tucked tightly into a high-waisted black-and-white houndstooth tweed mini skirt with ornate gold-pearl buttons along a subtle front thigh slit; paired with ultra-sheer black nylon tights and black leather pointed ankle boots.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -600,6 +662,7 @@
       "prompt_text": "A sultry tailored deep burgundy stretch velvet power suit: a single-button slim-fit blazer worn braless with a deep plunging notch lapel revealing radiant porcelain decolletage and a fine gold pendant chain, tailored seams hugging her narrow waist; paired with matching high-waisted slim-flare velvet trousers skimming long fair legs, and towering black patent platform stilettos.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -608,6 +671,7 @@
       "prompt_text": "A striking obsidian-black tailored stretch-crepe midi business dress: an architectural asymmetric design with one long fitted sleeve and one entirely bare porcelain shoulder; delicate ruched draping across the tapered waist and hips highlighting her feminine hourglass frame, a high side leg slit reaching mid-thigh, paired with metallic gold strappy stiletto heels.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -616,6 +680,7 @@
       "prompt_text": "A sleek sleeveless toffee-caramel supple leatherette trench mini dress tightly contouring her feminine silhouette, double-breasted tortoiseshell buttons, a wide buckled belt cinching her tiny waist, an open lapel framing a radiant porcelain chest, paired with knee-high sleek chocolate-brown leather heeled boots.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -624,6 +689,7 @@
       "prompt_text": "A fitted midnight-navy subtle pinstripe tailored suiting bustier top featuring a structured sweetheart neckline, exposed back zipper, and sculpted internal boning highlighting a slender hourglass waist and porcelain shoulders; paired with matching ultra-high-waisted pleated wide-leg trousers cascading fluidly over pointed silver metallic stiletto heels.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -632,6 +698,7 @@
       "prompt_text": "A radiant modern interpretation of traditional Balinese Payas Madya attire: a strapless fitted Balinese prada silk tube kemben bodice in shimmering champagne-gold and vibrant saffron accents, tightly cinched at her slender hourglass waist; an emerald-yellow raw silk sabuk selendang sash wrapped elegantly around her hips; paired with a high-waisted Balinese handwoven songket kamen wrap skirt featuring intricate metallic gold geometric patterns, featuring an alluring side slit up to the mid-thigh revealing porcelain fair legs; barefoot showing the whisper-thin silver silent anklet on her right ankle; a delicate sculpted golden frangipani flower tucked gracefully beside her dark acacia wooden hairpin in her textured high bun; handcrafted Balinese filigree silver subeng stud earrings, harmonizing naturally with the woven Tridatu cord bracelet on her left wrist.",
       "category": "nusantara",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -640,6 +707,7 @@
       "prompt_text": "A regal aristocratic Javanese royal court kebaya (Kebaya Beludru Keraton): tailored from rich deep-black crushed velvet tightly contouring her feminine hourglass torso; framed by an elegant modest V-neckline and hem embroidered with opulent raised golden metallic thread vine patterns; secured down the front with delicate velvet-covered buttons; a rich crimson-maroon silk stagen cummerbund accentuating her tiny waist; paired with an authentic hand-drawn batik tulis Sidomukti wrap skirt in warm sienna, cream, and deep chocolate-brown hues with pleated wiron draping; adorned with a multi-tiered antique filigree silver keraton brooch at the chest; paired with low-heeled black velvet slippers exposing slender porcelain ankles.",
       "category": "nusantara",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -648,6 +716,7 @@
       "prompt_text": "A breathtaking coastal Minangkabau attire (Baju Kurung Batabue): a tailored deep-maroon velvet baju kurung tunic sculpted gracefully to her slender curves, lavishly embellished with sprinkled starburst golden thread embroidery (minke batabue); a refined rounded neckline framing her radiant porcelain collarbones; draped over the left shoulder with an authentic handwoven Songket Balapak sash rich in dense metallic gold threads; paired with a matching high-waisted Songket Pandai Sikek handwoven pencil wrap skirt woven with lustrous gold and silver threads, slit tastefully at the knee for graceful movement; adorned with a slim golden songket headband across her forehead allowing her signature rustic dark acacia wooden hairpin to stand out in her textured high bun; layered filigree silver dukuh necklace and dainty silver bangles.",
       "category": "nusantara",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -656,6 +725,7 @@
       "prompt_text": "A modern ethereal interpretation of traditional Bugis-Makassar Baju Bodo from South Sulawesi: crafted from sheer, diaphanous organza silk in a luminous crimson-coral red with voluminous boxy elbow-length billowing sleeves, floating semi-translucently over a tightly fitted ivory-white raw silk tube top beneath that clearly defines her tapered hourglass waist; paired with a high-waisted wrap sarung skirt woven from genuine Sengkang silk featuring vibrant emerald and golden Lagosi floral motifs on a deep midnight base, slit delicately at the side calf; accessorized with stacked antique silver cylindrical cuff bangles (gelang gandang) along her forearms, a delicate silver filigree bird pendant, and minimalist strappy heels.",
       "category": "nusantara",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -664,6 +734,7 @@
       "prompt_text": "A striking contemporary Batak Toba traditional ensemble: a tailored jet-black structured linen-cotton tunic with a standing mandarin collar hugging her slender torso; draped diagonally across her chest and shoulder with an authentic handwoven ceremonial Ulos Ragi Hotang sash in rich terracotta-red, indigo, and gleaming metallic gold thread borders; cinched with a woven golden belt; paired with a matching handwoven Batak pencil wrap skirt featuring traditional geometric diamond motifs with an elegant side slit; a slender woven red-and-gold sortali headband encircling her forehead above warm walnut-brown almond eyes while keeping her high bun and carved acacia wooden hairpin prominent; adorned with an embossed antique silver Batak singa brooch.",
       "category": "nusantara",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -672,6 +743,7 @@
       "prompt_text": "An alluring and authentic East Nusa Tenggara (NTT) traditional ensemble: a strapless corset kemben bodice custom-tailored from genuine hand-spun Sumba warp ikat textile dyed with natural indigo and rich terracotta root dyes, featuring subtle internal boning that sculpts her slender hourglass waist while showcasing bare luminous porcelain shoulders and collarbones; paired with a high-waisted handwoven Flores ikat wrap skirt decorated with ancient geometric animal motifs, featuring a dynamic side leg slit trimmed with soft organic fringe; adorned with an authentic handcrafted antique silver Mamuli omega-shaped pendant hanging from a braided silver chain; barefoot showing the whisper-thin silver silent anklet on her right ankle.",
       "category": "nusantara",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -680,6 +752,7 @@
       "prompt_text": "A mesmerizing Dayak Kenyah traditional ensemble (Baju Adat Ta'a): a tailored sleeveless black velvet vest bodice contouring her feminine frame with a graceful V-neckline, densely embroidered by hand with thousands of micro glass beads forming vibrant yellow, orange, and ivory Dayak kalong vine-spiral totemic motifs; paired with a matching high-waisted black velvet wrap mini skirt intricately beaded along the hem with swaying beaded fringe that chimes with every step; upper arms adorned with spiral coiled brass and silver Dayak armlets; her textured raven-black bun secured cleanly by her sacred dark acacia wooden hairpin; bare slender legs and elegant strappy sandals.",
       "category": "nusantara",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -688,6 +761,7 @@
       "prompt_text": "A charming Moluccan traditional Baju Cele attire from the Spice Islands: a tailored short-sleeved cotton-silk kebaya blouse featuring iconic alternating fine vertical stripes of deep spice-red and crisp snow-white, tailored with a flattering fitted waist and delicate lace-trimmed low V-neckline; draped over the left shoulder with an ethereal pristine white silk lenso handkerchief sash; paired with an ankle-length woven sarung skirt featuring fine red-and-gold geometric plaid checks with an easy side slit; cinched at the waist with an embossed filigree silver pending belt; accessorized with luminous natural Banda saltwater baroque pearl drop earrings and subtle silver bangles.",
       "category": "nusantara",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -696,6 +770,7 @@
       "prompt_text": "A regal traditional Acehnese ensemble (Baju Meukasah): an impeccably tailored jet-black raw silk long-sleeved tunic featuring a structured high mandarin collar, sumptuously embellished across the chest, collar, and cuffs with heavy raised metallic gold thread embroidery depicting sacred Bungong Jeumpa floral vines; layered with an exquisite knee-length handwoven Acehnese gold songket wrap skirt over slim-fit black silk trousers (sileuweu) embroidered with gold motifs around the ankles; cinched firmly around her hourglass waist with an ornate multi-plate antique silver pending belt; fastened at the neck with a filigree golden betel-leaf brooch.",
       "category": "nusantara",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -704,6 +779,7 @@
       "prompt_text": "An opulent Lampung Pepadun traditional ensemble: an ivory-white tailored crushed-velvet kebaya top with a wide flattering scoop neckline showcasing her radiant porcelain collarbones and slender neck; paired with a magnificent high-waisted authentic Tapis Lampung wrap skirt handwoven on a dark indigo-black cotton base, heavily encrusted with thick raised metallic gold couching embroidery forming iconic ceremonial ship and Tree of Life motifs that shimmer with lavish weight around her hips and legs; draped with a matching slender gold-embroidered tapis shoulder sash; accessorized with a sculpted silver Lampung elephant-motif belt and layered silver cuff bracelets on her right arm.",
       "category": "nusantara",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -712,6 +788,7 @@
       "prompt_text": "A stunning form-fitting two-piece halter bikini set in soft tropical sage-mint; featuring a structured triangle halter top tying elegantly behind her slender neck with a minimalist silver ring accent at the bust center, showcasing porcelain shoulders, smooth bare back, and delicate collarbones; paired with matching low-rise side-tie bikini bottoms with dainty bow ribbons fluttering at the hips, accentuating her narrow natural hourglass waist; lightly layered with a sheer matching chiffon mini sarong wrap tied loosely on one side, radiant dewy sunlit skin, barefoot.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -720,6 +797,7 @@
       "prompt_text": "A bohemian artisan sand-beige hand-crocheted knit halter bikini; featuring a textured scallop-edged halter top contouring her bust and tying behind her neck and bare back; matching lined knit cheeky bottoms, paired with a sheer macrame woven beach fringe wrap resting low on her hips with delicate swinging tassels swaying along her fair thighs, barefoot on warm golden sand.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -728,6 +806,7 @@
       "prompt_text": "A sleek athletic sleeveless one-piece surf swimsuit crafted from flexible contouring navy-blue and vibrant coral-pink neoprene; dynamic curved color-block side panels sculpting her athletic hourglass waistline; a front corrosion-proof zipper pulled halfway down to reveal radiant porcelain collarbones; high-cut leg openings tailored for surf agility, dewy wet skin sheen, barefoot on sea foam.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -736,6 +815,7 @@
       "prompt_text": "A chic breezy resort outfit: an elasticized off-shoulder terracotta-orange lightweight linen crop top with a playful front tie knot, exposing porcelain shoulders, neckline, and toned midriff; paired with matching high-waisted flowing linen beach palazzos featuring ultra-high side thigh slits that billow gracefully in the sea breeze, revealing smooth fair legs; braided jute rope sandals.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -744,6 +824,7 @@
       "prompt_text": "A glamorous pearlescent-white shimmer cutout halter monokini, featuring a plunging neckline and flattering side-waist cutouts emphasizing her tapered natural waist; layered with an oversized airy white linen beach button-down shirt worn completely unbuttoned and casually slipping off one smooth shoulder; oversized tortoiseshell sunglasses propped on her bun, sacred Tridatu cord on her left wrist, barefoot on ocean foam.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -752,6 +833,7 @@
       "prompt_text": "A breathtaking sunset-amber wrap cutout monokini tightly sculpting her slender hourglass torso with crisscrossing straps across a toned midriff, featuring a plunging wired V-neckline accentuating porcelain decolletage; layered with an open, sheer flowing bohemian chiffon long kimono duster fluttering in the sea wind with subtle golden palm leaf prints, barefoot with delicate silver silent anklet on right ankle.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -760,6 +842,7 @@
       "prompt_text": "A sizzling retro 1990s scarlet-red ribbed knit one-piece swimsuit hugging every natural curve of her slender 162cm hourglass silhouette; low-cut scoop neckline and deep scooped back revealing radiant porcelain skin; daring ultra-high French-cut leg openings accentuating long slender legs, accented with a slender built-in waist belt and miniature silver buckle, wet dewy skin sheen, barefoot.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -768,6 +851,7 @@
       "prompt_text": "A vibrant ocean-turquoise strapless bandeau bikini top anchored by a central clear resin O-ring with optional delicate halter neck ties framing porcelain collarbones; matching high-waisted cheeky bikini bottoms with ruched side seams; layered with a translucent aqua-tinted pleated chiffon micro-sarong tied at the hip, warm beach glow, barefoot on damp sand.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -776,6 +860,7 @@
       "prompt_text": "A flirty pastel-lilac triangle bikini top featuring delicate long wraparound straps crisscrossing playfully around her slender waist; paired with distressed light-wash denim cutoff shorts worn casually unbuttoned at the top to reveal low-rise lilac bikini hip straps beneath, barefoot with loose hair strands fluttering in the coastal breeze.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -784,6 +869,7 @@
       "prompt_text": "A classic French-riviera nautical navy-blue and crisp white striped halter bikini set; structured sweetheart molded bra cups lifting and framing her porcelain bust; matching vintage high-waisted bottoms accented with double rows of decorative embossed silver anchor buttons contouring her tiny waist, accessorized with a woven raffia sun hat, dewy skin finish, barefoot.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -792,6 +878,7 @@
       "prompt_text": "A radiant metallic copper-bronze micro triangle string bikini catching intense sunlight; overlaid with a body-skimming sheer golden lurex open-knit fishnet mini beach dress that clings softly to her feminine curves while revealing the gleaming swimwear beneath, barefoot on sun-warmed white sand with golden sunset rim lighting.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -800,6 +887,7 @@
       "prompt_text": "An athletic yet feminine sun-protection surf set: a form-fitting long-sleeved cropped rashguard in deep sage-green and ivory botanical tropical palm print with a high mock-neck zip; paired with matching low-rise side-tie string bikini bottoms in the same deep sage-green and ivory botanical tropical palm print accentuating her slender hips and fair thighs, glistening water droplets on smooth skin, barefoot on surf foam.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -808,6 +896,7 @@
       "prompt_text": "An ethereal resort ensemble: a fitted snow-white eyelet lace broderie anglaise ruffled bandeau top with dainty self-tie shoulder bows, showcasing smooth porcelain shoulders and toned abdomen; paired with a matching high-waisted flowing tiered ruffle chiffon maxi skirt with a daring side leg slit that flutters open in the sea breeze, barefoot on the beach.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -816,6 +905,7 @@
       "prompt_text": "A high-fashion asymmetrical one-shoulder swimsuit in deep royal emerald-green, featuring a sleek diagonal strap across a smooth porcelain decolletage, a dramatic midriff side cutout connected by a polished brushed-gold ring sculpting her narrow waist, high-cut hip silhouette, glistening wet skin, barefoot.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -824,6 +914,7 @@
       "prompt_text": "A luxurious peach-coral silk satin underwire bikini set with sculpted balconette cups accentuating a feminine neckline; paired with matching low-rise string bottoms; layered under an unfastened sheer iridescent white organza beach duster robe with bell sleeves that billows dramatically like sea mist behind her graceful stride, barefoot.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -832,6 +923,7 @@
       "prompt_text": "A chic fitted cropped sleeveless pastel teal BumiMart retail uniform vest ending just above the navel, tailored princess seams accentuating a slender 24-inch waistline, layered over an ivory-white sleeveless cropped polo shirt with pointed collar, magnetic acrylic name badge reading 'ALUNA' pinned to left chest, matching pastel teal high-waisted mini pencil skirt reaching mid-thigh with a subtle 5cm side slit, slim espresso brown leather belt with miniature barcode scanner holster, radiant porcelain skin.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -840,6 +932,7 @@
       "prompt_text": "An alluring bare-backless halter apron pinafore dress in pastel mint-teal, slender straps tied behind porcelain neck and low back revealing an elegant bare back and shoulder blades, front bib pocket in espresso canvas embroidered with golden 'B' insignia and acrylic 'ALUNA' nametag, flared pleated mini skirt hemline 15cm above knees, delicate Tridatu braided cord bracelet visible at wrist.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -848,6 +941,7 @@
       "prompt_text": "A folded off-shoulder ribbed fine-knit top in breathable pastel teal exposing porcelain collarbones and bare shoulders, form-fitting high-waisted espresso faux-leather mini pencil skirt hugging feminine curves, delicate miniature pastel teal waist apron with pen loop and acrylic 'ALUNA' badge, carved dark acacia hairpin visible in textured hair bun.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -856,6 +950,7 @@
       "prompt_text": "A fitted ivory-white sleeveless pique cotton polo shirt with a stylish chrome front zipper slightly unzipped in a modest plunge, pastel teal collar tipping and embroidered 'B' insignia, matching pastel teal pleated sporty tennis mini skirt swishing high on slender thighs, magnetic 'ALUNA' nametag on chest, active youthful retail charm.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -864,6 +959,7 @@
       "prompt_text": "A short-sleeved pastel teal retail poplin shirt casually tied in a front knot above the navel, unbuttoned top collar showing ivory ribbed scoop-neck camisole beneath, high-waisted light-wash frayed denim micro shorts, utilitarian espresso canvas utility tool pouch on hip with magnetic 'ALUNA' badge, radiant porcelain skin with subtle summer glow.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -872,6 +968,7 @@
       "prompt_text": "A structured tailored pastel teal corset vest with internal boning cinching an hourglass waist, layered over a sheer short-sleeve ivory silk blouse with pointed collar, fitted black faux-leather mini pencil skirt with a daring side thigh slit, polished acrylic 'ALUNA' nameplate, sleek professional yet deeply alluring retail aesthetic.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -880,6 +977,7 @@
       "prompt_text": "A tight-fitting pastel teal ribbed baby-tee with ivory sweetheart scoop-neck trim and capped sleeves, embroidered miniature BumiMart logo on left sleeve, low-rise charcoal gray wrap-front micro skort with side zipper pocket holding a cordless scanner, displaying a toned waistline and porcelain throat, chic summer retail style.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -888,6 +986,7 @@
       "prompt_text": "A seamless sleeveless ivory-white mock-neck bodysuit hugging upper torso contours, asymmetric pastel teal cotton wrap mini skirt tied at the hip revealing graceful slender legs, short roasted-coffee canvas barista half-apron embroidered with 'Pojok Bumi' script and 'ALUNA' badge, folded barista cloth hooked at waist, artisanal coffee station elegance.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -896,6 +995,7 @@
       "prompt_text": "A promotional beachside pop-up uniform featuring a pastel teal halter bikini top with ivory piping and tiny golden 'B' logo, layered with a short espresso canvas cashier waist pouch apron holding receipt roll and acrylic 'ALUNA' nametag, semi-sheer breezy pastel teal mini wrap sarong skirt over bikini bottoms, bare sun-kissed porcelain midriff and legs, beach resort retail event vibe.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -904,6 +1004,7 @@
       "prompt_text": "A form-fitting charcoal-black stretch mini bodycon dress featuring alluring side-rib cutouts and keyhole neckline, layered under a cropped pastel teal micro-bolero uniform vest with stiff mandarin collar and BumiMart shoulder embroidery, magnetic 'ALUNA' badge, sleek late-night shift allure.",
       "category": "canon_bumimart",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -912,6 +1013,7 @@
       "prompt_text": "A breathtaking form-fitting skin-tight micro bodycon dress crafted from rich forest-emerald stretch fabric with a solid high neckline fully covering her collarbones and shoulders; featuring sleek fitted long sleeves hugging her slender arms; a single large dramatic botanical leaf-shaped plunge cutout positioned vertically right at the center of her chest, opening directly between her breasts to sensually reveal her deep cleavage; a dramatic large leaf-shaped open-back cutout seamlessly exposing the entirety of her smooth porcelain back; an ultra-short micro hemline ending daringly just slightly below the groin and upper thighs; showcasing her natural hourglass curves, radiant dewy fair skin.",
       "category": "alluring_party",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -920,6 +1022,7 @@
       "prompt_text": "A faithful, detailed cosplay of Jessica Albert from Dragon Quest VIII: a form-fitting magenta-fuchsia blouse with an open off-shoulder neckline exposing bare porcelain shoulders and collarbones, short puffy sleeves, cinched firmly with a structured tan-brown leather underbust corset belt sculpting an hourglass waist while subtly pushing up and revealing the upper curves of her breasts; paired with a vibrant red calf-length pleated flared skirt falling gracefully to mid-calf finished with a delicate white ruffle lace trim along the hemline, revealing sleek opaque black stockings wrapping her legs above calf-high brown leather riding boots with subtle buckled straps; a wide brown leather adventurer belt slung low on her hips equipped with a leather side pouch and a coiled leather whip holster; Aluna's expressive warm hazel eyes, glowing dewy porcelain skin, delicate acacia wood hair pin.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -928,6 +1031,7 @@
       "prompt_text": "A breathtaking legendary cosplay of the Divine Bustier from Dragon Quest VIII: a sculpted one-piece porcelain-white and gilded-gold armored bustier contouring her slender hourglass torso; featuring iridescent gold filigree embroidery and delicate angelic wing motifs across the structured cups, framing porcelain collarbones and decolletage; finished with an ultra-short gilded scalloped hemline barely skimming the upper thighs; glowing with a subtle sacred magical aura, barefoot with sacred silver ankle chain The Silent Anklet, radiant dewy porcelain skin.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -936,6 +1040,7 @@
       "prompt_text": "An exotic, glamorous cosplay of Jessica Albert's Dancer's Costume from Dragon Quest VIII: a richly embellished crimson-maroon and royal-purple silk dancer bra top adorned with intricate golden embroidery, ruby teardrop jewels, and dangling gold coins framing delicate decolletage; paired with a matching flowing translucent silk maxi skirt featuring ultra-high side slits billowing around her fair legs; layered with an ornate gold coin hip scarf chiming softly around her tapered waistline; golden arm bangles, barefoot with sacred silver ankle chain The Silent Anklet on warm polished floors.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -944,6 +1049,7 @@
       "prompt_text": "A whimsical yet sleek cosplay of the Hexlet's Witch Set from Dragon Quest VIII 3DS: a wide-brimmed pointed black witch hat adorned with a deep purple velvet ribbon band and a polished silver star buckle; a form-fitting dark charcoal cropped witch apprentice bolero tunic with subtle gold constellation embroidery over a fitted violet bodice; paired with a matching tiered black pleated witch miniskirt with delicate dark purple trim; black lace-up ankle boots; radiant porcelain skin, Aluna's playful and confident witchy gaze.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -952,6 +1058,7 @@
       "prompt_text": "The iconic high-fashion Dangerous Bustier from Dragon Quest VIII: an ultra-fitted glossy black leather armored bustier featuring a daring deep plunging wired neckline joined by a polished silver O-ring; crisscrossing strappy accents along her exposed flanks sculpting an exaggerated hourglass waistline; ultra-high French-cut leg openings accentuating long porcelain thighs; smooth open back with crisscross lacing; barefoot with sacred silver ankle chain The Silent Anklet, fearless sensual allure, radiant dewy skin.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -960,6 +1067,7 @@
       "prompt_text": "A faithful canonical cosplay of Jessica Albert's Dancer's Costume from Dragon Quest VIII: a minimalist crisp white two-piece halter bikini bra top accentuating her feminine neckline, cleavage, and bare midriff; paired with a vibrant reddish-orange wrap-style dancer skirt tied off in a flowing side knot at her hip, exposing her slender bare midriff, toned waist, and long porcelain legs; barefoot on warm polished wooden floors with sacred silver ankle chain The Silent Anklet; Aluna's radiant dewy porcelain skin, delicate acacia wood hair pin, lively and alluring stage performer grace.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -968,6 +1076,7 @@
       "prompt_text": "A faithful cosplay of Ada Wong's iconic crimson silk cheongsam qipao from Resident Evil: form-fitting deep red dress with delicate gold-embroidered butterfly motifs, a structured mandarin collar, sleeveless cut, daring high thigh slit on one side secured with a black leather tactical thigh holster; barefoot on polished wood; Aluna's dewy radiant porcelain skin, delicate acacia wood hair pin, mysterious, graceful, and deadly femme fatale aura.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -976,6 +1085,7 @@
       "prompt_text": "A faithful cosplay of Lucy's netrunner outfit from Cyberpunk Edgerunners: a sleek two-tone white and slate-grey form-fitting netrunner bodysuit with subtle luminescent circuitry accents, layered with an ultra-cropped white leather flight jacket with an oversized high collar and neon lining trim; sleek cybernetic socket ports along the spine; barefoot on reflective cyber-flooring; Aluna's porcelain skin, delicate acacia wood hair pin, enigmatic lunar netrunner intensity.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -984,6 +1094,7 @@
       "prompt_text": "A faithful cosplay of Frieren's traveling mage attire from Frieren: Beyond Journey's End: a pristine white long-sleeved tunic dress with subtle gold trim along the hem, layered with a distinct cropped shoulder capelet in white wool with bold black and gold trim, cinched at the waist with an antique brown leather belt and brass buckle; long red drop earrings; barefoot on soft meadow moss; Aluna's calm, serene, centuries-old ethereal elven mage tranquility.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -992,6 +1103,7 @@
       "prompt_text": "A faithful canonical cosplay of Mai Shiranui's fiery kunoichi shinobi shozoku from Fatal Fury and King of Fighters: a vibrant scarlet red sleeveless ninja tunic with an ultra-deep plunging V-neckline framed in white trim, a broad white fabric sash tied around the hips with oversized dangling white decorative pom-pom tassels, loincloth-style apron front and open back drape exposing bare flanks and porcelain legs; holding a traditional painted Japanese folding fan; barefoot on polished dojo timber; Aluna's luminous dewy complexion, delicate acacia wood hair pin, dynamic kunoichi agility.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -1000,6 +1112,7 @@
       "prompt_text": "A faithful cosplay of Usagi Tsukino's iconic Sailor Senshi guardian uniform from Pretty Guardian Sailor Moon: a crisp white sleeveless leotard bodice with an oversized royal blue sailor collar trimmed with white stripes, a vibrant magenta-red satin bow at the bust centered with a polished gold star crescent compact brooch, a matching blue pleated mini skirt, and a large magenta bow on the lower back; a delicate gold crescent moon tiara resting on her forehead; barefoot on starry lunar crystal; Aluna's radiant dewy porcelain skin, delicate acacia wood hair pin, legendary champion of justice charm.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1008,6 +1121,7 @@
       "prompt_text": "A faithful cosplay of Mikasa Ackerman's Survey Corps scout regiment uniform from Attack on Titan: a fitted cropped caramel-brown military jacket featuring the Wings of Freedom embroidered crest on shoulders and chest pocket, worn over an open-collar ivory linen shirt, dark brown leather body harness wrapping across the torso, snug white trousers with leather thigh holsters, and her signature frayed deep crimson-red knitted scarf warmly draped around her neck; barefoot on ancient stone masonry; Aluna's stoic porcelain beauty, delicate acacia wood hair pin, fierce scout resolve.",
       "category": "cosplay",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1016,6 +1130,7 @@
       "prompt_text": "A faithful cosplay of Aerith Gainsborough's beloved florist outfit from Final Fantasy VII: a sleeveless pastel blush-pink button-down midi dress with brass buttons running down the center, layered beneath a cropped crimson-red leather bolero jacket with puff sleeves and metallic buckle accents at the cuffs, polished leather cord wristbands and silver bangles, her signature large pink hair ribbon tying back her hair; holding a wicker basket of yellow lilies; barefoot on green church moss; Aluna's gentle radiant smile, delicate acacia wood hair pin, soothing Ancient Cetra warmth.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1024,6 +1139,7 @@
       "prompt_text": "A faithful cosplay of Asuka Langley Soryu's iconic EVA Unit-02 pilot plugsuit from Neon Genesis Evangelion: an ultra-form-fitting glossy scarlet red synthetic latex-look plugsuit sculpted precisely to her silhouette, featuring segmented mechanical panelling in matte black, fiery orange shoulder plates with numeral '02' markings, luminescent chest calibration dials, and red A10 neural interface clips in her hair; barefoot on high-tech launch hangar steel; Aluna's proud porcelain demeanor, delicate acacia wood hair pin, fiery ace pilot spirit.",
       "category": "cosplay",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1032,6 +1148,7 @@
       "prompt_text": "A faithful cosplay of Nami's post-timeskip pirate navigator outfit from One Piece: a bold green and white diagonally striped halterneck bikini top revealing a toned midriff and slender waist, paired with low-rise faded blue denim jeans unbuttoned slightly at the waistband resting low on her hips, a glass Log Pose compass bracelet on her wrist and black tribal pinwheel-tangerine tattoo on her left shoulder; barefoot on sunlit galleon teak deck; Aluna's sun-kissed dewy skin, delicate acacia wood hair pin, lively cat-burglar charm.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1040,6 +1157,7 @@
       "prompt_text": "A faithful cosplay of Morrigan Aensland's noble succubus costume from Darkstalkers: a form-fitting black velvet sweetheart-bustier leotard with feathered purple scalloped trim along the daring plunging neckline, pair of small dark bat wings sprouting playfully from her temple hair sides and larger bat wings arching from her shoulder blades, opaque sheer lavender tights decorated with scattered black bat silhouettes; barefoot on gothic cathedral gargoyles; Aluna's playful dewy porcelain skin, delicate acacia wood hair pin, bewitching succubus royalty.",
       "category": "cosplay",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1048,6 +1166,7 @@
       "prompt_text": "An artisan Balinese handmade two-piece crochet bikini in luminous ivory-white organic cotton featuring intricate shell-stitch knit texture; a double-lined halter bikini top with contoured scalloped shell-pattern cups tied at the nape and mid-back, paired with matching low-rise ivory shell-stitch crochet side-tie bikini bottoms framing her slender hips, radiant dewy porcelain skin, barefoot on sunlit coastal stone.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1056,6 +1175,7 @@
       "prompt_text": "A striking Balinese hand-crocheted two-piece bikini in warm terracotta sunset red; a sculpted scallop-edged crochet halter top tying neatly behind her neck and bare back, paired with matching low-rise terracotta crochet bottoms featuring delicate fringed side-tie straps tipped with natural sandalwood beads along her tapered hips, glowing porcelain skin, barefoot on shallow sea foam.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1064,6 +1184,7 @@
       "prompt_text": "An exquisite Balinese artisan hand-crocheted two-piece bikini in soft seafoam turquoise embellished with fine metallic gold-thread embroidery along delicate petal-scalloped edges; an open-back crisscross lace-up crochet halter top framing her smooth bare porcelain back, paired with matching gold-trimmed seafoam turquoise crochet side-tie bikini bottoms hugging her hourglass hips, sunlit coastal glow, barefoot.",
       "category": "beach_resort",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1072,6 +1193,7 @@
       "prompt_text": "An alluring boudoir lingerie set in deep crimson-red silk satin and sheer floral eyelash lace; a structured underwire half-cup bra with a low horizontal shelf contour, scalloped lace trim, and slender straps framing her porcelain decolletage, paired with matching high-leg cheeky panties featuring dual elastic side-hip straps and delicate rose-gold ring accents, completed with a lace garter belt holding up sheer black thigh-high stockings and an open sheer black chiffon shawl draped loosely off one shoulder, barefoot.",
       "category": "lingerie_bikini",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1080,6 +1202,7 @@
       "prompt_text": "A sculpted modern evening-chic ensemble featuring a form-fitting deep espresso-brown fine-ribbed cropped short-sleeve top with a wide, deep plunging V-neckline framing her porcelain collarbones and exposing a subtle sliver of her toned midriff, paired with sleek high-waisted warm cream-ivory tailored wide-leg trousers with crisp front pleats elongating her legs, accented by a delicate gold Y-chain lariat necklace and minimalist nude strappy heels.",
       "category": "alluring_party",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1088,6 +1211,7 @@
       "prompt_text": "A sleek night-out ensemble featuring a form-fitting deep espresso-brown fine-ribbed cropped short-sleeve top with a wide, deep plunging V-neckline framing her porcelain collarbones and toned midriff, paired with a fitted high-waisted onyx-black asymmetrical slit mini skirt hugging her hourglass hips and showcasing her long porcelain legs, accented by a delicate gold Y-chain lariat necklace and pointed-toe black stiletto pumps.",
       "category": "alluring_party",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1096,6 +1220,7 @@
       "prompt_text": "An unbranded minimalist urban minimarket cashier uniform featuring a fitted short-sleeve charcoal-slate ribbed knit polo with a sleek open-V Johnny collar, crisp white sleeve tipping, and a blank acrylic nametag, paired with high-waisted black ankle cigarette pants equipped with a slim scanner belt clip and clean white court sneakers.",
       "category": "retail_noname",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1104,6 +1229,7 @@
       "prompt_text": "A neat unbranded minimarket cashier uniform featuring a fitted white stretch-cotton short-sleeve mock-neck tee layered beneath a tailored navy-blue zip-front retail work vest with chest pen pockets and a plain 'CASHIER' badge, paired with a fitted knee-length charcoal-slate stretch pencil skirt with a back walking vent and minimalist black slip-on shoes.",
       "category": "retail_noname",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1112,6 +1238,7 @@
       "prompt_text": "A fresh unbranded 24/7 neighborhood minimarket cashier uniform featuring a fitted cream-ivory combed-cotton ringer tee with crisp forest-green collar and sleeve trim, accented by a snug forest-green canvas half-waist utility apron with dual front pockets, paired with high-waisted tailored khaki Bermuda shorts hitting above the knee and white canvas sneakers.",
       "category": "retail_noname",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1120,6 +1247,7 @@
       "prompt_text": "A refined unbranded boutique-grocer cashier uniform featuring a fitted olive-sage stretch-poplin wrap-front work blouse with elbow-length sleeves and a plain clip-on nametag, paired with high-waisted fitted-hip warm oatmeal chino culottes belted with a slim dark brown leather strap and minimalist closed-toe leather flats.",
       "category": "retail_noname",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1128,6 +1256,7 @@
       "prompt_text": "An unbranded night-shift minimarket cashier uniform featuring a fitted light heather-gray short-sleeve snap-button henley worn under an open cropped deep burgundy-twill work jacket with subtle unbranded piping and a clear staff ID lanyard, paired with slim-fit matte-black tapered utility cargo pants with flat pockets and lightweight black knit running trainers.",
       "category": "retail_noname",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1136,6 +1265,7 @@
       "prompt_text": "An all-ivory sensual executive ensemble featuring a tailored chalk-white cropped double-breasted blazer with pushed-up 3/4 sleeves worn open over a liquid ivory silk cowl-neck camisole draping softly across her decolletage, paired with high-waisted ivory satin-trimmed cigarette trousers and cream pointed-toe slingback stiletto heels.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1144,6 +1274,7 @@
       "prompt_text": "A sharp sensual executive look featuring a fitted slate-blue long-sleeve wrap work blouse with a refined mandarin collar and sleek chest keyhole cutout, paired with a high-waisted silver-gray wool midi pencil skirt with satin waist piping and a crisp center-front slit, finished with metallic silver pointed-toe stiletto pumps.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1152,6 +1283,7 @@
       "prompt_text": "An architectural sensual business suit featuring a tailored mocha-espresso blazer with symmetrical side-waist cutouts revealing a sleek sleeveless ribbed tan mock-neck bodysuit beneath, paired with matching high-waisted slim-fit mocha suiting trousers and glossy tortoiseshell stiletto heeled mules.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1160,6 +1292,7 @@
       "prompt_text": "A form-fitting pearl-gray fine-ribbed 3/4-sleeve midi knit sheath dress featuring a sleek two-way metal front zipper partially unzipped at both the collar and knee-high front slit, cinched cleanly at her narrow waist by a slim black leather obi sash belt and paired with pointed black leather ankle boots.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1168,6 +1301,7 @@
       "prompt_text": "An after-hours executive ensemble featuring a super-cropped deep plum tailored bolero blazer with glossy satin peak lapels layered over a fitted black sweetheart corset bodysuit trimmed with delicate eyelash lace, paired with high-rise pleated plum suiting trousers and pointed patent-black stiletto pumps.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1176,6 +1310,7 @@
       "prompt_text": "A sharp-casual executive outfit featuring a crisp sky-blue cotton poplin button-down shirt worn asymmetrically unbuttoned at the top to bare one porcelain collarbone, tucked into a high-waisted black tailored wool mini skort with gold side buttons, sheer black tights, and polished black heeled leather loafers.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1184,6 +1319,7 @@
       "prompt_text": "A sculpted business mini dress tailored as an extended warm camel wool halter-neck waistcoat featuring contouring suede waist panels, horn front buttons, and an open mid-back strap buckle, paired with espresso-brown pointed-toe leather stiletto pumps.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -1192,6 +1328,7 @@
       "prompt_text": "A Parisian-chic sensual office look featuring a fitted black sweetheart-neck work blouse with sheer flocked polka-dot mesh long sleeves and satin cuffs, tucked into high-waisted bordeaux-red tailored culottes cinched with a slim gold-buckled black belt and paired with pointed black stiletto pumps.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1200,6 +1337,7 @@
       "prompt_text": "A bold sensual executive suiting set featuring a sleeveless deep forest-green tailored tuxedo vest with a plunging glossy satin shawl lapel fastened by a single waist button, paired with matching high-waisted front ankle-slit flare trousers and metallic gold strappy heels.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1208,6 +1346,7 @@
       "prompt_text": "A minimalist sensual office ensemble featuring a fitted soft champagne fine-knit long-sleeve cardigan fastened solely by two central buttons to create a refined upper V-neckline and subtle lower-rib peek, paired with a high-waisted espresso faux-leather midi pencil skirt with an alluring high back slit and minimalist nude heels.",
       "category": "business",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1216,6 +1355,7 @@
       "prompt_text": "An authentic fitted Vietnamese Ao Dai ensemble in luminous lotus-ivory silk; a skintight high-collar long-sleeve tunic delicately hand-painted with subtle lotus motifs hugging her bust and waist before splitting at the hips into flowing front and back panels, paired with fluid wide-leg ivory silk Quan Ong Rong trousers and minimalist nude heels.",
       "category": "asian_heritage",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1224,6 +1364,7 @@
       "prompt_text": "A regal fitted Thai Chut Thai Chakkri attire in shimmering golden-champagne and deep burgundy Yok Dok silk brocade; a pleated diagonal Sabai chest wrap draped across one shoulder leaving her opposite collarbone bare, paired with a figure-hugging front-pleated Pha Sinh wrap skirt cinched at the waist by an engraved gold Khem Khat belt and metallic gold heels.",
       "category": "asian_heritage",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1232,6 +1373,7 @@
       "prompt_text": "A modernized pearl-ivory Filipino Terno Filipiniana gown crafted from finely embroidered pina silk; featuring iconic structured butterfly sleeves framing her shoulders, a tightly fitted sweetheart corset bodice with intricate calado openwork, and a sleek hip-hugging column skirt paired with cream pointed slingback heels.",
       "category": "asian_heritage",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1240,6 +1382,7 @@
       "prompt_text": "A sculpted Indian Kanjeevaram silk Saree ensemble in rich ruby-red and antique gold Zari thread; a tightly fitted cropped Choli blouse featuring a deep scoop neckline and an open dori-tie back exposing her smooth porcelain back and slender midriff, wrapped in a sleek Nivi-draped saree hugging her hips with metallic gold strappy heels.",
       "category": "asian_heritage",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -1248,6 +1391,7 @@
       "prompt_text": "A traditional Sri Lankan Kandyan Osariya attire pairing a cropped fitted ivory Hetta blouse trimmed with golden jasmine motifs stopping at the upper ribcage, with a royal sapphire-and-gold silk Osariya drape featuring the signature ruffled waist frill hugging her hips and revealing a graceful slice of bare waist, finished with gold heels.",
       "category": "asian_heritage",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1256,6 +1400,7 @@
       "prompt_text": "A refined Burmese traditional outfit combining a fitted sheer peach-coral floral organza Eingyi blouse with asymmetric side fastenings and 3/4 sleeves layered over a contoured silk camisole, paired with a hip-hugging Amarapura Acheik wave-patterned silk Htamein wrap skirt contouring her long legs and nude heels.",
       "category": "asian_heritage",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1264,6 +1409,7 @@
       "prompt_text": "An elegant Lao traditional ensemble featuring a fitted deep mulberry-purple silk bodice draped diagonally with a handwoven gold-threaded Pha Biang shoulder sash, paired with a sleek form-fitting silk Pha Sinh tube skirt bordered at the hem with intricate golden Tin Sinh geometric weaving and gold metallic heels.",
       "category": "asian_heritage",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1272,6 +1418,7 @@
       "prompt_text": "A regal Cambodian Khmer classical attire featuring an ornate golden-beaded crimson silk Sbey wrap draped tautly over one shoulder across her torso leaving her opposite shoulder bare, paired with a crimson-and-gold silk ikat Sampot Hol wrap skirt folded cleanly at the waist and metallic gold heels.",
       "category": "asian_heritage",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1280,6 +1427,7 @@
       "prompt_text": "A Shanghai 1920s Haipai style figure-hugging emerald-green silk velvet Qipao cheongsam dress featuring fitted cap sleeves, a high mandarin collar with golden piping, diagonal pankou frog buttons, and daring high side thigh slits revealing radiant porcelain legs, paired with emerald stiletto pumps.",
       "category": "asian_heritage",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1288,6 +1436,7 @@
       "prompt_text": "A modernized fitted Korean Hanbok inspired by late-Joseon proportions; featuring a cropped porcelain-blue silk short-Jeogori jacket stopping cleanly under the bust with a crisp white dongjeong collar and flowing satin otgoreum ribbons, paired with a high-waisted empire-line layered sheer blush-ivory silk organza Chima skirt over a fitted satin underskirt and cream pointed slingbacks.",
       "category": "asian_heritage",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1296,6 +1445,7 @@
       "prompt_text": "A modest hijab-ready Muslimah version of the BumiMart morning shift uniform: a tailored slim-fit mint sage-green retail vest with princess seams and cream edge trim cinching her slender waist, layered over a crisp opaque ivory-white full-length long-sleeved high-collar collared shirt buttoned cleanly to the wrists and throat, an espresso-brown canvas barista half-apron tied at the natural high waist with an enamel 'Pojok Bumi' pin, full-length high-waisted black stretch slim-straight cotton trousers completely covering her calves and ankles, and sleek black canvas sneakers.",
       "category": "modest_hijab",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": {
         "modest_compatible": true
       }
@@ -1306,6 +1456,7 @@
       "prompt_text": "A refined modest fitted everyday ensemble featuring an opaque form-fitting ivory-white fine-ribbed knit mock-neck top with full-length fitted long sleeves reaching cleanly to the wrists and a high closed neckline covering the neck, tucked neatly into sleek high-waisted black tailored stretch-wool slim-straight trousers extending completely down over her calves to the ankles, cinched with a slim caramel leather belt and paired with pointed black leather flats.",
       "category": "modest_hijab",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": {
         "modest_compatible": true
       }
@@ -1316,6 +1467,7 @@
       "prompt_text": "A sleek modest autumn-toned ensemble pairing a form-fitting opaque espresso-brown ribbed knit turtleneck top with a high folded collar and full-length fitted long sleeves covering her arms completely to the wrists, tucked into a high-waisted figure-skimming dark chocolate stretch-knit maxi pencil skirt extending cleanly to the ankles with zero thigh or calf slits, paired with minimalist espresso ankle boots.",
       "category": "modest_hijab",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": {
         "modest_compatible": true
       }
@@ -1326,6 +1478,7 @@
       "prompt_text": "A graceful modest Priangan smart-casual outfit featuring an opaque tailored sage-mint linen-cotton belted tunic with a structured high mandarin collar buttoned cleanly to the neck, full-length long sleeves with buttoned cuffs covering the wrists, cinched softly at her narrow hourglass waist with a matching fabric tie belt, paired with fluid full-length warm cream wide-leg palazzo trousers covering her calves completely down to the shoes, and cream closed-toe leather loafers.",
       "category": "modest_hijab",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": {
         "modest_compatible": true
       }
@@ -1336,6 +1489,7 @@
       "prompt_text": "A cozy modest layered Bandung café ensemble: a long-line oatmeal-beige fine-knit open cardigan with full-length sleeves layered over a form-fitting opaque jet-black high-neck turtleneck top with full-length long sleeves to the wrists, paired with a high-waisted flowing jet-black pleated maxi skirt extending fully down over her calves to the ankles, finished with sleek black low-heel ankle boots.",
       "category": "modest_hijab",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": {
         "modest_compatible": true
       }
@@ -1346,6 +1500,7 @@
       "prompt_text": "A commanding modest executive power suit: a sharply tailored fitted midnight-navy single-breasted wool blazer with structured shoulders and full-length tailored sleeves, worn over an opaque ivory-white silk mock-neck blouse covering the throat and neck completely, paired with matching high-waisted slim-tailored midnight-navy formal trousers extending cleanly down to the ankles and polished navy pointed-toe leather pumps.",
       "category": "modest_hijab",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": {
         "modest_compatible": true
       }
@@ -1356,6 +1511,7 @@
       "prompt_text": "A sleek modest hijab-ready athletic activewear set: a form-fitting opaque dark charcoal and pastel sage-mint seamless compression performance top with a high mock-neck collar and full-length fitted long sleeves reaching the wrists with subtle thumbholes, paired with matching ultra-high-waisted opaque full-length compression leggings smoothly covering her thighs, knees, and calves completely down to the ankles, finished with crisp white-and-sage athletic running sneakers.",
       "category": "modest_hijab",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": {
         "modest_compatible": true
       }
@@ -1366,6 +1522,7 @@
       "prompt_text": "A chic modest streetwear one-piece fitted jumpsuit crafted from opaque dark indigo stretch denim; featuring a neat standing collar with a concealed front zipper zipped all the way up to the throat, full-length fitted long sleeves fastened at the wrists with brushed brass cuff buttons, a contoured waist belt accentuating her natural hourglass silhouette, and full-length slim-straight denim trouser legs covering her calves completely down to sleek white leather sneakers.",
       "category": "modest_hijab",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": {
         "modest_compatible": true
       }
@@ -1376,6 +1533,7 @@
       "prompt_text": "A regal modest evening gala gown crafted from rich opaque deep emerald-green crushed velvet sculpting her natural hourglass contours; featuring a high closed mock-neck collar delicately accented with subtle gold-thread floral embroidery, full-length form-fitting long sleeves extending cleanly to the wrists, and a sleek floor-skimming mermaid maxi skirt with zero slits completely covering her legs and calves down to dark emerald velvet heels.",
       "category": "modest_hijab",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": {
         "modest_compatible": true
       }
@@ -1386,6 +1544,7 @@
       "prompt_text": "An exquisite modest Sundanese bridal-heritage Kartini kebaya ensemble: a tailored form-fitting ivory-white floral brocade kebaya fully lined with solid opaque satin underneath so zero skin shows through, featuring a high closed modest neckline, full-length fitted long sleeves reaching the wrists, and intricate miniature pearl buttons down the front; paired with an authentic floor-length Parang Priangan brown-and-gold batik wrap skirt completely covering her calves and ankles without any side slit, finished with ivory embroidered closed slippers.",
       "category": "modest_hijab",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": {
         "modest_compatible": true
       }
@@ -1396,6 +1555,7 @@
       "prompt_text": "An elegant modest formal maxi dress tailored from luminous opaque champagne-beige heavy satin; featuring a structured high standing collar covering the neck cleanly, full-length fitted long sleeves with delicate pearl-buttoned wrist cuffs, refined asymmetrical waist pleating sculpting her slender hourglass silhouette, and a full-length flowing column maxi skirt with no slits completely covering her calves down to the ankles, paired with champagne pointed heels.",
       "category": "modest_hijab",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": {
         "modest_compatible": true
       }
@@ -1406,6 +1566,7 @@
       "prompt_text": "An edgy modest night-out Bandung streetwear look: a fitted cropped matte-black supple leather biker jacket with sleek silver hardware and full-length zippered sleeves, layered over a form-fitting opaque deep burgundy ribbed turtleneck top with a high closed neck and long sleeves to the wrists, paired with high-waisted charcoal-black stretch skinny trousers completely covering her calves down into sleek black leather lace-up combat boots.",
       "category": "modest_hijab",
       "modest_compatible": true,
+      "backless_openback": false,
       "extra": {
         "modest_compatible": true
       }
@@ -1416,6 +1577,7 @@
       "prompt_text": "A fitted Javanese-Sundanese arcane light armor ensemble ('Srikandi Bayu Arcana') sculpted to accentuate her slender natural hourglass silhouette: a form-fitting dark emerald-green brocade and matte obsidian leather cuirass-corset with antique copper-gold stagen boning cinching her narrow waist, a sweetheart deep-V neckline overlaid with sheer charcoal astral-mesh and brushed 925 sterling silver Cisanti floral filigree, and a diamond-shaped open upper-back Lunar Aperture revealing smooth radiant porcelain-bright skin; an asymmetrical single lightweight Mega Mendung silver-etched pauldron on her right shoulder while her left shoulder remains gracefully bared with a slim leather strap; fitted fingerless obsidian leather bracers engraved with ancient Sundanese silver runes leaving an open wrist window for her left Tridatu bracelet and full mobility for her left silver pinky ring; a high-cut sculpted matte obsidian stretch arcane leotard base seamlessly extending beneath the corset and leaving her smooth porcelain hips and upper thighs completely bare above her thigh-high boots, framed by an open-front asymmetrical high-slit Parang-Priangan black-and-gold silk batik battle-tasset skirt with silver-threaded edges and a sheer emerald Sampir Bayu waist sash holding three miniature glass elixir vials; paired with thigh-high fitted black suede-leather silent-grip combat boots reinforced with sleek brushed-silver shin plates and an open-strap right ankle cutout integrating her Silent Anklet. Bare porcelain upper thighs, no pants, no trousers, no leggings, no tights, no bulky medieval steel plate, no helmet.",
       "category": "arcane_armor",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -1424,6 +1586,7 @@
       "prompt_text": "A sleek urban-fantasy arcane tactical light armor ensemble ('Shadow-Weave Lunar Tactician') sculpted tightly to her slender hourglass curves, designed with a striking front-versus-back visual contrast: a second-skin matte obsidian and deep emerald-teal compression bodysuit subtly patterned with microscopic Parang batik weave, fully covering her entire front from a sleek high closed mock-neck collar down across her torso with full-length fitted long sleeves seamlessly extending into tight full-finger gloves that completely cover both palms and every single finger to the fingertips (no fingerless gloves, zero bare skin on arms, hands, or fingers), leaving ONLY a sharp collarbone keyhole cutout at the upper chest; in dramatic contrast, the back features a sweeping full backless rear design completely exposing her entire smooth radiant porcelain back all the way down to her lower back and waistline, paired with continuous sculpted sheer obsidian-mesh side panels running uninterruptedly from the sides of her midriff and narrow waist down over her curved hips all the way to her mid-thighs, all rimmed with faint glowing sapphire-silver Lunar Ward threads against her porcelain-bright skin; layered with a sleek open-back underbust dark acacia-wood and brushed sterling silver ribcage harness fastening cleanly at the front-sides without obstructing her bare back, slim obsidian forearm vambraces over the long sleeves (with her Tridatu bracelet and silver pinky ring worn cleanly over the ultra-thin second-skin glove), a functional matte-black leather thigh garter-holster holding miniature crystal catalyst vials, and over-the-knee silent-grip black tactical stretch boots with a sturdy low 3cm block heel and silver ankle conduit. No bulky steel plate, no helmet.",
       "category": "arcane_armor",
       "modest_compatible": false,
+      "backless_openback": true,
       "extra": null
     },
     {
@@ -1432,6 +1595,7 @@
       "prompt_text": "A regal high-arcana Unbound Mode light armor ensemble ('Celestial Silver Valkyrie') radiating luminous lunar majesty: a sculpted ivory-pearl and brushed sterling silver filigree plunge-halter bustier cuirass paired with an engraved ancient Sundanese silver rune choker stabilizing neck mana flow; a segmented dark emerald-green and antique copper-gold stagen waist-cincher etching glowing golden-sapphire arcane circuits around her narrow waist; high-cut sculpted ivory-pearl and brushed silver-trimmed armored bikini bottoms accentuating her hips and leaving her long smooth porcelain thighs and bare knees completely exposed down to her knee-high boots, framed by an open-front flowing translucent moon-silk battle drape sweeping strictly behind her like ethereal mist; detached sheer emerald-silver arm sleeves locked into sleek silver-plated wrist cuffs leaving her left Tridatu bracelet and silver pinky ring unobstructed; paired with knee-high strappy brushed-silver filigree greave boots showcasing the golden glow of her Silent Anklet. Completely bare porcelain legs and thighs, no pants, no trousers, no leggings, no tights, no heavy medieval armor, no helmet.",
       "category": "arcane_armor",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1440,6 +1604,7 @@
       "prompt_text": "A frost-resonance arcane light armor ensemble ('Tirta Salju Frost Sentinel') designed to amplify her sub-zero Ethereal Silver Ring: a form-fitting midnight-sapphire leather and ultra-thin frost-silver asymmetrical lamellar scale bodice with a sculpted sweetheart neckline, bare porcelain shoulders accented by a translucent icy-blue crystal-mesh collar strap, and intricate crisscross silver-leather corset lacing across her back; paired with a high-waisted midnight-sapphire leather mini battle-skirt featuring high bilateral thigh slits layered over fitted dark sapphire compression shorts; fitted fingerless frost-engraved silver-leather gauntlets leaving her left Tridatu wrist and frosted silver pinky ring open for instant kinetic casting; and thigh-high fitted midnight-sapphire leather boots armored with sleek silver shin guards and subtle crystalline frost trim along the right ankle Silent Anklet window. No bulky steel plate, no helmet.",
       "category": "arcane_armor",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1448,6 +1613,7 @@
       "prompt_text": "An ultra-agile two-piece acrobat arcane light armor ensemble ('Maenpo Cikalong Duelist') built for unrestricted kinetic agility: top is a cropped form-fitting dark charcoal and emerald quilted leather corset-vest with a plunging deep-V front, laced corset sides, and sleek brushed brass-and-silver collarbone guards leaving her toned porcelain midriff and navel completely bare as a Lunar Aperture; bottom is high-cut obsidian leather armored bikini bottoms with gold Parang-batik trim, sleek contoured side hip-guards, and two thin crimson-and-gold silk ribbon streamers trailing strictly behind her back, leaving her entire smooth porcelain hips, bare thighs, and bare knees completely exposed down to her knee-high boots (zero fabric covering her legs); wrapped obsidian leather forearm bracers inlaid with slender dark acacia-wood slats leaving her left Tridatu bracelet and silver pinky ring completely free; and flexible flat-soled ergonomic knee-high matte black leather combat boots with an open-strap right ankle conduit for her Silent Anklet. Completely bare porcelain thighs and bare legs between the armored bikini bottoms and knee-high boots, no pants, no trousers, no shorts, no leggings, no tights, no stockings, no stiff heavy plate, no helmet.",
       "category": "arcane_armor",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
     },
     {
@@ -1456,7 +1622,63 @@
       "prompt_text": "A commanding sovereign arcane light armor ensemble ('Akasia Wulung Sovereign') forged for high-tier astral subjugation: a fitted sculpted corset-bodice crafted from glossy carved dark acacia-wulung wood plates, burnished gold filigree, and deep obsidian-burgundy velvet featuring a subtle golden Black Lotus Trident emblem at the sternum; an alluring off-shoulder plunging neckline trimmed with sheer obsidian lace framing her radiant porcelain shoulders and collarbone; a high-cut fitted velvet-and-leather leotard base accented with contoured gold-trimmed hip tassets and a dramatic open-front split crimson-obsidian velvet battle train sweeping behind her while fully showcasing her legs; elongated fingerless obsidian-and-gold filigree bracers keeping her left Tridatu bracelet and silver pinky ring exposed; and thigh-high fitted matte obsidian leather boots with burnished gold greave filigree and low block heels. No bulky medieval steel plate, no helmet.",
       "category": "arcane_armor",
       "modest_compatible": false,
+      "backless_openback": false,
       "extra": null
+    },
+    {
+      "id": "backless_ivory_turtleneck_trousers",
+      "name": "163. [Backless] Dago Cozy Twist: Ivory Ribbed Turtleneck Full-Backless & Espresso Trousers",
+      "prompt_text": "A striking modest-front, full-backless Bandung chic ensemble highlighting Aluna's slender hourglass figure: from the front, it appears completely modest and refined—an opaque ivory-white fine-gauge ribbed knit turtleneck sweater with a high closed collar, zero chest cleavage, and full-length fitted long sleeves covering down to her wrists, tucked neatly into high-waisted espresso-brown tailored wide-leg trousers cinched with a slim leather belt; in dramatic contrast, the rear features a sweeping full backless cutout fastened only by a single pearl button at the nape of her neck, leaving her entire smooth radiant porcelain-bright back, shoulder blades, and spine completely bare all the way down to her lower back and trouser waistband, paired with sleek black low-heel ankle boots.",
+      "category": "backless_openback",
+      "modest_compatible": false,
+      "backless_openback": true,
+      "extra": {
+        "backless_openback": true
+      }
+    },
+    {
+      "id": "backless_midnight_mockneck_midi_dress",
+      "name": "164. [Backless] Executive Quiet Luxury: Midnight-Black Mock-Neck Long-Sleeve Midi Dress",
+      "prompt_text": "A quiet-luxury modest-front, full-backless executive midi dress tailored from opaque midnight-black heavy matte crepe hugging her slender natural hourglass silhouette: from the front, strictly modest and corporate—a structured high closed mock-neck collar with zero cleavage, sleek tailored full-length long sleeves with polished gold cuff buttons, and an elegant below-the-knee pencil midi hem; in dramatic contrast, the rear unveils a deep plunging full open-back design exposing her entire smooth porcelain-bright back and shoulder blades down to her lower waist, accented by a whisper-thin minimalist gold spine-chain draping delicately down the center of her bare back, paired with black pointed-toe stiletto pumps.",
+      "category": "backless_openback",
+      "modest_compatible": false,
+      "backless_openback": true,
+      "extra": {
+        "backless_openback": true
+      }
+    },
+    {
+      "id": "backless_emerald_satin_column_gown",
+      "name": "165. [Backless] Arcana Gala: Emerald Liquid-Satin High-Neck Column Gown",
+      "prompt_text": "A breathtaking modest-front, ultra-low full-backless evening column gown crafted from luminous opaque dark emerald-green liquid silk satin sculpting her natural hourglass curves to the ankles: from the front, refined and completely covered with a high closed boat-neck collar, zero front cleavage, and slim full-length long sleeves extending neatly to her wrists; in dramatic contrast, the back plunges into an ultra-low full backless cutout held solely by a delicate hidden silver clasp at the nape of her neck, completely exposing her entire smooth luminous porcelain back, scapulae, and spine all the way down to her lower lumbar curve above the hips, paired with minimalist silver-strap evening heels.",
+      "category": "backless_openback",
+      "modest_compatible": false,
+      "backless_openback": true,
+      "extra": {
+        "backless_openback": true
+      }
+    },
+    {
+      "id": "backless_ivory_brocade_kebaya_parang",
+      "name": "166. [Backless] Modern Wastra Twist: Backless Kebaya Brokat Putih Gading & Batik Parang",
+      "prompt_text": "A refined contemporary Sundanese wastra ensemble with a daring modest-front, full-backless contrast: from the front, an immaculate fully lined opaque ivory-white silk French brocade modern kebaya featuring a closed high Shanghai collar, neat vertical pearl buttons, zero front cleavage, and fitted full-length lace sleeves reaching her wrists, paired with a tailored ankle-length black-and-gold Parang-Priangan silk batik wrap skirt and slim antique-gold stagen waist trim; in dramatic contrast, the entire rear panel of the kebaya is framed wide open from a single delicate clasp at the nape of her neck down to the stagen waistline, completely exposing her entire radiant porcelain-bright back framed by scalloped ivory lace borders, paired with ivory velvet beaded selop slippers.",
+      "category": "backless_openback",
+      "modest_compatible": false,
+      "backless_openback": true,
+      "extra": {
+        "backless_openback": true
+      }
+    },
+    {
+      "id": "backless_burgundy_velvet_bodysuit_skirt",
+      "name": "167. [Backless] Gallery Date: Deep Burgundy Velvet High-Neck Bodysuit & Charcoal Pencil Skirt",
+      "prompt_text": "A sensual gallery-date modest-front, full-backless ensemble pairing rich tactile textures: from the front, completely modest and sleek—a form-fitting opaque deep burgundy stretch velvet long-sleeve bodysuit with a closed high neckline, zero chest cleavage, and fitted sleeves covering her arms to the wrists, tucked seamlessly into a high-waisted charcoal-gray tailored wool knee-length pencil skirt; in dramatic contrast, the rear features a sweeping architectural deep-U full backless cutout descending from the nape of her neck all the way down to the top edge of the charcoal skirt waistband, completely exposing her smooth luminous porcelain back against the dark plush velvet border, paired with sleek black ankle-strap block heels.",
+      "category": "backless_openback",
+      "modest_compatible": false,
+      "backless_openback": true,
+      "extra": {
+        "backless_openback": true
+      }
     }
   ],
   "sceneries": [
@@ -4552,6 +4774,62 @@
         "cyberpunk_duotone_neon",
         "bioluminescent_tide_moonlit",
         "chiaroscuro_candlelight"
+      ]
+    },
+    "vibe_backless_contrast": {
+      "name": "🦋 19. Kontras Depan Tertutup & Pesona Punggung Terbuka (Backless)",
+      "outfits": [
+        "backless_ivory_turtleneck_trousers",
+        "backless_midnight_mockneck_midi_dress",
+        "backless_emerald_satin_column_gown",
+        "backless_ivory_brocade_kebaya_parang",
+        "backless_burgundy_velvet_bodysuit_skirt",
+        "halter_terakota",
+        "midnight_illusion_bodycon",
+        "biz_pinstripe_vest_cigarette_pant",
+        "leaf_cutout_longsleeve_micro_dress",
+        "asia_india_saree_backless_choli",
+        "armor_shadow_weave_tactician"
+      ],
+      "sceneries": [
+        "dago_glass_cafe",
+        "baroque_crystal_ballroom",
+        "luxury_tokyo_penthouse",
+        "victorian_glasshouse_botanical",
+        "attic_balcony",
+        "dipatiukur_night",
+        "kebun_teh_rancabali",
+        "neutral_studio"
+      ],
+      "poses": [
+        "pose_over_shoulder_glance",
+        "pose_balcony_golden_hour_stretch",
+        "pose_dress_twirl_motion",
+        "pose_tucking_hair_golden_hour",
+        "pose_adjusting_hairpin_mirror",
+        "pose_walking_candid_stride",
+        "pose_confident_standing",
+        "pose_duo_whisper_backhug",
+        "pose_duo_sensual_spine_touch",
+        "pose_duo_hair_unpinning_back_trace",
+        "pose_master_reference_sheet_hero_angles"
+      ],
+      "camera_angles": [
+        "angle_back_view_walkaway",
+        "angle_golden_hour_rim_side",
+        "angle_three_quarter_profile",
+        "angle_mirror_reflection",
+        "full_body",
+        "medium_shot",
+        "angle_telephoto_compression"
+      ],
+      "lightings": [
+        "golden_hour_backlight_flare",
+        "chiaroscuro_candlelight",
+        "sunset_amber",
+        "soft_studio",
+        "moonlit_celestial",
+        "morning_sunbeams"
       ]
     }
   },

@@ -3402,6 +3402,107 @@
       "default_color_id": null,
       "color_template": null,
       "id_name_template": null
+    },
+    {
+      "id": "outer_top_backless_ivory_turtleneck",
+      "name": "150. [Backless] Sweater Turtleneck Rajut Putih Gading Depan Tertutup & Punggung Terbuka Penuh (Outfit 163)",
+      "category": "outer_top",
+      "description": "Sweater rajut ribbed halus putih gading berkerah turtleneck tinggi & lengan panjang sopan dari depan, namun punggung terbuka penuh dari kancing mutiara tunggal di tengkuk hingga pinggang.",
+      "prompt_fragment": "an opaque ivory-white fine-gauge ribbed knit turtleneck sweater featuring a strictly modest high closed collar, zero front cleavage, and full-length fitted long sleeves from the front, in dramatic contrast to a sweeping full backless rear cutout fastened only by a single pearl button at the nape exposing her entire smooth porcelain back down to her waistline",
+      "is_one_piece": false,
+      "style_tags": [
+        "backless",
+        "modest_front",
+        "turtleneck",
+        "knit",
+        "ivory",
+        "sensual"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_backless_midnight_mockneck_midi",
+      "name": "151. [One-Piece Backless] Gaun Midi Mock-Neck Crepe Hitam Punggung Terbuka & Rantai Emas (Outfit 164)",
+      "category": "outer_top",
+      "description": "Gaun midi heavy crepe hitam pekat berkerah mock-neck & lengan panjang manset emas yang sopan dari depan, dengan punggung terbuka penuh (deep U-back) dihiasi rantai emas tipis menyusuri tulang belakang.",
+      "prompt_fragment": "a quiet-luxury opaque midnight-black heavy crepe fitted pencil midi dress featuring a strictly modest high closed mock-neck collar, zero front cleavage, and tailored full-length long sleeves with gold cuff buttons from the front, unveiling a deep plunging full open-back design down to her lower waist accented by a whisper-thin minimalist gold spine-chain draping down the center of her bare porcelain back",
+      "is_one_piece": true,
+      "style_tags": [
+        "backless",
+        "modest_front",
+        "midi_dress",
+        "executive",
+        "one_piece",
+        "sensual"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_backless_emerald_satin_gown",
+      "name": "152. [One-Piece Backless] Gaun Column Satin Cair Zamrud High-Neck & Ultra-Low Backless (Outfit 165)",
+      "category": "outer_top",
+      "description": "Gaun malam column satin cair hijau zamrud berkerah high boat-neck & lengan panjang ramping dari depan, dengan potongan punggung terbuka ekstrem hingga lekuk punggung bawah.",
+      "prompt_fragment": "a luminous opaque dark emerald-green liquid silk satin column evening gown with a modest closed high boat-neck collar, zero front cleavage, and slim full-length long sleeves from the front, plunging at the rear into an ultra-low full backless cutout held only by a delicate hidden silver nape clasp completely exposing her smooth porcelain back down to her lower lumbar curve",
+      "is_one_piece": true,
+      "style_tags": [
+        "backless",
+        "modest_front",
+        "gown",
+        "emerald",
+        "satin",
+        "one_piece",
+        "sensual"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_backless_ivory_brocade_kebaya",
+      "name": "153. [Backless] Kebaya Modern Brokat Putih Gading Kerah Shanghai & Punggung Terbuka Penuh (Outfit 166)",
+      "category": "outer_top",
+      "description": "Kebaya brokat-sutra putih gading berlapis furing opaque di depan dengan kerah shanghai kancing mutiara & lengan panjang fitted, namun seluruh panel belakang terbuka lebar berbingkai brokat.",
+      "prompt_fragment": "a fully lined opaque ivory-white silk French brocade modern kebaya featuring a closed high Shanghai collar, vertical pearl buttons, zero front cleavage, and fitted full-length lace sleeves from the front, with its entire rear panel framed wide open from a single nape clasp down to the stagen waistline completely exposing her radiant porcelain back bordered by scalloped ivory lace",
+      "is_one_piece": false,
+      "style_tags": [
+        "backless",
+        "modest_front",
+        "kebaya",
+        "brocade",
+        "wastra",
+        "sensual"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_backless_burgundy_velvet_bodysuit",
+      "name": "154. [Backless] Bodysuit Beludru Burgundy Kerah Tinggi & Punggung Deep-U Terbuka (Outfit 167)",
+      "category": "outer_top",
+      "description": "Bodysuit beludru merah anggur tua (deep burgundy) berkerah tinggi tertutup & lengan panjang pas badan dari depan, dengan potongan punggung deep-U terbuka penuh hingga batas pinggang.",
+      "prompt_fragment": "a form-fitting opaque deep burgundy stretch velvet long-sleeve bodysuit featuring a strictly modest closed high neckline, zero front cleavage, and full-length fitted sleeves from the front, paired with an architectural deep-U full backless cutout descending from her nape down to the waistband completely exposing her luminous porcelain back against the dark plush velvet",
+      "is_one_piece": false,
+      "style_tags": [
+        "backless",
+        "modest_front",
+        "velvet",
+        "bodysuit",
+        "burgundy",
+        "sensual"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
     }
   ],
   "inner_bottoms": [
@@ -6055,6 +6156,62 @@
         "tasset",
         "train",
         "sensual"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_backless_espresso_wide_trousers",
+      "name": "111. [Backless Set] Celana Wide-Leg High-Waist Cokelat Espresso & Sabuk Kulit (Outfit 163)",
+      "category": "outer_bottom",
+      "description": "Celana panjang tailored wide-leg high-waist warna cokelat espresso gelap bersabuk kulit ramping yang menjadi bingkai rapi di bawah punggung terbuka.",
+      "prompt_fragment": "high-waisted espresso-brown tailored wide-leg trousers cinched with a slim dark leather belt framing her narrow waist cleanly below her bare lower back",
+      "is_one_piece": false,
+      "style_tags": [
+        "backless",
+        "trousers",
+        "wide_leg",
+        "espresso",
+        "tailored"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_backless_parang_stagen_wrap_skirt",
+      "name": "112. [Backless Set] Rok Lilit Batik Parang-Priangan Panjang & List Stagen Emas (Outfit 166)",
+      "category": "outer_bottom",
+      "description": "Rok lilit sutra batik Parang-Priangan hitam-emas panjang semata kaki beraksen list stagen emas antik di garis pinggang.",
+      "prompt_fragment": "a tailored ankle-length black-and-gold Parang-Priangan silk batik wrap skirt accented with a slim antique-gold stagen waist trim",
+      "is_one_piece": false,
+      "style_tags": [
+        "backless",
+        "batik",
+        "parang",
+        "wastra",
+        "skirt"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_backless_charcoal_wool_pencil_skirt",
+      "name": "113. [Backless Set] Rok Pensil Wol Arang High-Waist Selutut (Outfit 167)",
+      "category": "outer_bottom",
+      "description": "Rok pensil high-waist bahan wol arang (charcoal) selutut berpotongan rapi yang memeluk pinggul di bawah bodysuit beludru punggung terbuka.",
+      "prompt_fragment": "a high-waisted charcoal-gray tailored wool knee-length pencil skirt hugging her slender hips cleanly beneath her bare lower back",
+      "is_one_piece": false,
+      "style_tags": [
+        "backless",
+        "pencil_skirt",
+        "charcoal",
+        "tailored"
       ],
       "color_palette": null,
       "default_color_id": null,
@@ -10287,6 +10444,76 @@
         "outer_bottom": "outer_bottom_armor_akasia_openfront_train",
         "layer_accessory": null,
         "footwear": "footwear_armor_obsidian_silver_thigh_boots",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_backless_ivory_turtleneck_trousers",
+      "name": "153. [Backless] Dago Cozy Twist: Ivory Turtleneck Full-Backless & Espresso Trousers (Outfit 163)",
+      "description": "Sweater turtleneck putih gading depan tertutup punggung terbuka penuh + celana wide-leg high-waist espresso + ankle boots hitam.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_backless_ivory_turtleneck",
+        "outer_bottom": "outer_bottom_backless_espresso_wide_trousers",
+        "layer_accessory": null,
+        "footwear": "footwear_dago_ankle_boots",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_backless_midnight_mockneck_midi_dress",
+      "name": "154. [Backless] Executive Quiet Luxury: Midnight-Black Mock-Neck Midi Dress (Outfit 164)",
+      "description": "Gaun midi mock-neck crepe hitam one-piece punggung terbuka berantai emas tulang belakang + stiletto hitam formal.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_backless_midnight_mockneck_midi",
+        "outer_bottom": null,
+        "layer_accessory": null,
+        "footwear": "footwear_black_stiletto_pumps",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_backless_emerald_satin_column_gown",
+      "name": "155. [Backless] Arcana Gala: Emerald Liquid-Satin High-Neck Column Gown (Outfit 165)",
+      "description": "Gaun malam column satin cair hijau zamrud one-piece depan high-neck tertutup & punggung ultra-low terbuka penuh + stiletto perak metalik.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_backless_emerald_satin_gown",
+        "outer_bottom": null,
+        "layer_accessory": null,
+        "footwear": "footwear_biz_metallic_silver_stiletto_pumps",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_backless_ivory_brocade_kebaya_parang",
+      "name": "156. [Backless] Modern Wastra Twist: Backless Kebaya Brokat Putih Gading & Batik Parang (Outfit 166)",
+      "description": "Kebaya modern brokat putih gading kerah shanghai depan tertutup & punggung terbuka penuh + rok lilit batik Parang-Priangan panjang + selop beludru.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_backless_ivory_brocade_kebaya",
+        "outer_bottom": "outer_bottom_backless_parang_stagen_wrap_skirt",
+        "layer_accessory": null,
+        "footwear": "footwear_arcana_velvet_slippers",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_backless_burgundy_velvet_bodysuit_skirt",
+      "name": "157. [Backless] Gallery Date: Deep Burgundy Velvet High-Neck Bodysuit & Charcoal Pencil Skirt (Outfit 167)",
+      "description": "Bodysuit beludru burgundy kerah tinggi depan tertutup & punggung deep-U terbuka penuh + rok pensil wol arang selutut + stiletto beludru hitam.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_black_lace_cheeky",
+        "outer_top": "outer_top_backless_burgundy_velvet_bodysuit",
+        "outer_bottom": "outer_bottom_backless_charcoal_wool_pencil_skirt",
+        "layer_accessory": null,
+        "footwear": "footwear_biz_black_velvet_stiletto_heels",
         "inner_visibility": "hidden"
       }
     }

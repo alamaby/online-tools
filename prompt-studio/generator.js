@@ -658,6 +658,8 @@
       if (categoryId && categoryId !== 'all') {
         if (categoryId === 'modest_hijab') {
           outfits = outfits.filter(o => o.category === 'modest_hijab' || o.modest_compatible === true);
+        } else if (categoryId === 'backless_openback') {
+          outfits = outfits.filter(o => o.category === 'backless_openback' || o.backless_openback === true);
         } else {
           outfits = outfits.filter(o => o.category === categoryId);
         }
