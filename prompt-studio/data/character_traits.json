@@ -1202,7 +1202,7 @@
       "id": "shot_turnaround_4views",
       "name": "1. Master Turnaround Sheet (4 Sudut Pandang Konsisten - 16:9)",
       "description": "Tampak Depan, 3/4, Samping, dan Belakang dalam satu lembar acuan proporsional.",
-      "prompt_fragment": "horizontal wide composition displaying 4 full-body views in consistent proportions: Front View, Three-Quarter (3/4) View, Side Profile View (facing strictly to the right in one unified direction from head to toe—nose, chest, waist, hips, knees, and toes all aligned rightward with zero torso or pelvis twist), and 180-degree Back View of the same character on a clean neutral studio backdrop with straight upper-to-lower anatomical alignment",
+      "prompt_fragment": "horizontal wide composition displaying 4 full-body views in consistent proportions and strict upright neutral standing posture (zero contrapposto): [1] Full Front View, [2] Three-Quarter (3/4) View, [3] Right Side Profile View (facing strictly to the right—nose, chest, front thighs, knees, and toes ALL pointing toward the RIGHT edge; back of head, spine/back, buttocks, and heels ALL facing the LEFT edge with zero torso or pelvis twist), and [4] Full 180-degree Back View of the same character on a clean neutral studio backdrop with straight upper-to-lower anatomical alignment",
       "category": "shot_type",
       "extra": {
         "ar": "16:9",
@@ -1257,7 +1257,7 @@
       "id": "shot_pose_master_reference_sheet",
       "name": "6. Pose Master Reference Sheet (Hero Pose & Berbagai Sudut - 16:9)",
       "description": "Lembar acuan pose master memadukan 1 hero pose utama penuh wibawa dengan berbagai sudut pandang konsisten (depan, 3/4, samping, dan belakang).",
-      "prompt_fragment": "horizontal 16:9 pose master character reference sheet featuring one prominent full-body dynamic hero pose centerpiece alongside consistent multi-angle full-body turnaround views (Front View, Three-Quarter 3/4 View, Side Profile View facing strictly to the right with head, chest, waist, hips, knees, and toes aligned in one unified rightward direction and zero torso or pelvis twist, and 180-degree Back View) and a close-up expression inset of the exact same character in identical proportions, straight upper-to-lower anatomical alignment, and attire on a clean neutral studio backdrop",
+      "prompt_fragment": "horizontal 16:9 pose master character reference sheet featuring one prominent full-body dynamic hero pose centerpiece alongside four consistent full-body turnaround views standing in a strictly upright neutral posture (zero contrapposto): [1] Full Front View, [2] Three-Quarter (3/4) View, [3] Right Side Profile View (facing strictly to the right—nose, chest, front thighs, knees, and toes ALL pointing toward the RIGHT edge; back of head, spine/back, buttocks, and heels ALL facing the LEFT edge with zero torso or pelvis twist), and [4] Full 180-degree Back View, plus a close-up expression inset of the exact same character in identical proportions, straight upper-to-lower anatomical alignment, and attire on a clean neutral studio backdrop",
       "category": "shot_type",
       "extra": {
         "ar": "16:9",

@@ -418,8 +418,12 @@
       } = resolved;
 
       // 1. Base Art Style & Camera Framing
+      const isMasterPoseSheet = Boolean(pose && pose.id === 'pose_master_reference_sheet_hero_angles');
+      const antiTwistBlock = this.presets.turnaround_anti_twist_block || '';
       const stylePrompt = (selectedStyle.prompt_fragment || this.presets.art_style_master || '').trim().replace(/\.+$/, '');
-      const header = `${stylePrompt}. ${angle.prompt_text || ''}`;
+      const header = isMasterPoseSheet
+        ? `${stylePrompt}. Master character reference sheet layout (horizontal 16:9): one prominent dynamic full-body Hero Pose centerpiece alongside four strictly upright neutral full-body turnaround views ([1] Full Front View, [2] Three-Quarter 3/4 View, [3] Right Side Profile View facing viewer's RIGHT, and [4] Full 180-degree Back View) and an expression inset.`
+        : `${stylePrompt}. ${angle.prompt_text || ''}`;
 
       // 2. Scene Environment & Lighting
       const sceneSection = `Scene & Setting: ${sceneTextMain}`;
@@ -463,6 +467,7 @@
 
       // Assemble sections
       const sections = [header, sceneSection, characterSection, attireSection];
+      if (isMasterPoseSheet && antiTwistBlock) sections.push(antiTwistBlock);
       if (familiarSection) sections.push(familiarSection);
       if (lunarSection) sections.push(lunarSection);
       if (customSection) sections.push(customSection);
@@ -486,7 +491,9 @@
         negativePrompt = null;
       } else if (engineId === 'sdxl_flux') {
         const sdxlStyleStr = (selectedStyle.extra && selectedStyle.extra.sdxl) ? selectedStyle.extra.sdxl : `official art, ${this.presets.art_style_concise}`;
-        const sdxlHeader = `masterpiece, best quality, ultra-detailed 8k, ${sdxlStyleStr}. ${angle.prompt_text || ''}`;
+        const sdxlHeader = isMasterPoseSheet
+          ? `masterpiece, best quality, ultra-detailed 8k, official character model sheet, ${sdxlStyleStr}. Master character reference sheet layout: one Hero Pose centerpiece plus four upright neutral turnaround views ([1] Front, [2] 3/4, [3] Right Side Profile facing RIGHT, [4] Back).`
+          : `masterpiece, best quality, ultra-detailed 8k, ${sdxlStyleStr}. ${angle.prompt_text || ''}`;
         const sdxlScene = `Setting: ${sceneTextSdxl}`;
         const alunaPhysicalConcise = resolveAlunaPhysicalPrompt(
           selectedRef,
@@ -503,6 +510,7 @@
         }
 
         const sdxlSections = [sdxlHeader, sdxlScene, sdxlCharacter, sdxlAttire];
+        if (isMasterPoseSheet && antiTwistBlock) sdxlSections.push(antiTwistBlock);
         if (config.include_aki_bolang) sdxlSections.push(`Familiar: ${this.presets.familiar_bolang_concise}`);
         if (config.include_lunar_ward) sdxlSections.push(`Lunar Ward: ${this.presets.lunar_ward_concise}`);
         if (config.custom_details && config.custom_details.trim()) {
@@ -921,6 +929,15 @@
         parts.push(`Attire: ${neutralAttire.prompt_fragment}`);
       } else if (this.traits.neutral_attires && this.traits.neutral_attires[0]) {
         parts.push(`Attire: ${this.traits.neutral_attires[0].prompt_fragment}`);
+      }
+
+      // Strict Anatomical Alignment (Anti-Twist Protocol V3) for Turnaround & Pose Master Sheet
+      if (
+        shotType &&
+        (shotType.id === 'shot_pose_master_reference_sheet' || shotType.id === 'shot_turnaround_4views') &&
+        this.presets.turnaround_anti_twist_block
+      ) {
+        parts.push(this.presets.turnaround_anti_twist_block);
       }
 
       // Regalia (per-item)
