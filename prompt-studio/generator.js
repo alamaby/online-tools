@@ -741,9 +741,9 @@
 
       const isOnePiece = outerTop ? outerTop.is_one_piece : false;
 
-      // 1. Outerwear Vest / Jacket
+      // 1. Outerwear Vest / Jacket / Robe / Kimono
       if (layerAcc && layerAcc.id !== 'layer_none') {
-        const isUpperLayer = ['vest', 'jacket', 'bolero', 'cardigan'].some(k => layerAcc.id.includes(k));
+        const isUpperLayer = ['vest', 'jacket', 'bolero', 'cardigan', 'robe', 'kimono'].some(k => layerAcc.id.includes(k));
         if (isUpperLayer) {
           enParts.push(laR.prompt);
           idParts.push(`Layer: ${laR.name}`);

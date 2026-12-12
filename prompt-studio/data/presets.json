@@ -73,9 +73,9 @@
   ],
   "outfit_categories": {
     "all": {
-      "name": "🌟 Seluruh Katalog Busana (167 Outfits - Full Catalog)",
-      "badge": "Full Catalog (167)",
-      "desc": "Menguji seluruh 167 busana yang tersedia secara komparatif dari outfit #1 sampai #167."
+      "name": "🌟 Seluruh Katalog Busana (172 Outfits - Full Catalog)",
+      "badge": "Full Catalog (172)",
+      "desc": "Menguji seluruh 172 busana yang tersedia secara komparatif dari outfit #1 sampai #172."
     },
     "backless_openback": {
       "name": "🦋 Koleksi Backless & Open-Back Elegance (24 Outfits)",
@@ -108,9 +108,9 @@
       "desc": "Gaun malam pesta, qipao sutra, kemben modern, crop deep-V fitted, dan siluet sensual."
     },
     "lingerie_bikini": {
-      "name": "👙 Koleksi Pakaian Dalam & Bikini Sensual (11 Outfits)",
-      "badge": "Lingerie & Bikini (11)",
-      "desc": "Koleksi boudoir, half-cup satin renda, bralette sutra, garter slip, corset malam, dan micro bikini."
+      "name": "👙 Koleksi Pakaian Dalam & Bikini Sensual (16 Outfits)",
+      "badge": "Lingerie & Bikini (16)",
+      "desc": "Koleksi boudoir, half-cup satin renda, 5 set thong & variasinya (G-string, Tanga, V-string, Keyhole, Pearl-Strappy), bralette sutra, garter slip, corset malam, dan micro bikini."
     },
     "cosplay": {
       "name": "🎮 Koleksi Pop Culture & Cosplay (26 Outfits)",
@@ -1680,6 +1680,51 @@
       "extra": {
         "backless_openback": true
       }
+    },
+    {
+      "id": "emerald_gstring_plunge_set",
+      "name": "168. [Non-Kanon] Emerald Silk Plunge Bralette & Dual-Ring G-String Set",
+      "prompt_text": "A sensual deep emerald-green silk-satin plunge bralette with delicate gold eyelash lace trim framing a low V-neckline, paired with matching mid-to-low-rise emerald silk-satin G-string bottoms featuring ultra-fine single rouleau side-hip straps joined by miniature rose-gold O-rings on each hip and a clean centered T-back strap.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "obsidian_mesh_bustier_tanga_thong_set",
+      "name": "169. [Non-Kanon] Obsidian Sheer Mesh Bustier & Ultra-Low Tanga-Thong Set",
+      "prompt_text": "A striking onyx-black sheer micro-mesh longline bustier with subtle flexible boning sculpting an hourglass waist and structured satin sweetheart cups, paired with ultra-low-rise onyx-black silk-satin tanga-thong bottoms featuring soft front ruching, delicate dual rouleau side-hip straps anchored by miniature champagne-gold rings sitting low on the hipbone, and a sleek narrow T-back.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "champagne_lace_halter_vstring_set",
+      "name": "170. [Non-Kanon] Champagne Lace Halter Bra & High-Leg V-String Thong Set",
+      "prompt_text": "A refined warm champagne-ivory Chantilly floral lace underwire halter-neck bra with delicate satin nape ties exposing bare porcelain shoulders and collarbone, paired with matching 90s-inspired high-leg V-string thong bottoms pulled high onto the hipbone, featuring a semi-sheer scalloped lace front panel with a tiny satin center bow and a narrow V-string back.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "bordeaux_velvet_keyhole_thong_set",
+      "name": "171. [Non-Kanon] Bordeaux Velvet Demi-Bra & Keyhole-Back Lace Thong Set",
+      "prompt_text": "A luxurious deep bordeaux-wine crushed velvet demi-cup bra edged with scalloped black eyelash lace along the contoured cups, paired with matching black sheer floral lace keyhole-back thong bottoms framed by a slim bordeaux velvet waistband featuring a teardrop lower-back keyhole cutout tied with a dainty satin bow above a centered T-back strap, accompanied by a knee-length sheer black chiffon kimono robe draped loosely off the shoulders.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "ivory_pearl_strap_open_side_thong_set",
+      "name": "172. [Non-Kanon] Ivory Pearl-Strap Balconette & Open-Side Lace Thong Set",
+      "prompt_text": "An enchanting warm ivory-white scalloped floral lace underwire balconette bra accented with dual faux-pearl beaded shoulder straps, paired with matching open-side lace thong bottoms where side hip panels are replaced by twin delicate pearl-beaded elastic hip straps and an optional low-waist belly-chain style wrap tie leading cleanly into a slim scalloped lace T-back.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
     }
   ],
   "sceneries": [
@@ -3519,7 +3564,12 @@
         "lavender_velvet_lace_set",
         "sporty_chic",
         "snow_white_bridal_lace_set",
-        "crimson_half_cup_lace_lingerie_set"
+        "crimson_half_cup_lace_lingerie_set",
+        "emerald_gstring_plunge_set",
+        "obsidian_mesh_bustier_tanga_thong_set",
+        "champagne_lace_halter_vstring_set",
+        "bordeaux_velvet_keyhole_thong_set",
+        "ivory_pearl_strap_open_side_thong_set"
       ],
       "sceneries": [
         "attic_skylight",
@@ -3741,7 +3791,12 @@
         "cosplay_jessica_canonical_dancer_costume",
         "crimson_half_cup_lace_lingerie_set",
         "espresso_deep_v_crop_wideleg_trousers",
-        "espresso_deep_v_crop_slit_miniskirt"
+        "espresso_deep_v_crop_slit_miniskirt",
+        "emerald_gstring_plunge_set",
+        "obsidian_mesh_bustier_tanga_thong_set",
+        "champagne_lace_halter_vstring_set",
+        "bordeaux_velvet_keyhole_thong_set",
+        "ivory_pearl_strap_open_side_thong_set"
       ],
       "sceneries": [
         "maribaya_springs",
@@ -4153,7 +4208,12 @@
         "leaf_cutout_longsleeve_micro_dress",
         "crimson_half_cup_lace_lingerie_set",
         "espresso_deep_v_crop_wideleg_trousers",
-        "espresso_deep_v_crop_slit_miniskirt"
+        "espresso_deep_v_crop_slit_miniskirt",
+        "emerald_gstring_plunge_set",
+        "obsidian_mesh_bustier_tanga_thong_set",
+        "champagne_lace_halter_vstring_set",
+        "bordeaux_velvet_keyhole_thong_set",
+        "ivory_pearl_strap_open_side_thong_set"
       ],
       "sceneries": [
         "attic_skylight",

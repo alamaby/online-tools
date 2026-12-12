@@ -676,6 +676,101 @@
       "default_color_id": "crimson_maroon",
       "color_template": "a structured {color} satin and sheer eyelash lace half-cup underwire bra with delicate scalloped trim and slender adjustable straps",
       "id_name_template": "Bra Half-Cup Satin Renda ({color_id})"
+    },
+    {
+      "id": "inner_top_emerald_plunge_lace_bralette",
+      "name": "39. [Boudoir] Bralette Plunge Satin Sutra & Renda Emas Hijau Zamrud (Outfit 168)",
+      "category": "inner_top",
+      "description": "Bralette plunge satin sutra hijau zamrud tanpa busa tebal dengan belahan V rendah bertepi renda bulu mata emas tipis.",
+      "prompt_fragment": "a sensual deep emerald-green silk-satin plunge bralette with delicate gold eyelash lace trim framing a low V-neckline",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "plunge",
+        "satin",
+        "bralette"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "emerald_silk",
+      "color_template": "a sensual {color} plunge bralette with delicate gold eyelash lace trim framing a low V-neckline",
+      "id_name_template": "Bralette Plunge Satin Renda ({color_id})"
+    },
+    {
+      "id": "inner_top_obsidian_sheer_mesh_bustier",
+      "name": "40. [Boudoir] Bustier Longline Sheer Mesh & Cup Satin Hitam Onyx (Outfit 169)",
+      "category": "inner_top",
+      "description": "Bustier longline jaring mikro transparan hitam pekat ber-boning ringan yang membingkai pinggang dengan cup sweetheart berlapis satin.",
+      "prompt_fragment": "a striking onyx-black silk sheer micro-mesh longline bustier with subtle flexible boning sculpting an hourglass waist and structured satin sweetheart cups",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "bustier",
+        "mesh",
+        "longline"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "a striking {color} sheer micro-mesh longline bustier with subtle flexible boning sculpting an hourglass waist and structured satin sweetheart cups",
+      "id_name_template": "Bustier Longline Sheer Mesh ({color_id})"
+    },
+    {
+      "id": "inner_top_champagne_lace_halter_bra",
+      "name": "41. [Boudoir] Bra Halter-Neck Renda Chantilly Sampanye Gading (Outfit 170)",
+      "category": "inner_top",
+      "description": "Bra halter-neck berkawat renda Chantilly warna sampanye hangat dengan tali pengait satin di tengkuk yang mengekspos bahu dan tulang selangka.",
+      "prompt_fragment": "a refined warm champagne-ivory Chantilly floral lace underwire halter-neck bra with delicate satin nape ties exposing bare porcelain shoulders and collarbone",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "halter",
+        "lace",
+        "bra"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "champagne_ivory",
+      "color_template": "a refined {color} Chantilly floral lace underwire halter-neck bra with delicate satin nape ties exposing bare porcelain shoulders and collarbone",
+      "id_name_template": "Bra Halter Renda Chantilly ({color_id})"
+    },
+    {
+      "id": "inner_top_bordeaux_velvet_demi_bra",
+      "name": "42. [Boudoir] Bra Demi-Cup Beludru Bordeaux & Renda Hitam (Outfit 171)",
+      "category": "inner_top",
+      "description": "Bra demi-cup beludru merah anggur tua dengan trim renda bulu mata hitam bergelombang sepanjang bibir cup.",
+      "prompt_fragment": "a luxurious deep bordeaux-wine crushed velvet demi-cup bra edged with scalloped black eyelash lace along the contoured cups",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "velvet",
+        "demi_cup",
+        "bra"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "bordeaux_wine",
+      "color_template": "a luxurious {color} crushed velvet demi-cup bra edged with scalloped black eyelash lace along the contoured cups",
+      "id_name_template": "Bra Demi-Cup Beludru ({color_id})"
+    },
+    {
+      "id": "inner_top_ivory_pearl_strap_balconette",
+      "name": "43. [Boudoir] Bra Balconette Renda Putih Gading Tali Mutiara (Outfit 172)",
+      "category": "inner_top",
+      "description": "Bra balconette berkawat renda bunga putih gading dengan tali bahu ganda berhias untaian mutiara air tawar mini.",
+      "prompt_fragment": "an enchanting pure snow-white scalloped floral lace underwire balconette bra accented with dual faux-pearl beaded shoulder straps",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "bridal",
+        "pearl",
+        "balconette"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "pure_white",
+      "color_template": "an enchanting {color} scalloped floral lace underwire balconette bra accented with dual faux-pearl beaded shoulder straps",
+      "id_name_template": "Bra Balconette Tali Mutiara ({color_id})"
     }
   ],
   "outer_tops": [
@@ -3503,6 +3598,101 @@
       "default_color_id": null,
       "color_template": null,
       "id_name_template": null
+    },
+    {
+      "id": "outer_top_emerald_plunge_lace_bralette",
+      "name": "155. [Boudoir] Bralette Plunge Satin Sutra & Renda Emas Hijau Zamrud (Standalone - Outfit 168)",
+      "category": "outer_top",
+      "description": "Bralette plunge satin sutra hijau zamrud tanpa busa tebal dengan belahan V rendah bertepi renda bulu mata emas tipis.",
+      "prompt_fragment": "a sensual deep emerald-green silk-satin plunge bralette with delicate gold eyelash lace trim framing a low V-neckline",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "plunge",
+        "satin",
+        "bralette"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "emerald_silk",
+      "color_template": "a sensual {color} plunge bralette with delicate gold eyelash lace trim framing a low V-neckline",
+      "id_name_template": "Bralette Plunge Satin Renda ({color_id})"
+    },
+    {
+      "id": "outer_top_obsidian_sheer_mesh_bustier",
+      "name": "156. [Boudoir] Bustier Longline Sheer Mesh & Cup Satin Hitam Onyx (Standalone - Outfit 169)",
+      "category": "outer_top",
+      "description": "Bustier longline jaring mikro transparan hitam pekat ber-boning ringan yang membingkai pinggang dengan cup sweetheart berlapis satin.",
+      "prompt_fragment": "a striking onyx-black silk sheer micro-mesh longline bustier with subtle flexible boning sculpting an hourglass waist and structured satin sweetheart cups",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "bustier",
+        "mesh",
+        "longline"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "a striking {color} sheer micro-mesh longline bustier with subtle flexible boning sculpting an hourglass waist and structured satin sweetheart cups",
+      "id_name_template": "Bustier Longline Sheer Mesh ({color_id})"
+    },
+    {
+      "id": "outer_top_champagne_lace_halter_bra",
+      "name": "157. [Boudoir] Bra Halter-Neck Renda Chantilly Sampanye Gading (Standalone - Outfit 170)",
+      "category": "outer_top",
+      "description": "Bra halter-neck berkawat renda Chantilly warna sampanye hangat dengan tali pengait satin di tengkuk yang mengekspos bahu dan tulang selangka.",
+      "prompt_fragment": "a refined warm champagne-ivory Chantilly floral lace underwire halter-neck bra with delicate satin nape ties exposing bare porcelain shoulders and collarbone",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "halter",
+        "lace",
+        "bra"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "champagne_ivory",
+      "color_template": "a refined {color} Chantilly floral lace underwire halter-neck bra with delicate satin nape ties exposing bare porcelain shoulders and collarbone",
+      "id_name_template": "Bra Halter Renda Chantilly ({color_id})"
+    },
+    {
+      "id": "outer_top_bordeaux_velvet_demi_bra",
+      "name": "158. [Boudoir] Bra Demi-Cup Beludru Bordeaux & Renda Hitam (Standalone - Outfit 171)",
+      "category": "outer_top",
+      "description": "Bra demi-cup beludru merah anggur tua dengan trim renda bulu mata hitam bergelombang sepanjang bibir cup.",
+      "prompt_fragment": "a luxurious deep bordeaux-wine crushed velvet demi-cup bra edged with scalloped black eyelash lace along the contoured cups",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "velvet",
+        "demi_cup",
+        "bra"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "bordeaux_wine",
+      "color_template": "a luxurious {color} crushed velvet demi-cup bra edged with scalloped black eyelash lace along the contoured cups",
+      "id_name_template": "Bra Demi-Cup Beludru ({color_id})"
+    },
+    {
+      "id": "outer_top_ivory_pearl_strap_balconette",
+      "name": "159. [Boudoir] Bra Balconette Renda Putih Gading Tali Mutiara (Standalone - Outfit 172)",
+      "category": "outer_top",
+      "description": "Bra balconette berkawat renda bunga putih gading dengan tali bahu ganda berhias untaian mutiara air tawar mini.",
+      "prompt_fragment": "an enchanting pure snow-white scalloped floral lace underwire balconette bra accented with dual faux-pearl beaded shoulder straps",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "bridal",
+        "pearl",
+        "balconette"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "pure_white",
+      "color_template": "an enchanting {color} scalloped floral lace underwire balconette bra accented with dual faux-pearl beaded shoulder straps",
+      "id_name_template": "Bra Balconette Tali Mutiara ({color_id})"
     }
   ],
   "inner_bottoms": [
@@ -4165,6 +4355,85 @@
       "default_color_id": "crimson_maroon",
       "color_template": "low-rise {color} sheer micro-mesh cheekini panties framed by a slim crushed-velvet waistband and a seductive back teardrop keyhole cutout tied with a dainty velvet bow",
       "id_name_template": "Low-Rise Keyhole Mesh Cheekini ({color_id})"
+    },
+    {
+      "id": "inner_bottom_emerald_dual_ring_gstring",
+      "name": "38. [Boudoir] G-String Satin Sutra Cincin Rose-Gold Ganda Hijau Zamrud (Outfit 168)",
+      "category": "inner_bottom",
+      "description": "G-string satin sutra berpotongan mid-to-low-rise dengan panel depan segitiga satin minimalis, tali pinggul tunggal super tipis bercincin rose-gold ganda, dan tali T-back rapi.",
+      "prompt_fragment": "matching mid-to-low-rise deep emerald-green silk G-string bottoms featuring ultra-fine single rouleau side-hip straps joined by miniature rose-gold O-rings on each hip and a clean centered T-back strap",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "g_string",
+        "thong",
+        "satin"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "emerald_silk",
+      "color_template": "matching mid-to-low-rise {color} G-string bottoms featuring ultra-fine single rouleau side-hip straps joined by miniature rose-gold O-rings on each hip and a clean centered T-back strap",
+      "id_name_template": "G-String Dual-Ring ({color_id})"
+    },
+    {
+      "id": "inner_bottom_champagne_highleg_vstring_thong",
+      "name": "39. [Boudoir] V-String Thong High-Leg 90s Renda Sampanye Gading (Outfit 170)",
+      "category": "inner_bottom",
+      "description": "V-string thong berpotongan paha tinggi ala 90-an yang ditarik ke atas tulang pinggul, panel depan renda Chantilly semi-transparan berpita satin mini, dan garis belakang V-string sempit.",
+      "prompt_fragment": "matching 90s-inspired high-leg warm champagne-ivory V-string thong bottoms pulled high onto the hipbone, featuring a semi-sheer scalloped lace front panel with a tiny satin center bow and a narrow V-string back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "v_string",
+        "thong",
+        "high_cut",
+        "lace"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "champagne_ivory",
+      "color_template": "matching 90s-inspired high-leg {color} V-string thong bottoms pulled high onto the hipbone, featuring a semi-sheer scalloped lace front panel with a tiny satin center bow and a narrow V-string back",
+      "id_name_template": "High-Leg V-String Thong ({color_id})"
+    },
+    {
+      "id": "inner_bottom_bordeaux_keyhole_lace_thong",
+      "name": "40. [Boudoir] Thong Renda Hitam Keyhole-Back & Waistband Beludru Bordeaux (Outfit 171)",
+      "category": "inner_bottom",
+      "description": "Thong renda bunga transparan dengan ban pinggang beludru ramping, bukaan teardrop keyhole berpita satin kecil di punggung bawah tepat di atas tali T-back.",
+      "prompt_fragment": "matching sheer floral lace keyhole-back thong bottoms framed by a slim deep bordeaux-wine velvet waistband featuring a teardrop lower-back keyhole cutout tied with a dainty satin bow above a centered T-back strap",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "keyhole",
+        "thong",
+        "velvet",
+        "lace"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "bordeaux_wine",
+      "color_template": "matching sheer floral lace keyhole-back thong bottoms framed by a slim {color} velvet waistband featuring a teardrop lower-back keyhole cutout tied with a dainty satin bow above a centered T-back strap",
+      "id_name_template": "Keyhole-Back Lace Thong ({color_id})"
+    },
+    {
+      "id": "inner_bottom_ivory_pearl_openside_thong",
+      "name": "41. [Boudoir] Open-Side Scallop Lace Thong Tali Mutiara Putih Gading (Outfit 172)",
+      "category": "inner_bottom",
+      "description": "Open-side lace thong putih gading tanpa kain penutup samping, digantikan tali pinggul ganda beraksen mutiara mini dan tali wrap pinggang rendah menuju T-back renda ramping.",
+      "prompt_fragment": "matching pure snow-white open-side scalloped lace thong bottoms where side hip panels are replaced by twin delicate pearl-beaded elastic hip straps and a low-waist belly-chain style wrap tie leading cleanly into a slim scalloped lace T-back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "open_side",
+        "pearl",
+        "thong",
+        "lace"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "pure_white",
+      "color_template": "matching {color} open-side scalloped lace thong bottoms where side hip panels are replaced by twin delicate pearl-beaded elastic hip straps and a low-waist belly-chain style wrap tie leading cleanly into a slim scalloped lace T-back",
+      "id_name_template": "Open-Side Pearl Thong ({color_id})"
     }
   ],
   "outer_bottoms": [
@@ -6217,6 +6486,85 @@
       "default_color_id": null,
       "color_template": null,
       "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_emerald_dual_ring_gstring",
+      "name": "114. [Boudoir] G-String Satin Sutra Cincin Rose-Gold Ganda Hijau Zamrud (Standalone - Outfit 168)",
+      "category": "outer_bottom",
+      "description": "G-string satin sutra berpotongan mid-to-low-rise dengan panel depan segitiga satin minimalis, tali pinggul tunggal super tipis bercincin rose-gold ganda, dan tali T-back rapi.",
+      "prompt_fragment": "matching mid-to-low-rise deep emerald-green silk G-string bottoms featuring ultra-fine single rouleau side-hip straps joined by miniature rose-gold O-rings on each hip and a clean centered T-back strap",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "g_string",
+        "thong",
+        "satin"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "emerald_silk",
+      "color_template": "matching mid-to-low-rise {color} G-string bottoms featuring ultra-fine single rouleau side-hip straps joined by miniature rose-gold O-rings on each hip and a clean centered T-back strap",
+      "id_name_template": "G-String Dual-Ring ({color_id})"
+    },
+    {
+      "id": "outer_bottom_champagne_highleg_vstring_thong",
+      "name": "115. [Boudoir] V-String Thong High-Leg 90s Renda Sampanye Gading (Standalone - Outfit 170)",
+      "category": "outer_bottom",
+      "description": "V-string thong berpotongan paha tinggi ala 90-an yang ditarik ke atas tulang pinggul, panel depan renda Chantilly semi-transparan berpita satin mini, dan garis belakang V-string sempit.",
+      "prompt_fragment": "matching 90s-inspired high-leg warm champagne-ivory V-string thong bottoms pulled high onto the hipbone, featuring a semi-sheer scalloped lace front panel with a tiny satin center bow and a narrow V-string back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "v_string",
+        "thong",
+        "high_cut",
+        "lace"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "champagne_ivory",
+      "color_template": "matching 90s-inspired high-leg {color} V-string thong bottoms pulled high onto the hipbone, featuring a semi-sheer scalloped lace front panel with a tiny satin center bow and a narrow V-string back",
+      "id_name_template": "High-Leg V-String Thong ({color_id})"
+    },
+    {
+      "id": "outer_bottom_bordeaux_keyhole_lace_thong",
+      "name": "116. [Boudoir] Thong Renda Hitam Keyhole-Back & Waistband Beludru Bordeaux (Standalone - Outfit 171)",
+      "category": "outer_bottom",
+      "description": "Thong renda bunga transparan dengan ban pinggang beludru ramping, bukaan teardrop keyhole berpita satin kecil di punggung bawah tepat di atas tali T-back.",
+      "prompt_fragment": "matching sheer floral lace keyhole-back thong bottoms framed by a slim deep bordeaux-wine velvet waistband featuring a teardrop lower-back keyhole cutout tied with a dainty satin bow above a centered T-back strap",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "keyhole",
+        "thong",
+        "velvet",
+        "lace"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "bordeaux_wine",
+      "color_template": "matching sheer floral lace keyhole-back thong bottoms framed by a slim {color} velvet waistband featuring a teardrop lower-back keyhole cutout tied with a dainty satin bow above a centered T-back strap",
+      "id_name_template": "Keyhole-Back Lace Thong ({color_id})"
+    },
+    {
+      "id": "outer_bottom_ivory_pearl_openside_thong",
+      "name": "117. [Boudoir] Open-Side Scallop Lace Thong Tali Mutiara Putih Gading (Standalone - Outfit 172)",
+      "category": "outer_bottom",
+      "description": "Open-side lace thong putih gading tanpa kain penutup samping, digantikan tali pinggul ganda beraksen mutiara mini dan tali wrap pinggang rendah menuju T-back renda ramping.",
+      "prompt_fragment": "matching pure snow-white open-side scalloped lace thong bottoms where side hip panels are replaced by twin delicate pearl-beaded elastic hip straps and a low-waist belly-chain style wrap tie leading cleanly into a slim scalloped lace T-back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "open_side",
+        "pearl",
+        "thong",
+        "lace"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "pure_white",
+      "color_template": "matching {color} open-side scalloped lace thong bottoms where side hip panels are replaced by twin delicate pearl-beaded elastic hip straps and a low-waist belly-chain style wrap tie leading cleanly into a slim scalloped lace T-back",
+      "id_name_template": "Open-Side Pearl Thong ({color_id})"
     }
   ],
   "layer_accessories": [
@@ -7462,6 +7810,25 @@
         "choker",
         "sleeves",
         "lunar"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "layer_sheer_black_chiffon_kimono_robe",
+      "name": "71. [Boudoir] Jubah Kimono Sifon Hitam Transparan Selutut (Outfit 171)",
+      "category": "layer_accessory",
+      "description": "Jubah kimono sifon hitam tipis transparan sepanjang lutut yang tersampir longgar di bahu untuk melapisi set pakaian dalam.",
+      "prompt_fragment": "a knee-length sheer black chiffon kimono robe draped loosely off the shoulders",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "sheer",
+        "robe",
+        "kimono"
       ],
       "color_palette": null,
       "default_color_id": null,
@@ -10516,6 +10883,76 @@
         "footwear": "footwear_biz_black_velvet_stiletto_heels",
         "inner_visibility": "hidden"
       }
+    },
+    {
+      "id": "recipe_emerald_gstring_plunge_set",
+      "name": "158. [Boudoir] Emerald Silk Plunge Bralette & Dual-Ring G-String Set (Outfit 168)",
+      "description": "Bralette plunge satin zamrud renda emas + G-string tali tunggal bercincin rose-gold ganda + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_emerald_plunge_lace_bralette",
+        "outer_bottom": "outer_bottom_emerald_dual_ring_gstring",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_obsidian_mesh_bustier_tanga_thong",
+      "name": "159. [Boudoir] Obsidian Sheer Mesh Bustier & Ultra-Low Tanga-Thong Set (Outfit 169)",
+      "description": "Bustier longline sheer mesh hitam cup satin + tanga ultra-low-rise tali ganda cincin emas sampanye + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_obsidian_sheer_mesh_bustier",
+        "outer_bottom": "outer_bottom_lowrise_ruched_satin_tanga",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_champagne_lace_halter_vstring_set",
+      "name": "160. [Boudoir] Champagne Lace Halter Bra & High-Leg V-String Thong Set (Outfit 170)",
+      "description": "Bra halter-neck renda Chantilly sampanye gading + V-string thong high-leg 90-an + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_champagne_lace_halter_bra",
+        "outer_bottom": "outer_bottom_champagne_highleg_vstring_thong",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_bordeaux_velvet_keyhole_thong_set",
+      "name": "161. [Boudoir] Bordeaux Velvet Demi-Bra & Keyhole-Back Lace Thong Set (Outfit 171)",
+      "description": "Bra demi-cup beludru bordeaux renda hitam + thong renda keyhole-back + jubah kimono sifon hitam + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_bordeaux_velvet_demi_bra",
+        "outer_bottom": "outer_bottom_bordeaux_keyhole_lace_thong",
+        "layer_accessory": "layer_sheer_black_chiffon_kimono_robe",
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_ivory_pearl_strap_open_side_thong_set",
+      "name": "162. [Boudoir] Ivory Pearl-Strap Balconette & Open-Side Lace Thong Set (Outfit 172)",
+      "description": "Bra balconette renda putih gading tali mutiara + open-side lace thong tali mutiara & wrap pinggang + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_ivory_pearl_strap_balconette",
+        "outer_bottom": "outer_bottom_ivory_pearl_openside_thong",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
     }
   ],
   "color_palettes": {
@@ -10623,6 +11060,24 @@
         "name": "Biru Navy Gelap",
         "en_color": "deep midnight-navy",
         "id_color": "Navy Gelap"
+      },
+      {
+        "id": "emerald_silk",
+        "name": "Hijau Zamrud Sutra",
+        "en_color": "deep emerald-green silk",
+        "id_color": "Zamrud"
+      },
+      {
+        "id": "champagne_ivory",
+        "name": "Sampanye Gading",
+        "en_color": "warm champagne-ivory",
+        "id_color": "Sampanye Gading"
+      },
+      {
+        "id": "bordeaux_wine",
+        "name": "Merah Anggur Bordeaux",
+        "en_color": "deep bordeaux-wine",
+        "id_color": "Bordeaux"
       }
     ],
     "casual_cotton": [
