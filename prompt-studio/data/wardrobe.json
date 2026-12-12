@@ -3693,6 +3693,197 @@
       "default_color_id": "pure_white",
       "color_template": "an enchanting {color} scalloped floral lace underwire balconette bra accented with dual faux-pearl beaded shoulder straps",
       "id_name_template": "Bra Balconette Tali Mutiara ({color_id})"
+    },
+    {
+      "id": "outer_top_casual_ivory_square_bodysuit",
+      "name": "160. [Kasual Sensual] Bodysuit Rajut Ribbed Square-Neck Putih Gading (Outfit 173)",
+      "category": "outer_top",
+      "description": "Bodysuit rajut halus modal berusuk lengan pendek berkerah kotak lebar yang membingkai tulang selangka.",
+      "prompt_fragment": "a warm cream-ivory fine-ribbed modal short-sleeve bodysuit with a wide square neckline framing her porcelain collarbone and sculpting her slender waist",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "sensual",
+        "bodysuit",
+        "square_neck",
+        "everyday"
+      ],
+      "color_palette": "tailored_neutral",
+      "default_color_id": "cream_ivory",
+      "color_template": "a {color} fine-ribbed modal short-sleeve bodysuit with a wide square neckline framing her porcelain collarbone and sculpting her slender waist",
+      "id_name_template": "Bodysuit Square-Neck ({color_id})"
+    },
+    {
+      "id": "outer_top_casual_rose_tiefront_cardigan",
+      "name": "161. [Kasual Sensual] Kardigan Rajut Cropped Double Tie-Front Dusty Rose (Outfit 174)",
+      "category": "outer_top",
+      "description": "Kardigan rajut tipis cropped lengan panjang dengan dua ikatan pita di dada meninggalkan celah keyhole dan sedikit midriff.",
+      "prompt_fragment": "a dusty blush-rose fine-knit cropped long-sleeve cardigan fastened at the bust with dual delicate tie-front ribbons leaving a subtle chest keyhole and a natural peek of her slender waist",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "sensual",
+        "cardigan",
+        "tie_front",
+        "y2k"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "blush_rose",
+      "color_template": "a {color} fine-knit cropped long-sleeve cardigan fastened at the bust with dual delicate tie-front ribbons leaving a subtle chest keyhole and a natural peek of her slender waist",
+      "id_name_template": "Kardigan Tie-Front ({color_id})"
+    },
+    {
+      "id": "outer_top_casual_sage_cowl_camisole",
+      "name": "162. [Kasual Sensual] Camisole Satin Matte Cowl-Neck Sage Olive (Outfit 175)",
+      "category": "outer_top",
+      "description": "Camisole satin matte bias-cut berkerah jatuh cowl-neck lembut dan tali spaghetti tipis.",
+      "prompt_fragment": "a muted olive-sage matte satin bias-cut camisole top with a softly draped cowl neckline and delicate spaghetti straps contouring her curves",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "sensual",
+        "camisole",
+        "cowl_neck",
+        "satin"
+      ],
+      "color_palette": "tailored_neutral",
+      "default_color_id": "sage_olive",
+      "color_template": "a {color} matte satin bias-cut camisole top with a softly draped cowl neckline and delicate spaghetti straps contouring her curves",
+      "id_name_template": "Camisole Cowl-Neck ({color_id})"
+    },
+    {
+      "id": "outer_top_casual_espresso_offshoulder_henley",
+      "name": "163. [Kasual Sensual] Atasan Henley Rajut Off-Shoulder Asimetris Espresso (Outfit 176)",
+      "category": "outer_top",
+      "description": "Atasan Henley rajut tipis lengan panjang asimetris satu bahu terbuka berkancing mikro dan kerutan samping.",
+      "prompt_fragment": "a deep espresso-brown fine-knit long-sleeve Henley top styled asymmetrically off one shoulder, featuring delicate miniature front buttons partially unfastened and subtle side ruching hugging her torso",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "sensual",
+        "henley",
+        "off_shoulder",
+        "everyday"
+      ],
+      "color_palette": "tailored_neutral",
+      "default_color_id": "espresso_brown",
+      "color_template": "a {color} fine-knit long-sleeve Henley top styled asymmetrically off one shoulder, featuring delicate miniature front buttons partially unfastened and subtle side ruching hugging her torso",
+      "id_name_template": "Henley Off-Shoulder ({color_id})"
+    },
+    {
+      "id": "outer_top_casual_terracotta_halter_ribbed",
+      "name": "164. [Kasual Sensual] Tank Rajut Halter-Neck Racer-Cut Terakota (Outfit 177)",
+      "category": "outer_top",
+      "description": "Atasan rajut halter-neck racer-cut yang menonjolkan bahu dan lengan ramping tanpa terasa kaku.",
+      "prompt_fragment": "a warm terracotta-orange fine-ribbed knit halter-neck tank top with a sleek racer-cut shoulder line accentuating her sculpted collarbone and slender waist",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "sensual",
+        "halter",
+        "ribbed",
+        "everyday"
+      ],
+      "color_palette": "casual_cotton",
+      "default_color_id": "terracotta_orange",
+      "color_template": "a {color} fine-ribbed knit halter-neck tank top with a sleek racer-cut shoulder line accentuating her sculpted collarbone and slender waist",
+      "id_name_template": "Halter Ribbed Tank ({color_id})"
+    },
+    {
+      "id": "outer_top_casual_babyblue_milkmaid_crop",
+      "name": "165. [Kasual Sensual] Blus Milkmaid Crop Puff-Sleeve Baby Blue (Outfit 178)",
+      "category": "outer_top",
+      "description": "Blus milkmaid crop katun-poplin elastis berkerah sweetheart, jahitan underbust, punggung smocked, dan lengan balon lembut.",
+      "prompt_fragment": "a soft baby-blue stretch cotton-poplin milkmaid crop blouse featuring a contoured sweetheart neckline, stitched underbust seam, form-fitting smocked back, and soft short puff sleeves",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "sensual",
+        "milkmaid",
+        "sweetheart",
+        "everyday"
+      ],
+      "color_palette": "casual_cotton",
+      "default_color_id": "baby_blue",
+      "color_template": "a {color} stretch cotton-poplin milkmaid crop blouse featuring a contoured sweetheart neckline, stitched underbust seam, form-fitting smocked back, and soft short puff sleeves",
+      "id_name_template": "Milkmaid Crop ({color_id})"
+    },
+    {
+      "id": "outer_top_casual_moss_twist_openback_midi",
+      "name": "166. [One-Piece Kasual Sensual] Gaun Midi Jersey Twist-Knot Open-Back Hijau Lumut (Outfit 179)",
+      "category": "outer_top",
+      "description": "Gaun kasual one-piece bahan modal-cotton jersey tanpa lengan dengan simpul pelintir dada, open-back ringan, dan side slit selutut-betis.",
+      "prompt_fragment": "a sleeveless muted olive-sage soft matte modal-cotton jersey midi dress featuring a sculpted front twist-knot detail at the bust, a modest upper-back open keyhole cutout, and a body-skimming silhouette down to mid-calf with a clean thigh-high side walking slit",
+      "is_one_piece": true,
+      "style_tags": [
+        "casual",
+        "sensual",
+        "midi_dress",
+        "twist_knot",
+        "one_piece",
+        "everyday"
+      ],
+      "color_palette": "tailored_neutral",
+      "default_color_id": "sage_olive",
+      "color_template": "a sleeveless {color} soft matte modal-cotton jersey midi dress featuring a sculpted front twist-knot detail at the bust, a modest upper-back open keyhole cutout, and a body-skimming silhouette down to mid-calf with a clean thigh-high side walking slit",
+      "id_name_template": "Gaun Midi Twist-Knot ({color_id})"
+    },
+    {
+      "id": "outer_top_casual_onyx_zip_polo_bodysuit",
+      "name": "167. [Kasual Sensual] Bodysuit Polo Ritsleting Depan Tanpa Lengan Hitam Onyx (Outfit 180)",
+      "category": "outer_top",
+      "description": "Bodysuit polo rajut halus tanpa lengan dengan ritsleting depan yang dapat dibuka membentuk kerah V-plunge rapi.",
+      "prompt_fragment": "a sleek onyx-black fine-knit sleeveless polo bodysuit featuring an adjustable front metal zipper worn partially unzipped into a clean plunging V-neckline",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "sensual",
+        "polo",
+        "bodysuit",
+        "zip"
+      ],
+      "color_palette": "tailored_neutral",
+      "default_color_id": "onyx_black",
+      "color_template": "a {color} fine-knit sleeveless polo bodysuit featuring an adjustable front metal zipper worn partially unzipped into a clean plunging V-neckline",
+      "id_name_template": "Bodysuit Zip-Polo ({color_id})"
+    },
+    {
+      "id": "outer_top_casual_burgundy_ballet_wrap",
+      "name": "168. [Kasual Sensual] Atasan Ballet Wrap Sheer-Ribbed Burgundy Wine (Outfit 181)",
+      "category": "outer_top",
+      "description": "Atasan lilit ballet wrap bahan fine sheer-ribbed modal lengan panjang berfuring dada dengan kerah V menyilang dan tali ikat pinggang.",
+      "prompt_fragment": "a rich wine-burgundy fine sheer-ribbed modal long-sleeve ballet wrap top lined cleanly over the bust with a deep V-cross neckline and slim wrap ties knotted around her narrow waist",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "sensual",
+        "wrap_top",
+        "ballet",
+        "everyday"
+      ],
+      "color_palette": "tailored_neutral",
+      "default_color_id": "burgundy_wine",
+      "color_template": "a {color} fine sheer-ribbed modal long-sleeve ballet wrap top lined cleanly over the bust with a deep V-cross neckline and slim wrap ties knotted around her narrow waist",
+      "id_name_template": "Ballet Wrap Top ({color_id})"
+    },
+    {
+      "id": "outer_top_casual_mocha_oneshoulder_knit",
+      "name": "169. [Kasual Sensual] Atasan Rajut One-Shoulder Asimetris Mocha Caramel (Outfit 182)",
+      "category": "outer_top",
+      "description": "Atasan rajut asimetris one-shoulder tanpa lengan yang memeluk torso halus dan menonjolkan satu bahu.",
+      "prompt_fragment": "a warm camel-taupe fine-ribbed knit sleeveless one-shoulder asymmetric top hugging her torso smoothly while exposing one bare porcelain shoulder",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "sensual",
+        "one_shoulder",
+        "knit",
+        "everyday"
+      ],
+      "color_palette": "tailored_neutral",
+      "default_color_id": "camel_taupe",
+      "color_template": "a {color} fine-ribbed knit sleeveless one-shoulder asymmetric top hugging her torso smoothly while exposing one bare porcelain shoulder",
+      "id_name_template": "Atasan One-Shoulder ({color_id})"
     }
   ],
   "inner_bottoms": [
@@ -6565,6 +6756,177 @@
       "default_color_id": "pure_white",
       "color_template": "matching {color} open-side scalloped lace thong bottoms where side hip panels are replaced by twin delicate pearl-beaded elastic hip straps and a low-waist belly-chain style wrap tie leading cleanly into a slim scalloped lace T-back",
       "id_name_template": "Open-Side Pearl Thong ({color_id})"
+    },
+    {
+      "id": "outer_bottom_casual_vintage_straight_jeans",
+      "name": "118. [Kasual Sensual] Jeans Denim High-Waist Slim-Straight Light-Wash (Outfit 173)",
+      "category": "outer_bottom",
+      "description": "Jeans denim light-wash vintage potongan high-waist slim-straight yang memeluk pinggul dan paha hingga mata kaki.",
+      "prompt_fragment": "high-waisted light-wash vintage slim-straight denim jeans hugging her hips cleanly and cut neatly at the ankle",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "denim",
+        "jeans",
+        "high_waist",
+        "everyday"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_casual_charcoal_foldover_flares",
+      "name": "119. [Kasual Sensual] Celana Flare Rajut Ribbed Low-Rise Abu Arang (Outfit 174)",
+      "category": "outer_bottom",
+      "description": "Celana flare rajut berusuk low-rise warna charcoal yang pas di pinggul dan melebar lembut dari lutut ke bawah.",
+      "prompt_fragment": "low-rise charcoal-gray ribbed fold-over flare pants hugging her hips and flaring gently to the floor",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "flare",
+        "low_rise",
+        "ribbed",
+        "y2k"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_casual_charcoal_slit_denim_midi",
+      "name": "120. [Kasual Sensual] Rok Midi Denim Washed Charcoal Belahan Depan (Outfit 175)",
+      "category": "outer_bottom",
+      "description": "Rok midi denim washed charcoal berpinggang high-waist dengan belahan depan hingga tengah paha.",
+      "prompt_fragment": "a high-waisted washed charcoal denim midi skirt featuring a clean center-front walking slit up to mid-thigh",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "denim",
+        "midi_skirt",
+        "slit",
+        "everyday"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_casual_khaki_cargo_miniskirt",
+      "name": "121. [Kasual Sensual] Rok Mini Cargo Katun Twill Warm Khaki (Outfit 176)",
+      "category": "outer_bottom",
+      "description": "Rok mini cargo bahan katun twill warm khaki berpinggang high-waist dengan saku samping fungsional pas pinggul.",
+      "prompt_fragment": "a high-waisted warm khaki cotton-twill cargo mini skirt with neat utility pockets hugging her hips",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "cargo",
+        "miniskirt",
+        "khaki",
+        "everyday"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_casual_oatmeal_linen_shorts",
+      "name": "122. [Kasual Sensual] Celana Pendek Tailored Linen-Katun Oatmeal Cream (Outfit 177)",
+      "category": "outer_bottom",
+      "description": "Celana pendek linen-katun high-waist dengan lipit depan rapi dan potongan fitted di pinggul.",
+      "prompt_fragment": "high-waisted oatmeal-cream linen-cotton blend tailored shorts with crisp front pleats hugging her hips cleanly",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "linen",
+        "shorts",
+        "tailored",
+        "everyday"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_casual_indigo_midrise_flare_jeans",
+      "name": "123. [Kasual Sensual] Jeans Denim Mid-Rise Slim-Flare Classic Indigo (Outfit 178)",
+      "category": "outer_bottom",
+      "description": "Jeans denim classic indigo berpinggang mid-rise yang memeluk paha mulus dan melebar ringan di ujung celana.",
+      "prompt_fragment": "mid-rise classic indigo slim-flare denim jeans hugging her thighs smoothly down to a gentle flare",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "denim",
+        "flare",
+        "jeans",
+        "everyday"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_casual_stone_parachute_joggers",
+      "name": "124. [Kasual Sensual] Celana Parachute Cargo Joggers Nilon Matte Abu Batu (Outfit 180)",
+      "category": "outer_bottom",
+      "description": "Celana slim-tapered parachute cargo berbahan nilon matte ringan dengan tali serut pinggang drawcord dan pergelangan berkerut.",
+      "prompt_fragment": "relaxed-tapered stone-gray matte nylon parachute cargo joggers with a low-to-mid-rise drawcord waist and cuffed ankles",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "parachute",
+        "joggers",
+        "streetwear",
+        "everyday"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_casual_coated_black_skinny_jeans",
+      "name": "125. [Kasual Sensual] Jeans Skinny Coated Black Matte High-Waist (Outfit 181)",
+      "category": "outer_bottom",
+      "description": "Celana high-waist coated black denim bertekstur kulit matte lembut sepanjang mata kaki yang membentuk tungkai.",
+      "prompt_fragment": "high-waisted matte coated-black ankle-length skinny jeans sculpting her legs",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "coated_denim",
+        "skinny",
+        "black",
+        "everyday"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_casual_ivory_corduroy_miniskirt",
+      "name": "126. [Kasual Sensual] Rok Mini A-Line Corduroy Fine-Wale Krem Gading (Outfit 182)",
+      "category": "outer_bottom",
+      "description": "Rok mini A-line fitted bahan fine-wale corduroy krem gading dengan deretan kancing depan rapi.",
+      "prompt_fragment": "a high-waisted warm cream-ivory fine-wale corduroy A-line fitted mini skirt with a neat button-front placket",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "corduroy",
+        "miniskirt",
+        "ivory",
+        "everyday"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
     }
   ],
   "layer_accessories": [
@@ -7834,6 +8196,24 @@
       "default_color_id": null,
       "color_template": null,
       "id_name_template": null
+    },
+    {
+      "id": "layer_casual_slim_tan_leather_belt",
+      "name": "72. [Kasual Sensual] Sabuk Kulit Tan Ramping Gesper Emas Antik (Outfit 173)",
+      "category": "layer_accessory",
+      "description": "Sabuk kulit cokelat tan ramping dengan gesper logam emas antik minimalis untuk jeans kasual high-waist.",
+      "prompt_fragment": "a slim tan leather belt with a minimalist antique-gold buckle",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "belt",
+        "leather",
+        "everyday"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
     }
   ],
   "footwear": [
@@ -8678,6 +9058,78 @@
         "boots",
         "silat",
         "flat"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "footwear_casual_cream_suede_mules",
+      "name": "49. [Kasual] Platform Suede Mules Krem Hangat (Outfit 174/178)",
+      "category": "footwear",
+      "description": "Sepatu mules suede warna krem hangat dengan sol platform ringan yang nyaman untuk jalan santai.",
+      "prompt_fragment": "warm cream suede platform mules",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "mules",
+        "suede",
+        "everyday"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "footwear_casual_chunky_chelsea_boots",
+      "name": "50. [Kasual] Chelsea Ankle Boots Kulit Hitam Chunky (Outfit 176)",
+      "category": "footwear",
+      "description": "Sepatu bot Chelsea semata kaki berbahan kulit hitam dengan sol lug chunky bernuansa urban kasual.",
+      "prompt_fragment": "chunky black leather Chelsea ankle boots",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "boots",
+        "chelsea",
+        "urban"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "footwear_casual_cognac_slide_sandals",
+      "name": "51. [Kasual] Sandal Slide Kulit Cognac Minimalis (Outfit 177)",
+      "category": "footwear",
+      "description": "Sandal slide datar bahan kulit cokelat cognac berdesain minimalis bersih untuk cuaca tropis.",
+      "prompt_fragment": "minimalist cognac-brown leather flat slide sandals",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "sandals",
+        "slides",
+        "everyday"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "footwear_casual_tan_suede_loafers",
+      "name": "52. [Kasual] Loafer Suede Cokelat Tan Kasual (Outfit 182)",
+      "category": "footwear",
+      "description": "Sepatu loafer kulit suede cokelat tan lembut bersol datar tipis untuk tampilan akhir pekan santai.",
+      "prompt_fragment": "soft tan suede flat loafers",
+      "is_one_piece": false,
+      "style_tags": [
+        "casual",
+        "loafers",
+        "suede",
+        "everyday"
       ],
       "color_palette": null,
       "default_color_id": null,
@@ -10951,6 +11403,146 @@
         "outer_bottom": "outer_bottom_ivory_pearl_openside_thong",
         "layer_accessory": null,
         "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_casual_sensual_ivory_bodysuit_jeans",
+      "name": "163. [Kasual Sensual] Ivory Square-Neck Ribbed Bodysuit & Vintage Straight Jeans (Outfit 173)",
+      "description": "Bodysuit ribbed square-neck krem gading + jeans slim-straight light-wash + sabuk kulit tan + court sneakers putih.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_casual_ivory_square_bodysuit",
+        "outer_bottom": "outer_bottom_casual_vintage_straight_jeans",
+        "layer_accessory": "layer_casual_slim_tan_leather_belt",
+        "footwear": "footwear_retail_monochrome_court_sneakers",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_casual_sensual_rose_cardigan_flare_pants",
+      "name": "164. [Kasual Sensual] Dusty Rose Tie-Front Knit Cardigan & Low-Rise Flare Pants (Outfit 174)",
+      "description": "Kardigan cropped double tie-front dusty rose + celana flare rajut low-rise charcoal + platform suede mules krem.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_casual_rose_tiefront_cardigan",
+        "outer_bottom": "outer_bottom_casual_charcoal_foldover_flares",
+        "layer_accessory": null,
+        "footwear": "footwear_casual_cream_suede_mules",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_casual_sensual_sage_cowl_camisole_denim_midi",
+      "name": "165. [Kasual Sensual] Sage Satin Cowl-Neck Camisole & Front-Slit Denim Midi Skirt (Outfit 175)",
+      "description": "Camisole satin cowl-neck sage olive + rok midi denim charcoal belahan depan + sandal tali datar.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_casual_sage_cowl_camisole",
+        "outer_bottom": "outer_bottom_casual_charcoal_slit_denim_midi",
+        "layer_accessory": null,
+        "footwear": "footwear_strappy_beach_sandals",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_casual_sensual_espresso_offshoulder_henley_cargo_skirt",
+      "name": "166. [Kasual Sensual] Espresso Off-Shoulder Henley & Khaki Cargo Mini Skirt (Outfit 176)",
+      "description": "Henley rajut off-shoulder asimetris espresso + rok mini cargo khaki + Chelsea ankle boots hitam.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_casual_espresso_offshoulder_henley",
+        "outer_bottom": "outer_bottom_casual_khaki_cargo_miniskirt",
+        "layer_accessory": null,
+        "footwear": "footwear_casual_chunky_chelsea_boots",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_casual_sensual_terracotta_halter_linen_shorts",
+      "name": "167. [Kasual Sensual] Terracotta Halter Ribbed Top & Oatmeal Tailored Linen Shorts (Outfit 177)",
+      "description": "Tank rajut halter-neck terakota + celana pendek tailored linen oatmeal + slide sandals cognac.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_casual_terracotta_halter_ribbed",
+        "outer_bottom": "outer_bottom_casual_oatmeal_linen_shorts",
+        "layer_accessory": null,
+        "footwear": "footwear_casual_cognac_slide_sandals",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_casual_sensual_babyblue_milkmaid_flare_jeans",
+      "name": "168. [Kasual Sensual] Baby-Blue Milkmaid Crop Top & Mid-Rise Slim-Flare Jeans (Outfit 178)",
+      "description": "Blus milkmaid crop sweetheart baby blue + jeans mid-rise slim-flare indigo + suede mules krem.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_casual_babyblue_milkmaid_crop",
+        "outer_bottom": "outer_bottom_casual_indigo_midrise_flare_jeans",
+        "layer_accessory": null,
+        "footwear": "footwear_casual_cream_suede_mules",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_casual_sensual_moss_twist_midi_dress",
+      "name": "169. [Kasual Sensual] Moss-Green Twist-Knot Open-Back Jersey Midi Dress (Outfit 179)",
+      "description": "Gaun midi jersey one-piece twist-knot open-back & side slit hijau lumut + court sneakers putih.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_casual_moss_twist_openback_midi",
+        "outer_bottom": null,
+        "layer_accessory": null,
+        "footwear": "footwear_retail_monochrome_court_sneakers",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_casual_sensual_onyx_zip_polo_parachute",
+      "name": "170. [Kasual Sensual] Onyx Zip-Front Polo Bodysuit & Stone Parachute Joggers (Outfit 180)",
+      "description": "Bodysuit zip-polo hitam onyx + celana parachute joggers abu batu + running sneakers hitam.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_casual_onyx_zip_polo_bodysuit",
+        "outer_bottom": "outer_bottom_casual_stone_parachute_joggers",
+        "layer_accessory": null,
+        "footwear": "footwear_sport_black_running_sneakers",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_casual_sensual_burgundy_wrap_coated_jeans",
+      "name": "171. [Kasual Sensual] Burgundy Sheer-Ribbed Ballet Wrap Top & Coated Black Jeans (Outfit 181)",
+      "description": "Atasan ballet wrap sheer-ribbed burgundy + coated black skinny jeans matte + ankle boots hitam.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_casual_burgundy_ballet_wrap",
+        "outer_bottom": "outer_bottom_casual_coated_black_skinny_jeans",
+        "layer_accessory": null,
+        "footwear": "footwear_dago_ankle_boots",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_casual_sensual_mocha_oneshoulder_corduroy_skirt",
+      "name": "172. [Kasual Sensual] Mocha One-Shoulder Knit Top & Ivory Corduroy Mini Skirt (Outfit 182)",
+      "description": "Atasan rajut one-shoulder camel/mocha + rok mini corduroy kancing depan krem gading + loafer suede tan.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_casual_mocha_oneshoulder_knit",
+        "outer_bottom": "outer_bottom_casual_ivory_corduroy_miniskirt",
+        "layer_accessory": null,
+        "footwear": "footwear_casual_tan_suede_loafers",
         "inner_visibility": "hidden"
       }
     }

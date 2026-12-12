@@ -73,9 +73,14 @@
   ],
   "outfit_categories": {
     "all": {
-      "name": "🌟 Seluruh Katalog Busana (172 Outfits - Full Catalog)",
-      "badge": "Full Catalog (172)",
-      "desc": "Menguji seluruh 172 busana yang tersedia secara komparatif dari outfit #1 sampai #172."
+      "name": "🌟 Seluruh Katalog Busana (182 Outfits - Full Catalog)",
+      "badge": "Full Catalog (182)",
+      "desc": "Menguji seluruh 182 busana yang tersedia secara komparatif dari outfit #1 sampai #182."
+    },
+    "casual_sensual": {
+      "name": "👕 Koleksi Kasual Sehari-hari Fitted & Sensual (10 Outfits)",
+      "badge": "Kasual Fitted (10)",
+      "desc": "10 set busana kasual sehari-hari yang fitted dan sensual (bodysuit, jeans, rok denim/corduroy, linen shorts, wrap top, & jersey midi dress)."
     },
     "backless_openback": {
       "name": "🦋 Koleksi Backless & Open-Back Elegance (24 Outfits)",
@@ -1722,6 +1727,96 @@
       "name": "172. [Non-Kanon] Ivory Pearl-Strap Balconette & Open-Side Lace Thong Set",
       "prompt_text": "An enchanting warm ivory-white scalloped floral lace underwire balconette bra accented with dual faux-pearl beaded shoulder straps, paired with matching open-side lace thong bottoms where side hip panels are replaced by twin delicate pearl-beaded elastic hip straps and an optional low-waist belly-chain style wrap tie leading cleanly into a slim scalloped lace T-back.",
       "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "casual_sensual_ivory_bodysuit_jeans",
+      "name": "173. [Kasual Sensual] Ivory Square-Neck Ribbed Bodysuit & Vintage Straight Jeans",
+      "prompt_text": "An effortless fitted everyday casual outfit: a warm ivory-white fine-ribbed modal short-sleeve bodysuit with a wide square neckline framing her porcelain collarbone and sculpting her slender waist, tucked cleanly into high-waisted light-wash vintage slim-straight denim jeans cut neatly at the ankle with a slim tan leather belt, paired with crisp minimalist white leather court sneakers.",
+      "category": "casual_sensual",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "casual_sensual_rose_cardigan_flare_pants",
+      "name": "174. [Kasual Sensual] Dusty Rose Tie-Front Knit Cardigan & Low-Rise Flare Pants",
+      "prompt_text": "A soft everyday Y2K-inspired casual sensual outfit: a dusty blush-rose fine-knit cropped long-sleeve cardigan fastened at the bust with dual delicate tie-front ribbons leaving a subtle chest keyhole and a natural peek of her slender waist, paired with low-rise charcoal-gray ribbed fold-over flare pants hugging her hips and flaring gently to the floor, finished with warm cream suede platform mules.",
+      "category": "casual_sensual",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "casual_sensual_sage_cowl_camisole_denim_midi",
+      "name": "175. [Kasual Sensual] Sage Satin Cowl-Neck Camisole & Front-Slit Denim Midi Skirt",
+      "prompt_text": "A relaxed cafe-date casual sensual outfit: a muted olive-sage matte satin bias-cut camisole top with a softly draped cowl neckline and delicate spaghetti straps contouring her curves, tucked into a high-waisted washed charcoal denim midi skirt featuring a clean center-front walking slit up to mid-thigh, paired with minimalist espresso-brown strappy flat leather sandals.",
+      "category": "casual_sensual",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "casual_sensual_espresso_offshoulder_henley_cargo_skirt",
+      "name": "176. [Kasual Sensual] Espresso Off-Shoulder Henley & Khaki Cargo Mini Skirt",
+      "prompt_text": "An edgy urban everyday outfit: a deep espresso-brown fine-knit long-sleeve Henley top styled asymmetrically off one shoulder, featuring delicate miniature front buttons partially unfastened and subtle side ruching hugging her torso, paired with a high-waisted warm khaki cotton-twill cargo mini skirt with neat utility pockets hugging her hips, finished with chunky black leather Chelsea ankle boots.",
+      "category": "casual_sensual",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "casual_sensual_terracotta_halter_linen_shorts",
+      "name": "177. [Kasual Sensual] Terracotta Halter Ribbed Top & Oatmeal Tailored Linen Shorts",
+      "prompt_text": "A breezy tropical daytime casual sensual outfit: a warm terracotta-rust fine-ribbed knit halter-neck tank top with a sleek racer-cut shoulder line accentuating her sculpted collarbone and slender waist, paired with high-waisted oatmeal-cream linen-cotton blend tailored shorts with crisp front pleats hugging her hips cleanly, finished with minimalist cognac-brown leather slide sandals.",
+      "category": "casual_sensual",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "casual_sensual_babyblue_milkmaid_flare_jeans",
+      "name": "178. [Kasual Sensual] Baby-Blue Milkmaid Crop Top & Mid-Rise Slim-Flare Jeans",
+      "prompt_text": "A romantic everyday city-stroll outfit: a soft baby-blue stretch cotton-poplin milkmaid crop blouse featuring a contoured sweetheart neckline, stitched underbust seam, form-fitting smocked back, and soft short puff sleeves, paired with mid-rise classic indigo slim-flare denim jeans hugging her thighs smoothly down to a gentle flare, completed with warm cream suede mules.",
+      "category": "casual_sensual",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "casual_sensual_moss_twist_midi_dress",
+      "name": "179. [Kasual Sensual] Moss-Green Twist-Knot Open-Back Jersey Midi Dress",
+      "prompt_text": "An effortless one-and-done everyday sensual dress: a sleeveless deep moss-green soft matte modal-cotton jersey midi dress featuring a sculpted front twist-knot detail at the bust, a modest upper-back open keyhole cutout, a body-skimming silhouette hugging her natural waist and hips down to mid-calf with a clean thigh-high side walking slit, paired casually with crisp white leather court sneakers.",
+      "category": "casual_sensual",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "casual_sensual_onyx_zip_polo_parachute",
+      "name": "180. [Kasual Sensual] Onyx Zip-Front Polo Bodysuit & Stone Parachute Joggers",
+      "prompt_text": "A sporty-sensual everyday street outfit: a sleek onyx-black fine-knit sleeveless polo bodysuit featuring an adjustable front metal zipper worn partially unzipped into a clean plunging V-neckline, paired with relaxed-tapered stone-gray matte nylon parachute cargo joggers with a low-to-mid-rise drawcord waist and cuffed ankles, finished with minimalist black athletic running sneakers.",
+      "category": "casual_sensual",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "casual_sensual_burgundy_wrap_coated_jeans",
+      "name": "181. [Kasual Sensual] Burgundy Sheer-Ribbed Ballet Wrap Top & Coated Black Jeans",
+      "prompt_text": "A refined day-to-night casual sensual outfit: a rich wine-burgundy fine sheer-ribbed modal long-sleeve ballet wrap top lined cleanly over the bust with a deep V-cross neckline and slim wrap ties knotted around her narrow waist, paired with high-waisted matte coated-black ankle-length skinny jeans sculpting her legs, completed with sleek black leather low-heel ankle boots.",
+      "category": "casual_sensual",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "casual_sensual_mocha_oneshoulder_corduroy_skirt",
+      "name": "182. [Kasual Sensual] Mocha One-Shoulder Knit Top & Ivory Corduroy Mini Skirt",
+      "prompt_text": "A playful weekend casual sensual outfit: a warm mocha-caramel fine-ribbed knit sleeveless one-shoulder asymmetric top hugging her torso smoothly while exposing one bare porcelain shoulder, tucked into a high-waisted warm cream-ivory fine-wale corduroy A-line fitted mini skirt with a neat button-front placket, paired with soft tan suede loafers.",
+      "category": "casual_sensual",
       "modest_compatible": false,
       "backless_openback": false,
       "extra": null
@@ -3649,7 +3744,17 @@
         "espresso_deep_v_crop_wideleg_trousers",
         "espresso_deep_v_crop_slit_miniskirt",
         "retail_noname_konbini_knit",
-        "retail_noname_wrap_culottes"
+        "retail_noname_wrap_culottes",
+        "casual_sensual_ivory_bodysuit_jeans",
+        "casual_sensual_rose_cardigan_flare_pants",
+        "casual_sensual_sage_cowl_camisole_denim_midi",
+        "casual_sensual_espresso_offshoulder_henley_cargo_skirt",
+        "casual_sensual_terracotta_halter_linen_shorts",
+        "casual_sensual_babyblue_milkmaid_flare_jeans",
+        "casual_sensual_moss_twist_midi_dress",
+        "casual_sensual_onyx_zip_polo_parachute",
+        "casual_sensual_burgundy_wrap_coated_jeans",
+        "casual_sensual_mocha_oneshoulder_corduroy_skirt"
       ],
       "sceneries": [
         "dago_glass_cafe",
@@ -4891,6 +4996,65 @@
         "soft_studio",
         "moonlit_celestial",
         "morning_sunbeams"
+      ]
+    },
+    "vibe_casual_sensual": {
+      "name": "👕 20. Kasual Sehari-hari Fitted & Sensual (Daily City & Cafe)",
+      "outfits": [
+        "casual_sensual_ivory_bodysuit_jeans",
+        "casual_sensual_rose_cardigan_flare_pants",
+        "casual_sensual_sage_cowl_camisole_denim_midi",
+        "casual_sensual_espresso_offshoulder_henley_cargo_skirt",
+        "casual_sensual_terracotta_halter_linen_shorts",
+        "casual_sensual_babyblue_milkmaid_flare_jeans",
+        "casual_sensual_moss_twist_midi_dress",
+        "casual_sensual_onyx_zip_polo_parachute",
+        "casual_sensual_burgundy_wrap_coated_jeans",
+        "casual_sensual_mocha_oneshoulder_corduroy_skirt"
+      ],
+      "sceneries": [
+        "dago_glass_cafe",
+        "dipatiukur_night",
+        "dapur_sari_priangan",
+        "kebun_teh_rancabali",
+        "basement_parking_structure",
+        "coastal_cliffside_highway",
+        "attic_balcony",
+        "neutral_studio"
+      ],
+      "poses": [
+        "pose_walking_candid_stride",
+        "pose_cafe_chin_rest",
+        "pose_two_handed_coffee_candid",
+        "pose_leaning_against_wall_street",
+        "pose_ootd_mirror_selfie",
+        "pose_tucking_hair_golden_hour",
+        "pose_over_shoulder_glance",
+        "pose_holding_sunglasses_candid",
+        "pose_sitting_on_steps_casual",
+        "pose_seated_stool",
+        "pose_confident_standing",
+        "pose_sipping_coffee",
+        "pose_selfie_fitting_room_mirror",
+        "pose_selfie_car_passenger_golden_hour",
+        "pose_master_reference_sheet_hero_angles"
+      ],
+      "camera_angles": [
+        "full_body",
+        "medium_shot",
+        "angle_hip_level_street",
+        "angle_low_ground_ootd",
+        "angle_three_quarter_profile",
+        "angle_golden_hour_rim_side",
+        "angle_pov_date",
+        "angle_telephoto_compression"
+      ],
+      "lightings": [
+        "morning_sunbeams",
+        "sunset_amber",
+        "soft_studio",
+        "golden_hour_backlight_flare",
+        "monsoon_rainy_overcast"
       ]
     }
   },
