@@ -771,6 +771,308 @@
       "default_color_id": "pure_white",
       "color_template": "an enchanting {color} scalloped floral lace underwire balconette bra accented with dual faux-pearl beaded shoulder straps",
       "id_name_template": "Bra Balconette Tali Mutiara ({color_id})"
+    },
+    {
+      "id": "inner_top_ultralow_noir_tulle_bra",
+      "name": "44. [Boudoir] Bra Ultra-Low Half-Cup Sheer Tulle & Bisban Satin Noir (Outfit 183)",
+      "category": "inner_top",
+      "description": "Bra ultra-low half-cup berbahan sheer illusion tulle dengan saluran kawat berbisban satin mengilap dan tali bahu ganda tipis.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in onyx-black sheer illusion tulle trimmed with glossy satin piping and double ultra-fine shoulder straps",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "sheer",
+        "tulle"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} sheer illusion tulle trimmed with glossy satin piping and double ultra-fine shoulder straps",
+      "id_name_template": "Bra Ultra-Low Tulle Piping ({color_id})"
+    },
+    {
+      "id": "inner_top_ultralow_champagne_filigree_bra",
+      "name": "45. [Boudoir] Bra Ultra-Low Half-Cup Satin & Filigree Emas Sampanye (Outfit 184)",
+      "category": "inner_top",
+      "description": "Bra ultra-low half-cup satin sutra berjembatan kawat rendah dengan tepian renda emas tipis di bawah cup.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in warm champagne-ivory silk satin with a low wire bridge and delicate gold-filigree lace trim",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "satin"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "champagne_ivory",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} silk satin with a low wire bridge and delicate gold-filigree lace trim",
+      "id_name_template": "Bra Ultra-Low Satin Filigree ({color_id})"
+    },
+    {
+      "id": "inner_top_ultralow_blush_organza_bra",
+      "name": "46. [Boudoir] Bra Ultra-Low Half-Cup Organza Lipit & Mutiara Powder Blush (Outfit 185)",
+      "category": "inner_top",
+      "description": "Bra ultra-low half-cup sifon organza berlipit lembut dengan sebutir mutiara mini di jembatan tengah cup.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in dusty blush-rose pleated silk-organza accented by a miniature pearl charm at the center bridge",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "organza",
+        "pearl"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "blush_rose",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} pleated silk-organza accented by a miniature pearl charm at the center bridge",
+      "id_name_template": "Bra Ultra-Low Organza Mutiara ({color_id})"
+    },
+    {
+      "id": "inner_top_ultralow_ivory_guipure_bra",
+      "name": "47. [Boudoir] Bra Ultra-Low Half-Cup Renda Guipure Putih Mutiara (Outfit 186)",
+      "category": "inner_top",
+      "description": "Bra ultra-low half-cup renda guipure bergaris atas horizontal datar dengan tali bahu convertible tipis.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in pure snow-white scalloped guipure lace with slim convertible shoulder straps",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "guipure",
+        "lace"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "pure_white",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} scalloped guipure lace with slim convertible shoulder straps",
+      "id_name_template": "Bra Ultra-Low Renda Guipure ({color_id})"
+    },
+    {
+      "id": "inner_top_ultralow_espresso_lace_bra",
+      "name": "48. [Boudoir] Bra Ultra-Low Half-Cup Satin Espresso & Renda Hitam (Outfit 187)",
+      "category": "inner_top",
+      "description": "Bra ultra-low half-cup satin sutra espresso hangat bertepi renda bulu mata hitam transparan dengan pita mikro tengah.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in deep espresso-brown silk satin edged with scalloped black eyelash lace and a dainty center bow",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "satin",
+        "lace"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "espresso_satin",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} satin edged with scalloped black eyelash lace and a dainty center bow",
+      "id_name_template": "Bra Ultra-Low Satin Eyelash ({color_id})"
+    },
+    {
+      "id": "inner_top_ultralow_onyx_wetlook_bra",
+      "name": "49. [Boudoir] Bra Ultra-Low Half-Cup Mesh & Wet-Look Trim Hitam Onyx (Outfit 188)",
+      "category": "inner_top",
+      "description": "Bra ultra-low half-cup micro-mesh berjalur kawat kulit sintetis kilap (wet-look) dan aksen ring perak.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in onyx-black silk sheer micro-mesh framed by glossy wet-look underwire channels and miniature silver O-rings",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "mesh",
+        "wetlook"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} sheer micro-mesh framed by glossy wet-look underwire channels and miniature silver O-rings",
+      "id_name_template": "Bra Ultra-Low Wet-Look Trim ({color_id})"
+    },
+    {
+      "id": "inner_top_ultralow_rosegold_foil_bra",
+      "name": "50. [Sensual] Atasan Ultra-Low Half-Cup Foil Metalik Rose-Gold (Outfit 189)",
+      "category": "inner_top",
+      "description": "Atasan bikini/lingerie ultra-low half-cup berbahan satin foil metalik rose-gold mengilap dengan kawat penopang bawah.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire top in luminous rose-gold metallic foil satin with slender metallic shoulder straps",
+      "is_one_piece": false,
+      "style_tags": [
+        "sensual",
+        "lingerie",
+        "bikini",
+        "ultralow",
+        "half_cup",
+        "metallic"
+      ],
+      "color_palette": "swimwear_metallic",
+      "default_color_id": "rose_gold",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire top in {color} foil satin with slender metallic shoulder straps",
+      "id_name_template": "Bra Ultra-Low Foil Metalik ({color_id})"
+    },
+    {
+      "id": "inner_top_ultralow_cobalt_sheer_bra",
+      "name": "51. [Sensual] Bra Ultra-Low Half-Cup Semi-Sheer Stretch Kobalt Elektrik (Outfit 190)",
+      "category": "inner_top",
+      "description": "Bra ultra-low half-cup nilon-spandeks semi-tipis biru kobalt elektrik berjembatan kawat rendah sempit.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in electric cobalt-blue semi-sheer stretch fabric with a deep narrow center wire bridge",
+      "is_one_piece": false,
+      "style_tags": [
+        "sensual",
+        "lingerie",
+        "bikini",
+        "ultralow",
+        "half_cup",
+        "sheer"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "cobalt_sheer",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} semi-sheer stretch fabric with a deep narrow center wire bridge",
+      "id_name_template": "Bra Ultra-Low Semi-Sheer ({color_id})"
+    },
+    {
+      "id": "inner_top_ultralow_obsidian_swissdot_bra",
+      "name": "52. [Boudoir] Bra Ultra-Low Half-Cup Swiss-Dot Tulle Hitam Obsidian (Outfit 191)",
+      "category": "inner_top",
+      "description": "Bra ultra-low half-cup jaring motif titik kecil (swiss-dot tulle) hitam bertepian picot elastis halus.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in onyx-black silk sheer swiss-dot tulle edged with delicate picot elastic trim",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "swiss_dot",
+        "sheer"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} sheer swiss-dot tulle edged with delicate picot elastic trim",
+      "id_name_template": "Bra Ultra-Low Swiss-Dot ({color_id})"
+    },
+    {
+      "id": "inner_top_ultralow_terracotta_voile_bra",
+      "name": "53. [Boudoir] Bra Ultra-Low Half-Cup Silk-Voile Terakota Hangat (Outfit 192)",
+      "category": "inner_top",
+      "description": "Bra ultra-low half-cup sutra voile semi-transparan warna terakota hangat dengan jahitan kontur vertikal halus.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in traditional terracotta-red sheer silk-voile with subtle vertical contour seaming",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "voile",
+        "sheer"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "terracotta",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} sheer silk-voile with subtle vertical contour seaming",
+      "id_name_template": "Bra Ultra-Low Silk-Voile ({color_id})"
+    },
+    {
+      "id": "inner_top_quartercup_black_patent_bra",
+      "name": "54. [Boudoir Open-Cup] Bra Quarter-Cup Satin & Patent Trim Hitam (SDXL/Flux - Outfit 193)",
+      "category": "inner_top",
+      "description": "Bra true open-cup quarter-cup (1/4 cup) satin hitam matte berbisban kulit kilap dan tali bahu di sisi terluar (khusus SDXL/Flux lokal).",
+      "prompt_fragment": "a structured true open-cup quarter-cup shelf underwire bra in onyx-black silk satin with glossy patent-leather rim trim, covering only the bottom quarter of the bust while leaving the upper bust and apex openly exposed and framed by slim side-placed shoulder straps",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "quarter_cup",
+        "open_cup",
+        "shelf_bra",
+        "sdxl_flux"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "a structured true open-cup quarter-cup shelf underwire bra in {color} satin with glossy patent-leather rim trim, covering only the bottom quarter of the bust while leaving the upper bust and apex openly exposed and framed by slim side-placed shoulder straps",
+      "id_name_template": "Bra Quarter-Cup Patent Trim ({color_id})"
+    },
+    {
+      "id": "inner_top_quartercup_crimson_velvet_chain_bra",
+      "name": "55. [Boudoir Open-Cup] Bra Quarter-Cup Beludru & Rantai Emas Crimson (SDXL/Flux - Outfit 194)",
+      "category": "inner_top",
+      "description": "Bra true open-cup quarter-cup (1/4 cup) beludru merah kirmizi dengan halter rantai tubuh emas tipis (khusus SDXL/Flux lokal).",
+      "prompt_fragment": "a structured true open-cup quarter-cup shelf underwire bra in deep crimson-red crushed velvet covering only the bottom quarter of the bust, linked at the center wire bridge to a delicate gold halter body-chain draping over bare skin",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "quarter_cup",
+        "open_cup",
+        "velvet",
+        "chain",
+        "sdxl_flux"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "crimson_maroon",
+      "color_template": "a structured true open-cup quarter-cup shelf underwire bra in {color} crushed velvet covering only the bottom quarter of the bust, linked at the center wire bridge to a delicate gold halter body-chain draping over bare skin",
+      "id_name_template": "Bra Quarter-Cup Rantai Emas ({color_id})"
+    },
+    {
+      "id": "inner_top_quartercup_ivory_chantilly_bra",
+      "name": "56. [Boudoir Open-Cup] Bra Quarter-Cup Renda Chantilly Putih Gading (SDXL/Flux - Outfit 195)",
+      "category": "inner_top",
+      "description": "Bra true open-cup quarter-cup (1/4 cup) satin & renda Chantilly putih gading bertepian bulu mata rendah berpita luar (khusus SDXL/Flux lokal).",
+      "prompt_fragment": "a structured true open-cup quarter-cup shelf underwire bra in pure snow-white satin and Chantilly eyelash lace covering only the bottom quarter of the bust, accented by tiny satin bows at the outer strap bases leaving the upper bust openly exposed",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "quarter_cup",
+        "open_cup",
+        "chantilly",
+        "lace",
+        "sdxl_flux"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "pure_white",
+      "color_template": "a structured true open-cup quarter-cup shelf underwire bra in {color} satin and Chantilly eyelash lace covering only the bottom quarter of the bust, accented by tiny satin bows at the outer strap bases leaving the upper bust openly exposed",
+      "id_name_template": "Bra Quarter-Cup Chantilly ({color_id})"
+    },
+    {
+      "id": "inner_top_quartercup_sapphire_satin_bra",
+      "name": "57. [Boudoir Open-Cup] Bra Quarter-Cup Satin Tali Ganda Biru Safir (SDXL/Flux - Outfit 196)",
+      "category": "inner_top",
+      "description": "Bra true open-cup quarter-cup (1/4 cup) satin biru safir tua bertali bahu ganda di sisi terluar cup (khusus SDXL/Flux lokal).",
+      "prompt_fragment": "a structured true open-cup quarter-cup shelf underwire bra in deep royal sapphire silk covering only the bottom quarter of the bust, supported by firm underwire and slim dual shoulder straps anchored at the outer cup wings leaving the upper bust completely uncovered",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "quarter_cup",
+        "open_cup",
+        "satin",
+        "sdxl_flux"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "royal_sapphire",
+      "color_template": "a structured true open-cup quarter-cup shelf underwire bra in {color} covering only the bottom quarter of the bust, supported by firm underwire and slim dual shoulder straps anchored at the outer cup wings leaving the upper bust completely uncovered",
+      "id_name_template": "Bra Quarter-Cup Tali Ganda ({color_id})"
+    },
+    {
+      "id": "inner_top_quartercup_amethyst_mesh_bra",
+      "name": "58. [Boudoir Open-Cup] Bra Quarter-Cup Mesh O-Ring Rose-Gold Amethyst (SDXL/Flux - Outfit 197)",
+      "category": "inner_top",
+      "description": "Bra true open-cup quarter-cup (1/4 cup) jaring tipis ungu amethyst ber-O-ring rose-gold di tengah jembatan (khusus SDXL/Flux lokal).",
+      "prompt_fragment": "a structured true open-cup quarter-cup shelf underwire bra in deep amethyst-purple sheer mesh covering only the bottom quarter of the bust, joined at the center bridge by a polished rose-gold O-ring leaving the upper bust openly exposed",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "quarter_cup",
+        "open_cup",
+        "mesh",
+        "oring",
+        "sdxl_flux"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "amethyst_plum",
+      "color_template": "a structured true open-cup quarter-cup shelf underwire bra in {color} sheer mesh covering only the bottom quarter of the bust, joined at the center bridge by a polished rose-gold O-ring leaving the upper bust openly exposed",
+      "id_name_template": "Bra Quarter-Cup O-Ring ({color_id})"
     }
   ],
   "outer_tops": [
@@ -3884,6 +4186,308 @@
       "default_color_id": "camel_taupe",
       "color_template": "a {color} fine-ribbed knit sleeveless one-shoulder asymmetric top hugging her torso smoothly while exposing one bare porcelain shoulder",
       "id_name_template": "Atasan One-Shoulder ({color_id})"
+    },
+    {
+      "id": "outer_top_ultralow_noir_tulle_bra",
+      "name": "170. [Boudoir] Bra Ultra-Low Half-Cup Sheer Tulle & Bisban Satin Noir (Standalone - Outfit 183)",
+      "category": "outer_top",
+      "description": "Bra ultra-low half-cup berbahan sheer illusion tulle dengan saluran kawat berbisban satin mengilap dan tali bahu ganda tipis.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in onyx-black sheer illusion tulle trimmed with glossy satin piping and double ultra-fine shoulder straps",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "sheer",
+        "tulle"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} sheer illusion tulle trimmed with glossy satin piping and double ultra-fine shoulder straps",
+      "id_name_template": "Bra Ultra-Low Tulle Piping ({color_id})"
+    },
+    {
+      "id": "outer_top_ultralow_champagne_filigree_bra",
+      "name": "171. [Boudoir] Bra Ultra-Low Half-Cup Satin & Filigree Emas Sampanye (Standalone - Outfit 184)",
+      "category": "outer_top",
+      "description": "Bra ultra-low half-cup satin sutra berjembatan kawat rendah dengan tepian renda emas tipis di bawah cup.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in warm champagne-ivory silk satin with a low wire bridge and delicate gold-filigree lace trim",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "satin"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "champagne_ivory",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} silk satin with a low wire bridge and delicate gold-filigree lace trim",
+      "id_name_template": "Bra Ultra-Low Satin Filigree ({color_id})"
+    },
+    {
+      "id": "outer_top_ultralow_blush_organza_bra",
+      "name": "172. [Boudoir] Bra Ultra-Low Half-Cup Organza Lipit & Mutiara Powder Blush (Standalone - Outfit 185)",
+      "category": "outer_top",
+      "description": "Bra ultra-low half-cup sifon organza berlipit lembut dengan sebutir mutiara mini di jembatan tengah cup.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in dusty blush-rose pleated silk-organza accented by a miniature pearl charm at the center bridge",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "organza",
+        "pearl"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "blush_rose",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} pleated silk-organza accented by a miniature pearl charm at the center bridge",
+      "id_name_template": "Bra Ultra-Low Organza Mutiara ({color_id})"
+    },
+    {
+      "id": "outer_top_ultralow_ivory_guipure_bra",
+      "name": "173. [Boudoir] Bra Ultra-Low Half-Cup Renda Guipure Putih Mutiara (Standalone - Outfit 186)",
+      "category": "outer_top",
+      "description": "Bra ultra-low half-cup renda guipure bergaris atas horizontal datar dengan tali bahu convertible tipis.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in pure snow-white scalloped guipure lace with slim convertible shoulder straps",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "guipure",
+        "lace"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "pure_white",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} scalloped guipure lace with slim convertible shoulder straps",
+      "id_name_template": "Bra Ultra-Low Renda Guipure ({color_id})"
+    },
+    {
+      "id": "outer_top_ultralow_espresso_lace_bra",
+      "name": "174. [Boudoir] Bra Ultra-Low Half-Cup Satin Espresso & Renda Hitam (Standalone - Outfit 187)",
+      "category": "outer_top",
+      "description": "Bra ultra-low half-cup satin sutra espresso hangat bertepi renda bulu mata hitam transparan dengan pita mikro tengah.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in deep espresso-brown silk satin edged with scalloped black eyelash lace and a dainty center bow",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "satin",
+        "lace"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "espresso_satin",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} satin edged with scalloped black eyelash lace and a dainty center bow",
+      "id_name_template": "Bra Ultra-Low Satin Eyelash ({color_id})"
+    },
+    {
+      "id": "outer_top_ultralow_onyx_wetlook_bra",
+      "name": "175. [Boudoir] Bra Ultra-Low Half-Cup Mesh & Wet-Look Trim Hitam Onyx (Standalone - Outfit 188)",
+      "category": "outer_top",
+      "description": "Bra ultra-low half-cup micro-mesh berjalur kawat kulit sintetis kilap (wet-look) dan aksen ring perak.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in onyx-black silk sheer micro-mesh framed by glossy wet-look underwire channels and miniature silver O-rings",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "mesh",
+        "wetlook"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} sheer micro-mesh framed by glossy wet-look underwire channels and miniature silver O-rings",
+      "id_name_template": "Bra Ultra-Low Wet-Look Trim ({color_id})"
+    },
+    {
+      "id": "outer_top_ultralow_rosegold_foil_bra",
+      "name": "176. [Sensual] Atasan Ultra-Low Half-Cup Foil Metalik Rose-Gold (Standalone - Outfit 189)",
+      "category": "outer_top",
+      "description": "Atasan bikini/lingerie ultra-low half-cup berbahan satin foil metalik rose-gold mengilap dengan kawat penopang bawah.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire top in luminous rose-gold metallic foil satin with slender metallic shoulder straps",
+      "is_one_piece": false,
+      "style_tags": [
+        "sensual",
+        "lingerie",
+        "bikini",
+        "ultralow",
+        "half_cup",
+        "metallic"
+      ],
+      "color_palette": "swimwear_metallic",
+      "default_color_id": "rose_gold",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire top in {color} foil satin with slender metallic shoulder straps",
+      "id_name_template": "Bra Ultra-Low Foil Metalik ({color_id})"
+    },
+    {
+      "id": "outer_top_ultralow_cobalt_sheer_bra",
+      "name": "177. [Sensual] Bra Ultra-Low Half-Cup Semi-Sheer Stretch Kobalt Elektrik (Standalone - Outfit 190)",
+      "category": "outer_top",
+      "description": "Bra ultra-low half-cup nilon-spandeks semi-tipis biru kobalt elektrik berjembatan kawat rendah sempit.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in electric cobalt-blue semi-sheer stretch fabric with a deep narrow center wire bridge",
+      "is_one_piece": false,
+      "style_tags": [
+        "sensual",
+        "lingerie",
+        "bikini",
+        "ultralow",
+        "half_cup",
+        "sheer"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "cobalt_sheer",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} semi-sheer stretch fabric with a deep narrow center wire bridge",
+      "id_name_template": "Bra Ultra-Low Semi-Sheer ({color_id})"
+    },
+    {
+      "id": "outer_top_ultralow_obsidian_swissdot_bra",
+      "name": "178. [Boudoir] Bra Ultra-Low Half-Cup Swiss-Dot Tulle Hitam Obsidian (Standalone - Outfit 191)",
+      "category": "outer_top",
+      "description": "Bra ultra-low half-cup jaring motif titik kecil (swiss-dot tulle) hitam bertepian picot elastis halus.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in onyx-black silk sheer swiss-dot tulle edged with delicate picot elastic trim",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "swiss_dot",
+        "sheer"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} sheer swiss-dot tulle edged with delicate picot elastic trim",
+      "id_name_template": "Bra Ultra-Low Swiss-Dot ({color_id})"
+    },
+    {
+      "id": "outer_top_ultralow_terracotta_voile_bra",
+      "name": "179. [Boudoir] Bra Ultra-Low Half-Cup Silk-Voile Terakota Hangat (Standalone - Outfit 192)",
+      "category": "outer_top",
+      "description": "Bra ultra-low half-cup sutra voile semi-transparan warna terakota hangat dengan jahitan kontur vertikal halus.",
+      "prompt_fragment": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in traditional terracotta-red sheer silk-voile with subtle vertical contour seaming",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "ultralow",
+        "half_cup",
+        "voile",
+        "sheer"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "terracotta",
+      "color_template": "a structured ultra-low horizontal shelf-contour half-cup underwire bra in {color} sheer silk-voile with subtle vertical contour seaming",
+      "id_name_template": "Bra Ultra-Low Silk-Voile ({color_id})"
+    },
+    {
+      "id": "outer_top_quartercup_black_patent_bra",
+      "name": "180. [Boudoir Open-Cup] Bra Quarter-Cup Satin & Patent Trim Hitam (Standalone - Outfit 193)",
+      "category": "outer_top",
+      "description": "Bra true open-cup quarter-cup (1/4 cup) satin hitam matte berbisban kulit kilap dan tali bahu di sisi terluar (khusus SDXL/Flux lokal).",
+      "prompt_fragment": "a structured true open-cup quarter-cup shelf underwire bra in onyx-black silk satin with glossy patent-leather rim trim, covering only the bottom quarter of the bust while leaving the upper bust and apex openly exposed and framed by slim side-placed shoulder straps",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "quarter_cup",
+        "open_cup",
+        "shelf_bra",
+        "sdxl_flux"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "a structured true open-cup quarter-cup shelf underwire bra in {color} satin with glossy patent-leather rim trim, covering only the bottom quarter of the bust while leaving the upper bust and apex openly exposed and framed by slim side-placed shoulder straps",
+      "id_name_template": "Bra Quarter-Cup Patent Trim ({color_id})"
+    },
+    {
+      "id": "outer_top_quartercup_crimson_velvet_chain_bra",
+      "name": "181. [Boudoir Open-Cup] Bra Quarter-Cup Beludru & Rantai Emas Crimson (Standalone - Outfit 194)",
+      "category": "outer_top",
+      "description": "Bra true open-cup quarter-cup (1/4 cup) beludru merah kirmizi dengan halter rantai tubuh emas tipis (khusus SDXL/Flux lokal).",
+      "prompt_fragment": "a structured true open-cup quarter-cup shelf underwire bra in deep crimson-red crushed velvet covering only the bottom quarter of the bust, linked at the center wire bridge to a delicate gold halter body-chain draping over bare skin",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "quarter_cup",
+        "open_cup",
+        "velvet",
+        "chain",
+        "sdxl_flux"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "crimson_maroon",
+      "color_template": "a structured true open-cup quarter-cup shelf underwire bra in {color} crushed velvet covering only the bottom quarter of the bust, linked at the center wire bridge to a delicate gold halter body-chain draping over bare skin",
+      "id_name_template": "Bra Quarter-Cup Rantai Emas ({color_id})"
+    },
+    {
+      "id": "outer_top_quartercup_ivory_chantilly_bra",
+      "name": "182. [Boudoir Open-Cup] Bra Quarter-Cup Renda Chantilly Putih Gading (Standalone - Outfit 195)",
+      "category": "outer_top",
+      "description": "Bra true open-cup quarter-cup (1/4 cup) satin & renda Chantilly putih gading bertepian bulu mata rendah berpita luar (khusus SDXL/Flux lokal).",
+      "prompt_fragment": "a structured true open-cup quarter-cup shelf underwire bra in pure snow-white satin and Chantilly eyelash lace covering only the bottom quarter of the bust, accented by tiny satin bows at the outer strap bases leaving the upper bust openly exposed",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "quarter_cup",
+        "open_cup",
+        "chantilly",
+        "lace",
+        "sdxl_flux"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "pure_white",
+      "color_template": "a structured true open-cup quarter-cup shelf underwire bra in {color} satin and Chantilly eyelash lace covering only the bottom quarter of the bust, accented by tiny satin bows at the outer strap bases leaving the upper bust openly exposed",
+      "id_name_template": "Bra Quarter-Cup Chantilly ({color_id})"
+    },
+    {
+      "id": "outer_top_quartercup_sapphire_satin_bra",
+      "name": "183. [Boudoir Open-Cup] Bra Quarter-Cup Satin Tali Ganda Biru Safir (Standalone - Outfit 196)",
+      "category": "outer_top",
+      "description": "Bra true open-cup quarter-cup (1/4 cup) satin biru safir tua bertali bahu ganda di sisi terluar cup (khusus SDXL/Flux lokal).",
+      "prompt_fragment": "a structured true open-cup quarter-cup shelf underwire bra in deep royal sapphire silk covering only the bottom quarter of the bust, supported by firm underwire and slim dual shoulder straps anchored at the outer cup wings leaving the upper bust completely uncovered",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "quarter_cup",
+        "open_cup",
+        "satin",
+        "sdxl_flux"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "royal_sapphire",
+      "color_template": "a structured true open-cup quarter-cup shelf underwire bra in {color} covering only the bottom quarter of the bust, supported by firm underwire and slim dual shoulder straps anchored at the outer cup wings leaving the upper bust completely uncovered",
+      "id_name_template": "Bra Quarter-Cup Tali Ganda ({color_id})"
+    },
+    {
+      "id": "outer_top_quartercup_amethyst_mesh_bra",
+      "name": "184. [Boudoir Open-Cup] Bra Quarter-Cup Mesh O-Ring Rose-Gold Amethyst (Standalone - Outfit 197)",
+      "category": "outer_top",
+      "description": "Bra true open-cup quarter-cup (1/4 cup) jaring tipis ungu amethyst ber-O-ring rose-gold di tengah jembatan (khusus SDXL/Flux lokal).",
+      "prompt_fragment": "a structured true open-cup quarter-cup shelf underwire bra in deep amethyst-purple sheer mesh covering only the bottom quarter of the bust, joined at the center bridge by a polished rose-gold O-ring leaving the upper bust openly exposed",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "quarter_cup",
+        "open_cup",
+        "mesh",
+        "oring",
+        "sdxl_flux"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "amethyst_plum",
+      "color_template": "a structured true open-cup quarter-cup shelf underwire bra in {color} sheer mesh covering only the bottom quarter of the bust, joined at the center bridge by a polished rose-gold O-ring leaving the upper bust openly exposed",
+      "id_name_template": "Bra Quarter-Cup O-Ring ({color_id})"
     }
   ],
   "inner_bottoms": [
@@ -4625,6 +5229,304 @@
       "default_color_id": "pure_white",
       "color_template": "matching {color} open-side scalloped lace thong bottoms where side hip panels are replaced by twin delicate pearl-beaded elastic hip straps and a low-waist belly-chain style wrap tie leading cleanly into a slim scalloped lace T-back",
       "id_name_template": "Open-Side Pearl Thong ({color_id})"
+    },
+    {
+      "id": "inner_bottom_ultralow_noir_satin_gstring",
+      "name": "42. [Boudoir] G-String Satin Mikro Tali Tunggal Hitam Noir (Outfit 183)",
+      "category": "inner_bottom",
+      "description": "G-string panel depan segitiga satin mikro dengan tali pinggul tunggal ultra-tipis menuju T-back ramping.",
+      "prompt_fragment": "matching onyx-black silk satin-front G-string bottoms featuring ultra-thin single elastic hip straps and a sleek centered T-back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "g_string",
+        "satin",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "matching {color} satin-front G-string bottoms featuring ultra-thin single elastic hip straps and a sleek centered T-back",
+      "id_name_template": "G-String Satin Tali Tunggal ({color_id})"
+    },
+    {
+      "id": "inner_bottom_ultralow_champagne_dualring_gstring",
+      "name": "43. [Boudoir] G-String Satin Sampanye Tali Ganda Cincin Emas (Outfit 184)",
+      "category": "inner_bottom",
+      "description": "G-string satin bertali pinggul tipis ganda berhias sepasang cincin logam emas mikro di tiap tulang pinggul.",
+      "prompt_fragment": "matching warm champagne-ivory satin G-string bottoms featuring delicate dual hip straps joined by miniature gold rings on each hipbone and a slender T-back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "g_string",
+        "satin",
+        "ring",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "champagne_ivory",
+      "color_template": "matching {color} satin G-string bottoms featuring delicate dual hip straps joined by miniature gold rings on each hipbone and a slender T-back",
+      "id_name_template": "G-String Cincin Emas ({color_id})"
+    },
+    {
+      "id": "inner_bottom_ultralow_blush_organza_pearl_gstring",
+      "name": "44. [Boudoir] G-String Organza Sheer & Mutiara Powder Blush (Outfit 185)",
+      "category": "inner_bottom",
+      "description": "G-string organza sutra tipis bertali pinggul tunggal ramping dengan T-back berhias mutiara mikro.",
+      "prompt_fragment": "matching sheer dusty blush-rose organza and satin G-string bottoms featuring ultra-thin single hip straps and a pearl-accented T-back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "g_string",
+        "organza",
+        "pearl",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "blush_rose",
+      "color_template": "matching sheer {color} organza and satin G-string bottoms featuring ultra-thin single hip straps and a pearl-accented T-back",
+      "id_name_template": "G-String Organza Mutiara ({color_id})"
+    },
+    {
+      "id": "inner_bottom_ultralow_ivory_guipure_vstring",
+      "name": "45. [Boudoir] V-String Thong High-Cut Renda Guipure Putih Mutiara (Outfit 186)",
+      "category": "inner_bottom",
+      "description": "V-string thong paha tinggi 90-an berpanel renda guipure berpita satin mini dan garis belakang V sempit.",
+      "prompt_fragment": "matching 90s high-cut leg pure snow-white guipure lace V-string thong bottoms pulled high onto the hipbone with a tiny satin bow in front and a narrow V-string back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "v_string",
+        "thong",
+        "guipure",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "pure_white",
+      "color_template": "matching 90s high-cut leg {color} guipure lace V-string thong bottoms pulled high onto the hipbone with a tiny satin bow in front and a narrow V-string back",
+      "id_name_template": "V-String Guipure High-Cut ({color_id})"
+    },
+    {
+      "id": "inner_bottom_ultralow_espresso_crisscross_thong",
+      "name": "46. [Boudoir] Thong Satin Tali Silang Pinggul Cokelat Espresso (Outfit 187)",
+      "category": "inner_bottom",
+      "description": "Thong low-rise satin espresso dengan tali pinggul elastis menyilang ganda di kanan-kiri dan T-back bersih.",
+      "prompt_fragment": "matching low-rise deep espresso-brown silk satin thong bottoms accented by dual criss-cross elastic hip straps framing her pelvic curve and a clean T-back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "thong",
+        "crisscross",
+        "satin",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "espresso_satin",
+      "color_template": "matching low-rise {color} satin thong bottoms accented by dual criss-cross elastic hip straps framing her pelvic curve and a clean T-back",
+      "id_name_template": "Thong Tali Silang ({color_id})"
+    },
+    {
+      "id": "inner_bottom_ultralow_onyx_harness_thong",
+      "name": "47. [Boudoir] Thong Mesh Tali Pinggang Harness Ring Perak Hitam Onyx (Outfit 188)",
+      "category": "inner_bottom",
+      "description": "Thong jaring hitam transparan dengan tali pinggang rendah tambahan beraksen ring perak di tengah depan.",
+      "prompt_fragment": "matching sheer onyx-black silk micro-mesh thong bottoms featuring an extra low-waist harness strap anchored by a sleek silver ring in front",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "thong",
+        "harness",
+        "mesh",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "matching sheer {color} micro-mesh thong bottoms featuring an extra low-waist harness strap anchored by a sleek silver ring in front",
+      "id_name_template": "Thong Harness Ring Perak ({color_id})"
+    },
+    {
+      "id": "inner_bottom_ultralow_rosegold_micro_string",
+      "name": "48. [Sensual] Celana Micro String Bikini Foil Metalik Rose-Gold (Outfit 189)",
+      "category": "inner_bottom",
+      "description": "Celana micro string bikini panel depan segitiga mungil dan tali ikat samping super tipis di kedua pinggul.",
+      "prompt_fragment": "matching minimalist luminous rose-gold metallic foil micro string bikini bottoms featuring a petite front triangle and ultra-thin side-tie hip strings",
+      "is_one_piece": false,
+      "style_tags": [
+        "sensual",
+        "lingerie",
+        "micro_bikini",
+        "string",
+        "metallic",
+        "ultralow"
+      ],
+      "color_palette": "swimwear_metallic",
+      "default_color_id": "rose_gold",
+      "color_template": "matching minimalist {color} foil micro string bikini bottoms featuring a petite front triangle and ultra-thin side-tie hip strings",
+      "id_name_template": "Micro String Foil Metalik ({color_id})"
+    },
+    {
+      "id": "inner_bottom_ultralow_cobalt_oring_micro",
+      "name": "49. [Sensual] Celana Micro Bikini Semi-Sheer O-Ring Kobalt Elektrik (Outfit 190)",
+      "category": "inner_bottom",
+      "description": "Celana micro bikini rendah pinggul bahan semi-tipis bersambung O-ring putih kontras di kanan-kiri pinggul.",
+      "prompt_fragment": "matching low-hip electric cobalt-blue semi-sheer micro bikini bottoms joined at both sides by crisp translucent white O-rings",
+      "is_one_piece": false,
+      "style_tags": [
+        "sensual",
+        "lingerie",
+        "micro_bikini",
+        "oring",
+        "sheer",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "cobalt_sheer",
+      "color_template": "matching low-hip {color} semi-sheer micro bikini bottoms joined at both sides by crisp translucent white O-rings",
+      "id_name_template": "Micro Bikini O-Ring ({color_id})"
+    },
+    {
+      "id": "inner_bottom_ultralow_obsidian_swissdot_cheekini",
+      "name": "50. [Boudoir] Cheekini Swiss-Dot Tulle Tali Ganda Hitam Obsidian (Outfit 191)",
+      "category": "inner_bottom",
+      "description": "Cheekini jaring swiss-dot semi-transparan bertali pinggul tipis ganda dan tepian picot elastis.",
+      "prompt_fragment": "matching semi-sheer onyx-black silk swiss-dot tulle cheekini bottoms featuring dual ultra-thin side-hip straps and picot edges",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "cheekini",
+        "swiss_dot",
+        "sheer",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "matching semi-sheer {color} swiss-dot tulle cheekini bottoms featuring dual ultra-thin side-hip straps and picot edges",
+      "id_name_template": "Cheekini Swiss-Dot ({color_id})"
+    },
+    {
+      "id": "inner_bottom_ultralow_terracotta_voile_brazilian",
+      "name": "51. [Boudoir] Brazilian Open-Side Silk-Voile Terakota Hangat (Outfit 192)",
+      "category": "inner_bottom",
+      "description": "Brazilian open-side sutra voile semi-transparan dengan panel sisi digantikan dua tali pinggul tipis.",
+      "prompt_fragment": "matching traditional terracotta-red sheer silk-voile open-side Brazilian bottoms where side hip panels are replaced by twin ultra-fine elastic hip straps",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "brazilian",
+        "open_side",
+        "voile",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "terracotta",
+      "color_template": "matching {color} sheer silk-voile open-side Brazilian bottoms where side hip panels are replaced by twin ultra-fine elastic hip straps",
+      "id_name_template": "Open-Side Voile Brazilian ({color_id})"
+    },
+    {
+      "id": "inner_bottom_quartercup_black_keyhole_gstring",
+      "name": "52. [Boudoir Open-Cup] G-String Satin Keyhole Punggung Hitam (Outfit 193)",
+      "category": "inner_bottom",
+      "description": "G-string satin hitam bertali pinggul tunggal ultra-tipis dengan celah keyhole kecil di punggung bawah di atas T-back.",
+      "prompt_fragment": "matching onyx-black silk satin G-string bottoms featuring ultra-thin single hip straps and a lower-back keyhole cutout above a centered T-back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "g_string",
+        "keyhole",
+        "quarter_cup"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "matching {color} satin G-string bottoms featuring ultra-thin single hip straps and a lower-back keyhole cutout above a centered T-back",
+      "id_name_template": "G-String Keyhole ({color_id})"
+    },
+    {
+      "id": "inner_bottom_quartercup_crimson_chain_thong",
+      "name": "53. [Boudoir Open-Cup] Thong Beludru Tali Rantai Emas Crimson (Outfit 194)",
+      "category": "inner_bottom",
+      "description": "Thong beludru merah kirmizi bertali pinggul rantai emas tipis ganda menuju T-back ramping.",
+      "prompt_fragment": "matching deep crimson-red velvet thong bottoms with twin fine gold-chain side-hip straps leading to a sleek T-back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "thong",
+        "velvet",
+        "chain",
+        "quarter_cup"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "crimson_maroon",
+      "color_template": "matching {color} velvet thong bottoms with twin fine gold-chain side-hip straps leading to a sleek T-back",
+      "id_name_template": "Thong Rantai Emas ({color_id})"
+    },
+    {
+      "id": "inner_bottom_quartercup_ivory_ribbon_thong",
+      "name": "54. [Boudoir Open-Cup] Thong Sheer Mesh Tali Pita Putih Gading (Outfit 195)",
+      "category": "inner_bottom",
+      "description": "Thong jaring transparan putih gading dengan tali pita satin tipis yang diikat di kanan-kiri pinggul.",
+      "prompt_fragment": "matching sheer pure snow-white mesh thong bottoms featuring slim satin ribbon side-ties at each hip",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "thong",
+        "ribbon",
+        "sheer",
+        "quarter_cup"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "pure_white",
+      "color_template": "matching sheer {color} mesh thong bottoms featuring slim satin ribbon side-ties at each hip",
+      "id_name_template": "Thong Tali Pita ({color_id})"
+    },
+    {
+      "id": "inner_bottom_quartercup_sapphire_highcut_cheekini",
+      "name": "55. [Boudoir Open-Cup] Cheekini Satin High-Cut Tali Ganda Biru Safir (Outfit 196)",
+      "category": "inner_bottom",
+      "description": "Cheekini satin biru safir berpotongan paha tinggi bertali pinggul elastis tipis ganda.",
+      "prompt_fragment": "matching high-cut deep royal sapphire silk cheekini bottoms featuring dual thin elastic hip straps",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "cheekini",
+        "high_cut",
+        "satin",
+        "quarter_cup"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "royal_sapphire",
+      "color_template": "matching high-cut {color} cheekini bottoms featuring dual thin elastic hip straps",
+      "id_name_template": "Cheekini High-Cut ({color_id})"
+    },
+    {
+      "id": "inner_bottom_quartercup_amethyst_oring_micro",
+      "name": "56. [Boudoir Open-Cup] Micro Bikini Tali Silang O-Ring Rose-Gold Amethyst (Outfit 197)",
+      "category": "inner_bottom",
+      "description": "Micro bikini ungu amethyst bertali pinggul menyilang yang melalui cincin mikro rose-gold.",
+      "prompt_fragment": "matching deep amethyst-purple micro bikini bottoms featuring criss-cross hip straps threaded through miniature rose-gold O-rings",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "micro_bikini",
+        "oring",
+        "crisscross",
+        "quarter_cup"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "amethyst_plum",
+      "color_template": "matching {color} micro bikini bottoms featuring criss-cross hip straps threaded through miniature rose-gold O-rings",
+      "id_name_template": "Micro Bikini Tali Silang O-Ring ({color_id})"
     }
   ],
   "outer_bottoms": [
@@ -6927,6 +7829,304 @@
       "default_color_id": null,
       "color_template": null,
       "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_ultralow_noir_satin_gstring",
+      "name": "127. [Boudoir] G-String Satin Mikro Tali Tunggal Hitam Noir (Standalone - Outfit 183)",
+      "category": "outer_bottom",
+      "description": "G-string panel depan segitiga satin mikro dengan tali pinggul tunggal ultra-tipis menuju T-back ramping.",
+      "prompt_fragment": "matching onyx-black silk satin-front G-string bottoms featuring ultra-thin single elastic hip straps and a sleek centered T-back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "g_string",
+        "satin",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "matching {color} satin-front G-string bottoms featuring ultra-thin single elastic hip straps and a sleek centered T-back",
+      "id_name_template": "G-String Satin Tali Tunggal ({color_id})"
+    },
+    {
+      "id": "outer_bottom_ultralow_champagne_dualring_gstring",
+      "name": "128. [Boudoir] G-String Satin Sampanye Tali Ganda Cincin Emas (Standalone - Outfit 184)",
+      "category": "outer_bottom",
+      "description": "G-string satin bertali pinggul tipis ganda berhias sepasang cincin logam emas mikro di tiap tulang pinggul.",
+      "prompt_fragment": "matching warm champagne-ivory satin G-string bottoms featuring delicate dual hip straps joined by miniature gold rings on each hipbone and a slender T-back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "g_string",
+        "satin",
+        "ring",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "champagne_ivory",
+      "color_template": "matching {color} satin G-string bottoms featuring delicate dual hip straps joined by miniature gold rings on each hipbone and a slender T-back",
+      "id_name_template": "G-String Cincin Emas ({color_id})"
+    },
+    {
+      "id": "outer_bottom_ultralow_blush_organza_pearl_gstring",
+      "name": "129. [Boudoir] G-String Organza Sheer & Mutiara Powder Blush (Standalone - Outfit 185)",
+      "category": "outer_bottom",
+      "description": "G-string organza sutra tipis bertali pinggul tunggal ramping dengan T-back berhias mutiara mikro.",
+      "prompt_fragment": "matching sheer dusty blush-rose organza and satin G-string bottoms featuring ultra-thin single hip straps and a pearl-accented T-back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "g_string",
+        "organza",
+        "pearl",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "blush_rose",
+      "color_template": "matching sheer {color} organza and satin G-string bottoms featuring ultra-thin single hip straps and a pearl-accented T-back",
+      "id_name_template": "G-String Organza Mutiara ({color_id})"
+    },
+    {
+      "id": "outer_bottom_ultralow_ivory_guipure_vstring",
+      "name": "130. [Boudoir] V-String Thong High-Cut Renda Guipure Putih Mutiara (Standalone - Outfit 186)",
+      "category": "outer_bottom",
+      "description": "V-string thong paha tinggi 90-an berpanel renda guipure berpita satin mini dan garis belakang V sempit.",
+      "prompt_fragment": "matching 90s high-cut leg pure snow-white guipure lace V-string thong bottoms pulled high onto the hipbone with a tiny satin bow in front and a narrow V-string back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "v_string",
+        "thong",
+        "guipure",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "pure_white",
+      "color_template": "matching 90s high-cut leg {color} guipure lace V-string thong bottoms pulled high onto the hipbone with a tiny satin bow in front and a narrow V-string back",
+      "id_name_template": "V-String Guipure High-Cut ({color_id})"
+    },
+    {
+      "id": "outer_bottom_ultralow_espresso_crisscross_thong",
+      "name": "131. [Boudoir] Thong Satin Tali Silang Pinggul Cokelat Espresso (Standalone - Outfit 187)",
+      "category": "outer_bottom",
+      "description": "Thong low-rise satin espresso dengan tali pinggul elastis menyilang ganda di kanan-kiri dan T-back bersih.",
+      "prompt_fragment": "matching low-rise deep espresso-brown silk satin thong bottoms accented by dual criss-cross elastic hip straps framing her pelvic curve and a clean T-back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "thong",
+        "crisscross",
+        "satin",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "espresso_satin",
+      "color_template": "matching low-rise {color} satin thong bottoms accented by dual criss-cross elastic hip straps framing her pelvic curve and a clean T-back",
+      "id_name_template": "Thong Tali Silang ({color_id})"
+    },
+    {
+      "id": "outer_bottom_ultralow_onyx_harness_thong",
+      "name": "132. [Boudoir] Thong Mesh Tali Pinggang Harness Ring Perak Hitam Onyx (Standalone - Outfit 188)",
+      "category": "outer_bottom",
+      "description": "Thong jaring hitam transparan dengan tali pinggang rendah tambahan beraksen ring perak di tengah depan.",
+      "prompt_fragment": "matching sheer onyx-black silk micro-mesh thong bottoms featuring an extra low-waist harness strap anchored by a sleek silver ring in front",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "thong",
+        "harness",
+        "mesh",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "matching sheer {color} micro-mesh thong bottoms featuring an extra low-waist harness strap anchored by a sleek silver ring in front",
+      "id_name_template": "Thong Harness Ring Perak ({color_id})"
+    },
+    {
+      "id": "outer_bottom_ultralow_rosegold_micro_string",
+      "name": "133. [Sensual] Celana Micro String Bikini Foil Metalik Rose-Gold (Standalone - Outfit 189)",
+      "category": "outer_bottom",
+      "description": "Celana micro string bikini panel depan segitiga mungil dan tali ikat samping super tipis di kedua pinggul.",
+      "prompt_fragment": "matching minimalist luminous rose-gold metallic foil micro string bikini bottoms featuring a petite front triangle and ultra-thin side-tie hip strings",
+      "is_one_piece": false,
+      "style_tags": [
+        "sensual",
+        "lingerie",
+        "micro_bikini",
+        "string",
+        "metallic",
+        "ultralow"
+      ],
+      "color_palette": "swimwear_metallic",
+      "default_color_id": "rose_gold",
+      "color_template": "matching minimalist {color} foil micro string bikini bottoms featuring a petite front triangle and ultra-thin side-tie hip strings",
+      "id_name_template": "Micro String Foil Metalik ({color_id})"
+    },
+    {
+      "id": "outer_bottom_ultralow_cobalt_oring_micro",
+      "name": "134. [Sensual] Celana Micro Bikini Semi-Sheer O-Ring Kobalt Elektrik (Standalone - Outfit 190)",
+      "category": "outer_bottom",
+      "description": "Celana micro bikini rendah pinggul bahan semi-tipis bersambung O-ring putih kontras di kanan-kiri pinggul.",
+      "prompt_fragment": "matching low-hip electric cobalt-blue semi-sheer micro bikini bottoms joined at both sides by crisp translucent white O-rings",
+      "is_one_piece": false,
+      "style_tags": [
+        "sensual",
+        "lingerie",
+        "micro_bikini",
+        "oring",
+        "sheer",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "cobalt_sheer",
+      "color_template": "matching low-hip {color} semi-sheer micro bikini bottoms joined at both sides by crisp translucent white O-rings",
+      "id_name_template": "Micro Bikini O-Ring ({color_id})"
+    },
+    {
+      "id": "outer_bottom_ultralow_obsidian_swissdot_cheekini",
+      "name": "135. [Boudoir] Cheekini Swiss-Dot Tulle Tali Ganda Hitam Obsidian (Standalone - Outfit 191)",
+      "category": "outer_bottom",
+      "description": "Cheekini jaring swiss-dot semi-transparan bertali pinggul tipis ganda dan tepian picot elastis.",
+      "prompt_fragment": "matching semi-sheer onyx-black silk swiss-dot tulle cheekini bottoms featuring dual ultra-thin side-hip straps and picot edges",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "cheekini",
+        "swiss_dot",
+        "sheer",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "matching semi-sheer {color} swiss-dot tulle cheekini bottoms featuring dual ultra-thin side-hip straps and picot edges",
+      "id_name_template": "Cheekini Swiss-Dot ({color_id})"
+    },
+    {
+      "id": "outer_bottom_ultralow_terracotta_voile_brazilian",
+      "name": "136. [Boudoir] Brazilian Open-Side Silk-Voile Terakota Hangat (Standalone - Outfit 192)",
+      "category": "outer_bottom",
+      "description": "Brazilian open-side sutra voile semi-transparan dengan panel sisi digantikan dua tali pinggul tipis.",
+      "prompt_fragment": "matching traditional terracotta-red sheer silk-voile open-side Brazilian bottoms where side hip panels are replaced by twin ultra-fine elastic hip straps",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "brazilian",
+        "open_side",
+        "voile",
+        "ultralow"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "terracotta",
+      "color_template": "matching {color} sheer silk-voile open-side Brazilian bottoms where side hip panels are replaced by twin ultra-fine elastic hip straps",
+      "id_name_template": "Open-Side Voile Brazilian ({color_id})"
+    },
+    {
+      "id": "outer_bottom_quartercup_black_keyhole_gstring",
+      "name": "137. [Boudoir Open-Cup] G-String Satin Keyhole Punggung Hitam (Standalone - Outfit 193)",
+      "category": "outer_bottom",
+      "description": "G-string satin hitam bertali pinggul tunggal ultra-tipis dengan celah keyhole kecil di punggung bawah di atas T-back.",
+      "prompt_fragment": "matching onyx-black silk satin G-string bottoms featuring ultra-thin single hip straps and a lower-back keyhole cutout above a centered T-back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "g_string",
+        "keyhole",
+        "quarter_cup"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "onyx_black",
+      "color_template": "matching {color} satin G-string bottoms featuring ultra-thin single hip straps and a lower-back keyhole cutout above a centered T-back",
+      "id_name_template": "G-String Keyhole ({color_id})"
+    },
+    {
+      "id": "outer_bottom_quartercup_crimson_chain_thong",
+      "name": "138. [Boudoir Open-Cup] Thong Beludru Tali Rantai Emas Crimson (Standalone - Outfit 194)",
+      "category": "outer_bottom",
+      "description": "Thong beludru merah kirmizi bertali pinggul rantai emas tipis ganda menuju T-back ramping.",
+      "prompt_fragment": "matching deep crimson-red velvet thong bottoms with twin fine gold-chain side-hip straps leading to a sleek T-back",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "thong",
+        "velvet",
+        "chain",
+        "quarter_cup"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "crimson_maroon",
+      "color_template": "matching {color} velvet thong bottoms with twin fine gold-chain side-hip straps leading to a sleek T-back",
+      "id_name_template": "Thong Rantai Emas ({color_id})"
+    },
+    {
+      "id": "outer_bottom_quartercup_ivory_ribbon_thong",
+      "name": "139. [Boudoir Open-Cup] Thong Sheer Mesh Tali Pita Putih Gading (Standalone - Outfit 195)",
+      "category": "outer_bottom",
+      "description": "Thong jaring transparan putih gading dengan tali pita satin tipis yang diikat di kanan-kiri pinggul.",
+      "prompt_fragment": "matching sheer pure snow-white mesh thong bottoms featuring slim satin ribbon side-ties at each hip",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "thong",
+        "ribbon",
+        "sheer",
+        "quarter_cup"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "pure_white",
+      "color_template": "matching sheer {color} mesh thong bottoms featuring slim satin ribbon side-ties at each hip",
+      "id_name_template": "Thong Tali Pita ({color_id})"
+    },
+    {
+      "id": "outer_bottom_quartercup_sapphire_highcut_cheekini",
+      "name": "140. [Boudoir Open-Cup] Cheekini Satin High-Cut Tali Ganda Biru Safir (Standalone - Outfit 196)",
+      "category": "outer_bottom",
+      "description": "Cheekini satin biru safir berpotongan paha tinggi bertali pinggul elastis tipis ganda.",
+      "prompt_fragment": "matching high-cut deep royal sapphire silk cheekini bottoms featuring dual thin elastic hip straps",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "cheekini",
+        "high_cut",
+        "satin",
+        "quarter_cup"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "royal_sapphire",
+      "color_template": "matching high-cut {color} cheekini bottoms featuring dual thin elastic hip straps",
+      "id_name_template": "Cheekini High-Cut ({color_id})"
+    },
+    {
+      "id": "outer_bottom_quartercup_amethyst_oring_micro",
+      "name": "141. [Boudoir Open-Cup] Micro Bikini Tali Silang O-Ring Rose-Gold Amethyst (Standalone - Outfit 197)",
+      "category": "outer_bottom",
+      "description": "Micro bikini ungu amethyst bertali pinggul menyilang yang melalui cincin mikro rose-gold.",
+      "prompt_fragment": "matching deep amethyst-purple micro bikini bottoms featuring criss-cross hip straps threaded through miniature rose-gold O-rings",
+      "is_one_piece": false,
+      "style_tags": [
+        "boudoir",
+        "lingerie",
+        "micro_bikini",
+        "oring",
+        "crisscross",
+        "quarter_cup"
+      ],
+      "color_palette": "silk_lace",
+      "default_color_id": "amethyst_plum",
+      "color_template": "matching {color} micro bikini bottoms featuring criss-cross hip straps threaded through miniature rose-gold O-rings",
+      "id_name_template": "Micro Bikini Tali Silang O-Ring ({color_id})"
     }
   ],
   "layer_accessories": [
@@ -11545,6 +12745,216 @@
         "footwear": "footwear_casual_tan_suede_loafers",
         "inner_visibility": "hidden"
       }
+    },
+    {
+      "id": "recipe_ultralow_noir_tulle_satin_gstring",
+      "name": "173. [Boudoir] Noir Sheer Tulle Ultra-Low Half-Cup & Satin G-String (Outfit 183)",
+      "description": "Bra ultra-low half-cup sheer tulle & bisban satin hitam + G-string tali tunggal + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_ultralow_noir_tulle_bra",
+        "outer_bottom": "outer_bottom_ultralow_noir_satin_gstring",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_ultralow_champagne_filigree_ring_gstring",
+      "name": "174. [Boudoir] Champagne Silk Ultra-Low Half-Cup & Dual-Ring G-String (Outfit 184)",
+      "description": "Bra ultra-low half-cup satin & renda emas sampanye + G-string cincin emas ganda + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_ultralow_champagne_filigree_bra",
+        "outer_bottom": "outer_bottom_ultralow_champagne_dualring_gstring",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_ultralow_blush_organza_pearl_gstring",
+      "name": "175. [Boudoir] Powder-Blush Organza Ultra-Low Half-Cup & Pearl G-String (Outfit 185)",
+      "description": "Bra ultra-low half-cup organza lipit powder blush + G-string tali tunggal mutiara + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_ultralow_blush_organza_bra",
+        "outer_bottom": "outer_bottom_ultralow_blush_organza_pearl_gstring",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_ultralow_ivory_guipure_highcut_vstring",
+      "name": "176. [Boudoir] Pearl-Ivory Guipure Ultra-Low Half-Cup & High-Cut V-String (Outfit 186)",
+      "description": "Bra ultra-low half-cup renda guipure putih mutiara + V-string thong high-cut 90-an + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_ultralow_ivory_guipure_bra",
+        "outer_bottom": "outer_bottom_ultralow_ivory_guipure_vstring",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_ultralow_espresso_lace_crisscross_thong",
+      "name": "177. [Boudoir] Espresso Satin & Lace Ultra-Low Half-Cup & Criss-Cross Thong (Outfit 187)",
+      "description": "Bra ultra-low half-cup satin espresso renda hitam + thong tali silang pinggul + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_ultralow_espresso_lace_bra",
+        "outer_bottom": "outer_bottom_ultralow_espresso_crisscross_thong",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_ultralow_onyx_wetlook_harness_thong",
+      "name": "178. [Boudoir] Onyx Wet-Look Trim Ultra-Low Half-Cup & Harness Thong (Outfit 188)",
+      "description": "Bra ultra-low half-cup micro-mesh jalur kawat wet-look + thong tali pinggang ring perak + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_ultralow_onyx_wetlook_bra",
+        "outer_bottom": "outer_bottom_ultralow_onyx_harness_thong",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_ultralow_rosegold_foil_micro_string",
+      "name": "179. [Sensual] Rose-Gold Foil Ultra-Low Half-Cup & Micro String Bikini (Outfit 189)",
+      "description": "Bra ultra-low half-cup satin foil rose-gold + micro string bikini tali samping + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_ultralow_rosegold_foil_bra",
+        "outer_bottom": "outer_bottom_ultralow_rosegold_micro_string",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_ultralow_cobalt_sheer_oring_micro",
+      "name": "180. [Sensual] Cobalt Semi-Sheer Ultra-Low Half-Cup & O-Ring Micro Bikini (Outfit 190)",
+      "description": "Bra ultra-low half-cup biru kobalt semi-tipis + micro bikini O-ring putih kontras + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_ultralow_cobalt_sheer_bra",
+        "outer_bottom": "outer_bottom_ultralow_cobalt_oring_micro",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_ultralow_obsidian_swissdot_sheer_cheekini",
+      "name": "181. [Boudoir] Obsidian Swiss-Dot Ultra-Low Half-Cup & Sheer Cheekini (Outfit 191)",
+      "description": "Bra ultra-low half-cup swiss-dot tulle hitam + cheekini tali ganda semi-transparan + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_ultralow_obsidian_swissdot_bra",
+        "outer_bottom": "outer_bottom_ultralow_obsidian_swissdot_cheekini",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_ultralow_terracotta_voile_openside_brazilian",
+      "name": "182. [Boudoir] Terracotta Silk-Voile Ultra-Low Half-Cup & Open-Side Brazilian (Outfit 192)",
+      "description": "Bra ultra-low half-cup sutra voile terakota + Brazilian open-side tali ganda tipis + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_ultralow_terracotta_voile_bra",
+        "outer_bottom": "outer_bottom_ultralow_terracotta_voile_brazilian",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_quartercup_black_patent_strappy_gstring",
+      "name": "183. [Boudoir Open-Cup] Black Patent-Trim Quarter-Cup & Keyhole G-String (SDXL/Flux - Outfit 193)",
+      "description": "Bra true open-cup quarter-cup satin hitam bisban kilap + G-string keyhole + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_quartercup_black_patent_bra",
+        "outer_bottom": "outer_bottom_quartercup_black_keyhole_gstring",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_quartercup_crimson_velvet_chain_thong",
+      "name": "184. [Boudoir Open-Cup] Crimson Velvet Quarter-Cup & Gold Chain Thong (SDXL/Flux - Outfit 194)",
+      "description": "Bra true open-cup quarter-cup beludru crimson & halter rantai emas + thong rantai emas + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_quartercup_crimson_velvet_chain_bra",
+        "outer_bottom": "outer_bottom_quartercup_crimson_chain_thong",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_quartercup_ivory_chantilly_ribbon_thong",
+      "name": "185. [Boudoir Open-Cup] Ivory Chantilly Quarter-Cup & Ribbon Sheer Thong (SDXL/Flux - Outfit 195)",
+      "description": "Bra true open-cup quarter-cup renda Chantilly putih gading + thong sheer tali pita + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_quartercup_ivory_chantilly_bra",
+        "outer_bottom": "outer_bottom_quartercup_ivory_ribbon_thong",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_quartercup_sapphire_satin_double_strap_cheekini",
+      "name": "186. [Boudoir Open-Cup] Sapphire Satin Quarter-Cup & High-Cut Cheekini (SDXL/Flux - Outfit 196)",
+      "description": "Bra true open-cup quarter-cup satin safir tali ganda luar + cheekini high-cut + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_quartercup_sapphire_satin_bra",
+        "outer_bottom": "outer_bottom_quartercup_sapphire_highcut_cheekini",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_quartercup_amethyst_mesh_oring_micro",
+      "name": "187. [Boudoir Open-Cup] Amethyst Mesh Quarter-Cup & Rose-Gold O-Ring Micro (SDXL/Flux - Outfit 197)",
+      "description": "Bra true open-cup quarter-cup mesh amethyst O-ring rose-gold + micro bikini tali silang + barefoot.",
+      "slots": {
+        "inner_top": null,
+        "inner_bottom": null,
+        "outer_top": "outer_top_quartercup_amethyst_mesh_bra",
+        "outer_bottom": "outer_bottom_quartercup_amethyst_oring_micro",
+        "layer_accessory": null,
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
     }
   ],
   "color_palettes": {
@@ -11602,6 +13012,12 @@
         "name": "Tembaga Gilded Metalik",
         "en_color": "gilded-copper metallic",
         "id_color": "Tembaga Gilded"
+      },
+      {
+        "id": "rose_gold",
+        "name": "Rose-Gold Metalik",
+        "en_color": "luminous rose-gold metallic",
+        "id_color": "Rose Gold"
       }
     ],
     "silk_lace": [
@@ -11670,6 +13086,30 @@
         "name": "Merah Anggur Bordeaux",
         "en_color": "deep bordeaux-wine",
         "id_color": "Bordeaux"
+      },
+      {
+        "id": "espresso_satin",
+        "name": "Cokelat Espresso Sutra",
+        "en_color": "deep espresso-brown silk",
+        "id_color": "Espresso"
+      },
+      {
+        "id": "cobalt_sheer",
+        "name": "Biru Kobalt Elektrik",
+        "en_color": "electric cobalt-blue",
+        "id_color": "Kobalt Elektrik"
+      },
+      {
+        "id": "royal_sapphire",
+        "name": "Biru Safir Sutra",
+        "en_color": "deep royal sapphire silk",
+        "id_color": "Biru Safir"
+      },
+      {
+        "id": "amethyst_plum",
+        "name": "Ungu Amethyst Sutra",
+        "en_color": "deep amethyst-purple",
+        "id_color": "Amethyst"
       }
     ],
     "casual_cotton": [

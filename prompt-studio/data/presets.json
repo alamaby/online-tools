@@ -73,9 +73,9 @@
   ],
   "outfit_categories": {
     "all": {
-      "name": "🌟 Seluruh Katalog Busana (182 Outfits - Full Catalog)",
-      "badge": "Full Catalog (182)",
-      "desc": "Menguji seluruh 182 busana yang tersedia secara komparatif dari outfit #1 sampai #182."
+      "name": "🌟 Seluruh Katalog Busana (197 Outfits - Full Catalog)",
+      "badge": "Full Catalog (197)",
+      "desc": "Menguji seluruh 197 busana yang tersedia secara komparatif dari outfit #1 sampai #197."
     },
     "casual_sensual": {
       "name": "👕 Koleksi Kasual Sehari-hari Fitted & Sensual (10 Outfits)",
@@ -113,9 +113,9 @@
       "desc": "Gaun malam pesta, qipao sutra, kemben modern, crop deep-V fitted, dan siluet sensual."
     },
     "lingerie_bikini": {
-      "name": "👙 Koleksi Pakaian Dalam & Bikini Sensual (16 Outfits)",
-      "badge": "Lingerie & Bikini (16)",
-      "desc": "Koleksi boudoir, half-cup satin renda, 5 set thong & variasinya (G-string, Tanga, V-string, Keyhole, Pearl-Strappy), bralette sutra, garter slip, corset malam, dan micro bikini."
+      "name": "👙 Koleksi Pakaian Dalam & Bikini Sensual (31 Outfits)",
+      "badge": "Lingerie & Bikini (31)",
+      "desc": "Koleksi boudoir, half-cup satin renda, 5 set thong (#168–#172), 10 set ikonik ultra-low half-cup (#183–#192), 5 set quarter-cup open-shelf (#193–#197, SDXL/Flux), bralette sutra, garter slip, corset malam, dan micro bikini."
     },
     "cosplay": {
       "name": "🎮 Koleksi Pop Culture & Cosplay (26 Outfits)",
@@ -1817,6 +1817,141 @@
       "name": "182. [Kasual Sensual] Mocha One-Shoulder Knit Top & Ivory Corduroy Mini Skirt",
       "prompt_text": "A playful weekend casual sensual outfit: a warm mocha-caramel fine-ribbed knit sleeveless one-shoulder asymmetric top hugging her torso smoothly while exposing one bare porcelain shoulder, tucked into a high-waisted warm cream-ivory fine-wale corduroy A-line fitted mini skirt with a neat button-front placket, paired with soft tan suede loafers.",
       "category": "casual_sensual",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "ultralow_noir_tulle_satin_gstring",
+      "name": "183. [Non-Kanon] Noir Sheer Tulle Ultra-Low Half-Cup & Satin G-String Set",
+      "prompt_text": "A sensual noir lingerie set featuring a structured ultra-low horizontal shelf-contour half-cup underwire bra in sheer black illusion tulle trimmed with glossy black satin piping and double ultra-fine shoulder straps, with sheer tulle trim lightly covering the apex; paired with matching black satin-front G-string bottoms featuring ultra-thin single elastic hip straps and a sleek centered T-back.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "ultralow_champagne_filigree_ring_gstring",
+      "name": "184. [Non-Kanon] Champagne Silk-Satin Ultra-Low Half-Cup & Dual-Ring G-String Set",
+      "prompt_text": "A luminous warm champagne silk-satin lingerie set featuring a structured ultra-low horizontal shelf-contour half-cup underwire bra with a low wire bridge and delicate gold-filigree lace along the lower cup edge, lightly framing her bust; paired with matching champagne satin G-string bottoms featuring delicate dual hip straps joined by miniature gold rings on each hipbone and a slender T-back.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "ultralow_blush_organza_pearl_gstring",
+      "name": "185. [Non-Kanon] Powder-Blush Organza Ultra-Low Half-Cup & Pearl-Bridge G-String Set",
+      "prompt_text": "A delicate powder-blush pleated silk-organza lingerie set featuring a structured ultra-low horizontal shelf-contour half-cup underwire bra accented by a miniature pearl charm at the center bridge, lightly covering the apex; paired with matching sheer powder-blush organza and satin G-string bottoms featuring ultra-thin single hip straps and a pearl-accented T-back.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "ultralow_ivory_guipure_highcut_vstring",
+      "name": "186. [Non-Kanon] Pearl-Ivory Guipure Ultra-Low Half-Cup & High-Cut V-String Thong Set",
+      "prompt_text": "A refined pearl-ivory scalloped guipure lace lingerie set featuring a structured ultra-low horizontal shelf-contour half-cup underwire bra with slim convertible shoulder straps framing her decolletage while covering the apex; paired with matching 90s high-cut leg V-string thong bottoms pulled high onto the hipbone with a tiny satin bow in front and a narrow V-string back.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "ultralow_espresso_lace_crisscross_thong",
+      "name": "187. [Non-Kanon] Espresso Satin & Eyelash Lace Ultra-Low Half-Cup & Criss-Cross Thong Set",
+      "prompt_text": "A rich deep espresso-brown silk-satin lingerie set featuring a structured ultra-low horizontal shelf-contour half-cup underwire bra edged with scalloped black eyelash lace along the horizontal cup rim and a dainty satin center bow; paired with matching low-rise espresso satin thong bottoms accented by dual criss-cross elastic hip straps framing her pelvic curve and a clean T-back.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "ultralow_onyx_wetlook_harness_thong",
+      "name": "188. [Non-Kanon] Onyx Wet-Look Trim Ultra-Low Half-Cup & Harness-Waist Thong Set",
+      "prompt_text": "An edgy architectural onyx-black lingerie set featuring a structured ultra-low horizontal shelf-contour half-cup underwire bra in sheer micro-mesh framed by glossy wet-look faux-leather underwire channels and miniature silver O-ring strap hardware; paired with matching sheer black mesh thong bottoms featuring an extra low-waist harness strap anchored by a sleek silver ring in front.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "ultralow_rosegold_foil_micro_string",
+      "name": "189. [Non-Kanon] Rose-Gold Foil Ultra-Low Half-Cup & Micro String Bikini Set",
+      "prompt_text": "A dazzling metallic rose-gold foil satin lingerie-bikini set featuring a structured ultra-low horizontal shelf-contour half-cup underwire top with slender metallic shoulder straps framing her sun-kissed decolletage; paired with matching minimalist rose-gold micro string bikini bottoms featuring a petite front triangle and ultra-thin side-tie hip strings.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "ultralow_cobalt_sheer_oring_micro",
+      "name": "190. [Non-Kanon] Electric Cobalt Sheer Ultra-Low Half-Cup & O-Ring Micro Bikini Set",
+      "prompt_text": "A bold modern electric cobalt-blue semi-sheer stretch lingerie-bikini set featuring a structured ultra-low horizontal shelf-contour half-cup underwire bra with a deep narrow center wire bridge; paired with low-hip cobalt micro bikini bottoms joined at both sides by crisp translucent white O-rings.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "ultralow_obsidian_swissdot_sheer_cheekini",
+      "name": "191. [Non-Kanon] Obsidian Swiss-Dot Tulle Ultra-Low Half-Cup & Sheer Cheekini Set",
+      "prompt_text": "A textured obsidian-black swiss-dot tulle lingerie set featuring a structured ultra-low horizontal shelf-contour half-cup underwire bra edged with delicate picot elastic trim lightly skimming the bust; paired with matching semi-sheer swiss-dot tulle cheekini bottoms featuring dual ultra-thin side-hip straps and picot edges.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "ultralow_terracotta_voile_openside_brazilian",
+      "name": "192. [Non-Kanon] Terracotta Silk-Voile Ultra-Low Half-Cup & Open-Side Brazilian Set",
+      "prompt_text": "A warm terracotta silk-voile sheer lingerie set featuring a structured ultra-low horizontal shelf-contour half-cup underwire bra with subtle vertical seaming shaping the semi-sheer cups; paired with matching terracotta silk-voile open-side Brazilian bottoms where side hip panels are replaced by twin ultra-fine elastic hip straps.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "quartercup_black_patent_strappy_gstring",
+      "name": "193. [Non-Kanon / SDXL-Flux] Black Patent-Trim Quarter-Cup Open Shelf & Keyhole G-String Set",
+      "prompt_text": "A daring noir true open-cup boudoir lingerie set featuring a structured quarter-cup shelf underwire bra in matte black satin with glossy patent-leather rim trim, covering only the bottom quarter of the bust while leaving the upper bust and apex openly exposed and framed by slim side-placed shoulder straps; paired with matching black satin G-string bottoms featuring ultra-thin single hip straps and a lower-back keyhole cutout above a centered T-back.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "quartercup_crimson_velvet_chain_thong",
+      "name": "194. [Non-Kanon / SDXL-Flux] Crimson Velvet Quarter-Cup Open Shelf & Gold Body-Chain Thong Set",
+      "prompt_text": "A luxury crimson true open-cup boudoir lingerie set featuring a structured quarter-cup shelf underwire bra in deep crimson crushed velvet covering only the bottom quarter of the bust, linked at the center wire bridge to a delicate gold halter body-chain draping over bare skin; paired with matching crimson velvet thong bottoms with twin fine gold-chain side-hip straps leading to a sleek T-back.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "quartercup_ivory_chantilly_ribbon_thong",
+      "name": "195. [Non-Kanon / SDXL-Flux] Ivory Chantilly Quarter-Cup Open Shelf & Ribbon-Tie Sheer Thong Set",
+      "prompt_text": "A delicate ivory true open-cup boudoir lingerie set featuring a structured quarter-cup shelf underwire bra in pure snow-white satin and Chantilly eyelash lace covering only the bottom quarter of the bust, accented by tiny satin bows at the outer strap bases leaving the upper bust openly exposed; paired with matching sheer ivory mesh thong bottoms featuring slim satin ribbon side-ties at each hip.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "quartercup_sapphire_satin_double_strap_cheekini",
+      "name": "196. [Non-Kanon / SDXL-Flux] Sapphire Satin Quarter-Cup Open Shelf & High-Cut Cheekini Set",
+      "prompt_text": "A regal sapphire true open-cup boudoir lingerie set featuring a structured quarter-cup shelf underwire bra in deep royal sapphire silk-satin covering only the bottom quarter of the bust, supported by firm underwire and slim dual shoulder straps anchored at the outer cup wings leaving the upper bust completely uncovered; paired with matching high-cut sapphire satin cheekini bottoms featuring dual thin elastic hip straps.",
+      "category": "lingerie_bikini",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "quartercup_amethyst_mesh_oring_micro",
+      "name": "197. [Non-Kanon / SDXL-Flux] Amethyst Mesh Quarter-Cup Open Shelf & Rose-Gold O-Ring Micro Set",
+      "prompt_text": "A striking jewel-toned amethyst true open-cup lingerie-bikini set featuring a structured quarter-cup shelf underwire bra in deep amethyst sheer mesh covering only the bottom quarter of the bust, joined at the center bridge by a polished rose-gold O-ring leaving the upper bust openly exposed; paired with matching amethyst micro bikini bottoms featuring criss-cross hip straps threaded through miniature rose-gold O-rings.",
+      "category": "lingerie_bikini",
       "modest_compatible": false,
       "backless_openback": false,
       "extra": null
@@ -3664,7 +3799,17 @@
         "obsidian_mesh_bustier_tanga_thong_set",
         "champagne_lace_halter_vstring_set",
         "bordeaux_velvet_keyhole_thong_set",
-        "ivory_pearl_strap_open_side_thong_set"
+        "ivory_pearl_strap_open_side_thong_set",
+        "ultralow_noir_tulle_satin_gstring",
+        "ultralow_champagne_filigree_ring_gstring",
+        "ultralow_blush_organza_pearl_gstring",
+        "ultralow_ivory_guipure_highcut_vstring",
+        "ultralow_espresso_lace_crisscross_thong",
+        "ultralow_onyx_wetlook_harness_thong",
+        "ultralow_rosegold_foil_micro_string",
+        "ultralow_cobalt_sheer_oring_micro",
+        "ultralow_obsidian_swissdot_sheer_cheekini",
+        "ultralow_terracotta_voile_openside_brazilian"
       ],
       "sceneries": [
         "attic_skylight",
@@ -3901,7 +4046,17 @@
         "obsidian_mesh_bustier_tanga_thong_set",
         "champagne_lace_halter_vstring_set",
         "bordeaux_velvet_keyhole_thong_set",
-        "ivory_pearl_strap_open_side_thong_set"
+        "ivory_pearl_strap_open_side_thong_set",
+        "ultralow_noir_tulle_satin_gstring",
+        "ultralow_champagne_filigree_ring_gstring",
+        "ultralow_blush_organza_pearl_gstring",
+        "ultralow_ivory_guipure_highcut_vstring",
+        "ultralow_espresso_lace_crisscross_thong",
+        "ultralow_onyx_wetlook_harness_thong",
+        "ultralow_rosegold_foil_micro_string",
+        "ultralow_cobalt_sheer_oring_micro",
+        "ultralow_obsidian_swissdot_sheer_cheekini",
+        "ultralow_terracotta_voile_openside_brazilian"
       ],
       "sceneries": [
         "maribaya_springs",
@@ -4318,7 +4473,17 @@
         "obsidian_mesh_bustier_tanga_thong_set",
         "champagne_lace_halter_vstring_set",
         "bordeaux_velvet_keyhole_thong_set",
-        "ivory_pearl_strap_open_side_thong_set"
+        "ivory_pearl_strap_open_side_thong_set",
+        "ultralow_noir_tulle_satin_gstring",
+        "ultralow_champagne_filigree_ring_gstring",
+        "ultralow_blush_organza_pearl_gstring",
+        "ultralow_ivory_guipure_highcut_vstring",
+        "ultralow_espresso_lace_crisscross_thong",
+        "ultralow_onyx_wetlook_harness_thong",
+        "ultralow_rosegold_foil_micro_string",
+        "ultralow_cobalt_sheer_oring_micro",
+        "ultralow_obsidian_swissdot_sheer_cheekini",
+        "ultralow_terracotta_voile_openside_brazilian"
       ],
       "sceneries": [
         "attic_skylight",
@@ -5055,6 +5220,100 @@
         "soft_studio",
         "golden_hour_backlight_flare",
         "monsoon_rainy_overcast"
+      ]
+    },
+    "vibe_ultralow_halfcup": {
+      "name": "👙 21. Ultra-Low Half-Cup Boudoir & Minimalist Straps",
+      "outfits": [
+        "ultralow_noir_tulle_satin_gstring",
+        "ultralow_champagne_filigree_ring_gstring",
+        "ultralow_blush_organza_pearl_gstring",
+        "ultralow_ivory_guipure_highcut_vstring",
+        "ultralow_espresso_lace_crisscross_thong",
+        "ultralow_onyx_wetlook_harness_thong",
+        "ultralow_rosegold_foil_micro_string",
+        "ultralow_cobalt_sheer_oring_micro",
+        "ultralow_obsidian_swissdot_sheer_cheekini",
+        "ultralow_terracotta_voile_openside_brazilian"
+      ],
+      "sceneries": [
+        "attic_skylight",
+        "attic_balcony",
+        "luxury_tokyo_penthouse",
+        "maribaya_springs",
+        "onsen_snow_springs",
+        "neutral_studio"
+      ],
+      "poses": [
+        "pose_lounging_sofa_barefoot",
+        "pose_balcony_golden_hour_stretch",
+        "pose_over_shoulder_glance",
+        "pose_ootd_mirror_selfie",
+        "pose_confident_standing",
+        "pose_hugging_knees_contemplative",
+        "pose_sensual_hair_nape_lift_arch",
+        "pose_sensual_hair_shoulder_sweep_trace",
+        "pose_sensual_hair_pillow_cascade_rake",
+        "pose_master_reference_sheet_hero_angles"
+      ],
+      "camera_angles": [
+        "full_body",
+        "medium_shot",
+        "angle_mirror_reflection",
+        "angle_three_quarter_profile",
+        "angle_golden_hour_rim_side",
+        "angle_back_view_walkaway",
+        "angle_high_selfie_plunging"
+      ],
+      "lightings": [
+        "chiaroscuro_candlelight",
+        "golden_hour_backlight_flare",
+        "sunset_amber",
+        "moonlit_celestial",
+        "soft_studio"
+      ]
+    },
+    "vibe_quartercup_open": {
+      "name": "🔓 22. Quarter-Cup Open-Shelf Boudoir (SDXL / Flux Lokal)",
+      "outfits": [
+        "quartercup_black_patent_strappy_gstring",
+        "quartercup_crimson_velvet_chain_thong",
+        "quartercup_ivory_chantilly_ribbon_thong",
+        "quartercup_sapphire_satin_double_strap_cheekini",
+        "quartercup_amethyst_mesh_oring_micro"
+      ],
+      "sceneries": [
+        "attic_skylight",
+        "luxury_tokyo_penthouse",
+        "onsen_snow_springs",
+        "neutral_studio"
+      ],
+      "poses": [
+        "pose_lounging_sofa_barefoot",
+        "pose_balcony_golden_hour_stretch",
+        "pose_over_shoulder_glance",
+        "pose_ootd_mirror_selfie",
+        "pose_confident_standing",
+        "pose_hugging_knees_contemplative",
+        "pose_sensual_hair_nape_lift_arch",
+        "pose_sensual_hair_shoulder_sweep_trace",
+        "pose_sensual_hair_pillow_cascade_rake"
+      ],
+      "camera_angles": [
+        "full_body",
+        "medium_shot",
+        "angle_mirror_reflection",
+        "angle_three_quarter_profile",
+        "angle_golden_hour_rim_side",
+        "angle_back_view_walkaway",
+        "angle_high_selfie_plunging"
+      ],
+      "lightings": [
+        "chiaroscuro_candlelight",
+        "golden_hour_backlight_flare",
+        "sunset_amber",
+        "moonlit_celestial",
+        "soft_studio"
       ]
     }
   },
