@@ -73,9 +73,9 @@
   ],
   "outfit_categories": {
     "all": {
-      "name": "🌟 Seluruh Katalog Busana (197 Outfits - Full Catalog)",
-      "badge": "Full Catalog (197)",
-      "desc": "Menguji seluruh 197 busana yang tersedia secara komparatif dari outfit #1 sampai #197."
+      "name": "🌟 Seluruh Katalog Busana (207 Outfits - Full Catalog)",
+      "badge": "Full Catalog (207)",
+      "desc": "Menguji seluruh 207 busana yang tersedia secara komparatif dari outfit #1 sampai #207."
     },
     "casual_sensual": {
       "name": "👕 Koleksi Kasual Sehari-hari Fitted & Sensual (10 Outfits)",
@@ -98,9 +98,9 @@
       "desc": "22 busana tertutup penuh (leher, lengan panjang, & betis tertutup — 12 koleksi modest baru + 10 busana kanon/adat/cosplay hijab-ready)."
     },
     "canon_bumimart": {
-      "name": "🏪 Koleksi Kanon & Variasi BumiMart (21 Outfits)",
-      "badge": "Kanon & BumiMart (21)",
-      "desc": "Seragam resmi, outfit kanon harian Aluna di Bandung, dan 10 variasi modern kasir/barista BumiMart."
+      "name": "🏪 Koleksi Kanon & Variasi BumiMart (31 Outfits)",
+      "badge": "Kanon & BumiMart (31)",
+      "desc": "Seragam resmi, outfit kanon harian Aluna di Bandung, 10 variasi modern kasir/barista BumiMart (#87–#96), serta 10 variasi ritel, kasir & barista Pojok Bumi fitted sensual (#198–#207)."
     },
     "retail_noname": {
       "name": "🛒 Koleksi Seragam Kasir Minimarket No-Name (5 Outfits)",
@@ -1955,6 +1955,96 @@
       "modest_compatible": false,
       "backless_openback": false,
       "extra": null
+    },
+    {
+      "id": "bumimart_roastery_henley_crossback_apron",
+      "name": "198. [BumiMart] Pojok Bumi Roastery Henley, Cross-Back Apron & Slit Denim Midi",
+      "prompt_text": "A sensual fitted BumiMart Pojok Bumi specialty barista outfit: a form-fitting ivory-white fine-ribbed three-quarter sleeve Henley top with three top chest buttons left casually undone into a clean plunging neckline and a tiny enamel 'B' collar pin; layered beneath a waist-cinching espresso-brown canvas 'Pojok Bumi' cross-back barista apron tied snugly around her narrow waist with a magnetic acrylic nametag reading 'ALUNA'; paired with a high-waisted black denim midi skirt featuring a crisp center-front thigh slit and sleek low-heel black leather ankle boots.",
+      "category": "canon_bumimart",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "bumimart_matcha_keyhole_obi_apron",
+      "name": "199. [BumiMart] Pojok Bumi Matcha Mandarin-Keyhole Top, Wrap Midi & Obi Half-Apron",
+      "prompt_text": "A chic BumiMart Pojok Bumi tea-bar barista uniform: a form-fitting sleeveless pastel-teal ribbed knit top featuring a structured mandarin collar with a vertical chest keyhole cutout and subtle 'B' shoulder embroidery; cinched at the natural waist by a cream-canvas wide obi-style half-apron embroidered with 'Pojok Bumi' and an acrylic 'ALUNA' nametag; paired with a charcoal-gray cotton-linen asymmetric wrap midi skirt revealing a graceful leg flash and warm cream suede platform mules.",
+      "category": "canon_bumimart",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "bumimart_nightshift_halter_waistcoat_barista",
+      "name": "200. [BumiMart] Night Shift Barista Halter Waistcoat, Sheer Sleeves & Cigarette Pants",
+      "prompt_text": "A sleek late-night BumiMart 24H espresso bar outfit: a tailored black halter-neck buttoned retail waistcoat piped in pastel teal with BumiMart chest embroidery and a magnetic 'ALUNA' nametag, layered over a skin-tight sheer black mesh long-sleeve base; finished with a short espresso-brown utility half-apron holding a coffee thermometer and pen, high-waisted fitted black cigarette trousers, and pointed-toe black low-heel pumps.",
+      "category": "canon_bumimart",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "bumimart_bakery_square_corset_apron",
+      "name": "201. [BumiMart] Bakery Corner Square-Neck Puff Top, Lace-Up Corset Apron & Espresso Mini",
+      "prompt_text": "A charming yet sensual BumiMart fresh bakery counter outfit: a fitted ivory-white stretch cotton-poplin top with a wide square neckline framing her collarbone, soft short puff sleeves, and an acrylic 'ALUNA' nametag on the left chest; cinched tightly around her hourglass waist by an espresso-brown canvas half-apron featuring a pastel-teal-trimmed lace-up corset waist panel and an enamel 'Pojok Bumi' pin; paired with a fitted espresso A-line pleated mini skirt and polished black leather Mary-Jane block-heel shoes.",
+      "category": "canon_bumimart",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "bumimart_express_zip_polo_cargo_scanner",
+      "name": "202. [BumiMart] Express Self-Checkout Zip Polo Bodysuit, Cargo Mini & Scanner Belt",
+      "prompt_text": "A sharp modern BumiMart express checkout cashier outfit: a sleek pastel-teal sleeveless stretch-nylon polo bodysuit with a crisp ivory collar, a front metal zipper worn partially unzipped into a neat plunging V-neckline, and embroidered 'B' chest crest; paired with a high-waisted black cotton-twill utility cargo mini skirt with subtle side hem slits, an espresso utility hip belt holding a cordless barcode scanner alongside a clear BumiMart 'ALUNA' staff lanyard, and clean white leather court sneakers.",
+      "category": "canon_bumimart",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "bumimart_flagship_oneshoulder_vest_scarf",
+      "name": "203. [BumiMart] Flagship Supervisor One-Shoulder Vest, Toska Neck Scarf & Slit Pencil",
+      "prompt_text": "An elevated BumiMart flagship store supervisor ensemble: a sculpted charcoal-black sleeveless asymmetric one-shoulder tailored retail vest with pastel-teal edge piping exposing one bare porcelain shoulder, paired with a petite pastel-teal silk neck ribbon scarf and a gleaming 'ALUNA' nametag on the left chest; tucked into a high-waisted black knee-length pencil skirt with a daring thigh-high side slit and cream pointed-toe slingback heels.",
+      "category": "canon_bumimart",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "bumimart_garden_sweetheart_denim_apron_dress",
+      "name": "204. [BumiMart] Fresh Corner Sweetheart Ribbed Tank & Open-Back Denim Apron Dress",
+      "prompt_text": "A warm botanical-corner BumiMart cashier look: a fitted pastel-teal fine-ribbed sweetheart-neck tank top layered beneath a sleeveless washed-indigo denim midi wrap apron dress featuring open-back crisscross tie straps, embroidered 'BumiMart' chest lettering, an acrylic 'ALUNA' badge, and a clean center-front walking slit revealing her legs; finished with lace-up rich brown leather ankle boots.",
+      "category": "canon_bumimart",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "bumimart_lifestyle_coldshoulder_houndstooth_apron",
+      "name": "205. [BumiMart] Lifestyle Corner Cold-Shoulder Turtleneck, Houndstooth Apron & Sheer Skort",
+      "prompt_text": "A stylish BumiMart lifestyle-corner clerk uniform: a form-fitting black ribbed knit long-sleeve turtleneck sweater featuring seductive cold-shoulder cutouts exposing both shoulders; paired with a black pleated mini skort worn over ultra-sheer black nylon tights, a waist-cinching micro-houndstooth canvas half-apron trimmed in pastel teal with a magnetic 'ALUNA' nametag, and chunky black leather loafers.",
+      "category": "canon_bumimart",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "bumimart_drivethru_cutout_bodysuit_leather_apron",
+      "name": "206. [BumiMart] Pojok Bumi Drive-Thru Cutout Bodysuit, Straight Jeans & Leather Apron",
+      "prompt_text": "A dynamic BumiMart Pojok Bumi drive-thru barista uniform: a form-fitting espresso-brown stretch-cotton long-sleeve bodysuit featuring an asymmetric collarbone cutout above the left chest with a 'Pojok Bumi' enamel pin and 'ALUNA' badge; layered with a matte-black faux-leather utility half-apron embossed with the 'B' logo carrying a clipped barista towel and pen, tucked into high-waisted dark-indigo slim-straight jeans and sleek black athletic running sneakers.",
+      "category": "canon_bumimart",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
+    },
+    {
+      "id": "bumimart_gelato_offshoulder_polo_gingham_apron",
+      "name": "207. [BumiMart] Pop-Up Gelato Off-Shoulder Knit Polo, Gingham Tie-Apron & Ivory Flared Mini",
+      "prompt_text": "A playful weekend BumiMart gelato pop-up cashier uniform: a cropped pastel-teal stretch-knit polo top with an ivory folded collar pulled softly off both shoulders into an alluring off-shoulder silhouette with two top buttons undone and subtle 'B' embroidery; paired with a fitted ivory-white stretch-cotton flared mini skirt, a white-and-espresso micro-gingham mini waist apron tied with a neat waist bow displaying an acrylic 'ALUNA' badge, and crisp white canvas slip-on shoes.",
+      "category": "canon_bumimart",
+      "modest_compatible": false,
+      "backless_openback": false,
+      "extra": null
     }
   ],
   "sceneries": [
@@ -3722,6 +3812,16 @@
         "bumimart_ribbed_baby_tee_lowrise_skort",
         "bumimart_bodysuit_barista_slit_skirt",
         "bumimart_nightshift_cutout_mini_dress",
+        "bumimart_roastery_henley_crossback_apron",
+        "bumimart_matcha_keyhole_obi_apron",
+        "bumimart_nightshift_halter_waistcoat_barista",
+        "bumimart_bakery_square_corset_apron",
+        "bumimart_express_zip_polo_cargo_scanner",
+        "bumimart_flagship_oneshoulder_vest_scarf",
+        "bumimart_garden_sweetheart_denim_apron_dress",
+        "bumimart_lifestyle_coldshoulder_houndstooth_apron",
+        "bumimart_drivethru_cutout_bodysuit_leather_apron",
+        "bumimart_gelato_offshoulder_polo_gingham_apron",
         "retail_noname_konbini_knit",
         "retail_noname_zip_vest_pencil",
         "retail_noname_ringer_apron_bermuda",
@@ -3899,7 +3999,17 @@
         "casual_sensual_moss_twist_midi_dress",
         "casual_sensual_onyx_zip_polo_parachute",
         "casual_sensual_burgundy_wrap_coated_jeans",
-        "casual_sensual_mocha_oneshoulder_corduroy_skirt"
+        "casual_sensual_mocha_oneshoulder_corduroy_skirt",
+        "bumimart_roastery_henley_crossback_apron",
+        "bumimart_matcha_keyhole_obi_apron",
+        "bumimart_nightshift_halter_waistcoat_barista",
+        "bumimart_bakery_square_corset_apron",
+        "bumimart_express_zip_polo_cargo_scanner",
+        "bumimart_flagship_oneshoulder_vest_scarf",
+        "bumimart_garden_sweetheart_denim_apron_dress",
+        "bumimart_lifestyle_coldshoulder_houndstooth_apron",
+        "bumimart_drivethru_cutout_bodysuit_leather_apron",
+        "bumimart_gelato_offshoulder_polo_gingham_apron"
       ],
       "sceneries": [
         "dago_glass_cafe",
@@ -4033,6 +4143,11 @@
         "bumimart_corset_vest_leather_miniskirt",
         "bumimart_nightshift_cutout_mini_dress",
         "bumimart_bikini_apron_beachside_pop_up",
+        "bumimart_nightshift_halter_waistcoat_barista",
+        "bumimart_flagship_oneshoulder_vest_scarf",
+        "bumimart_garden_sweetheart_denim_apron_dress",
+        "bumimart_lifestyle_coldshoulder_houndstooth_apron",
+        "bumimart_gelato_offshoulder_polo_gingham_apron",
         "leaf_cutout_longsleeve_micro_dress",
         "bikini_seafoam_gold_backless_crochet",
         "cosplay_jessica_divine_bustier",

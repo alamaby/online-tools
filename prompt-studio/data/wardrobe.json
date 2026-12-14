@@ -4488,6 +4488,197 @@
       "default_color_id": "amethyst_plum",
       "color_template": "a structured true open-cup quarter-cup shelf underwire bra in {color} sheer mesh covering only the bottom quarter of the bust, joined at the center bridge by a polished rose-gold O-ring leaving the upper bust openly exposed",
       "id_name_template": "Bra Quarter-Cup O-Ring ({color_id})"
+    },
+    {
+      "id": "outer_top_bumimart_ivory_plunging_henley",
+      "name": "185. [BumiMart] Henley Rajut Putih Gading 3 Kancing Terbuka & Pin 'B' (Outfit 198)",
+      "category": "outer_top",
+      "description": "Henley rajut halus berusuk putih gading lengan 3/4 dengan 3 kancing dada atas terbuka membentuk V rendah dan pin enamel 'B'.",
+      "prompt_fragment": "a form-fitting ivory-white fine-ribbed three-quarter sleeve Henley top with three top chest buttons left casually undone into a clean plunging neckline and a tiny enamel 'B' collar pin",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "barista",
+        "henley",
+        "fitted"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_bumimart_toska_mandarin_keyhole",
+      "name": "186. [BumiMart] Rajut Toska Mandarin-Keyhole Tanpa Lengan & Bordir 'B' (Outfit 199)",
+      "category": "outer_top",
+      "description": "Atasan rajut halus tanpa lengan warna toska pastel berkerah mandarin dengan celah keyhole vertikal di dada atas & bordir 'B'.",
+      "prompt_fragment": "a form-fitting sleeveless pastel-teal ribbed knit top featuring a structured mandarin collar with a vertical chest keyhole cutout and subtle 'B' shoulder embroidery",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "barista",
+        "keyhole",
+        "fitted"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_bumimart_halter_waistcoat_sheer_base",
+      "name": "187. [BumiMart] Rompi Waistcoat Halter Lis Toska & Dalaman Sheer Mesh Hitam (Outfit 200)",
+      "category": "outer_top",
+      "description": "Rompi waistcoat hitam berlis toska pastel potongan halter berkancing depan di atas dalaman sheer black mesh berlengan panjang pas kulit dengan nametag ALUNA.",
+      "prompt_fragment": "a tailored black halter-neck buttoned retail waistcoat piped in pastel teal with BumiMart chest embroidery and a magnetic 'ALUNA' nametag, layered over a skin-tight sheer black mesh long-sleeve base",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "barista",
+        "nightshift",
+        "waistcoat",
+        "sheer"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_bumimart_ivory_square_puff_top",
+      "name": "188. [BumiMart] Atasan Square-Neck Puff Sleeve Putih Gading & Nametag ALUNA (Outfit 201)",
+      "category": "outer_top",
+      "description": "Atasan katun-poplin elastis putih gading berkerah kotak lebar membingkai tulang selangka dengan lengan pendek puff lembut & nametag ALUNA.",
+      "prompt_fragment": "a fitted ivory-white stretch cotton-poplin top with a wide square neckline framing her collarbone, soft short puff sleeves, and an acrylic 'ALUNA' nametag on the left chest",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "bakery",
+        "square_neck",
+        "fitted"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_bumimart_toska_zip_polo_bodysuit",
+      "name": "189. [BumiMart] Bodysuit Polo Zip-Plunge Tanpa Lengan Toska Pastel (Outfit 202)",
+      "category": "outer_top",
+      "description": "Bodysuit polo nilon-stretch tanpa lengan toska pastel berkerah putih gading dengan ritsleting logam depan V-neck & logo 'B'.",
+      "prompt_fragment": "a sleek pastel-teal sleeveless stretch-nylon polo bodysuit with a crisp ivory collar, a front metal zipper worn partially unzipped into a neat plunging V-neckline, and embroidered 'B' chest crest",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "bodysuit",
+        "zip",
+        "fitted"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_bumimart_charcoal_oneshoulder_vest",
+      "name": "190. [BumiMart] Rompi One-Shoulder Hitam Arang, Syal Pita Toska & Nametag ALUNA (Outfit 203)",
+      "category": "outer_top",
+      "description": "Rompi ritel asimetris one-shoulder hitam arang berlis toska pastel dipadu syal pita sutra toska tipis di leher & nametag ALUNA.",
+      "prompt_fragment": "a sculpted charcoal-black sleeveless asymmetric one-shoulder tailored retail vest with pastel-teal edge piping exposing one bare porcelain shoulder, paired with a petite pastel-teal silk neck ribbon scarf and a gleaming 'ALUNA' nametag on the left chest",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "supervisor",
+        "one_shoulder",
+        "fitted"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_bumimart_toska_sweetheart_ribbed_tank",
+      "name": "191. [BumiMart] Tank Rajut Berusuk Kerah Sweetheart Toska Pastel (Outfit 204)",
+      "category": "outer_top",
+      "description": "Tank rajut berusuk warna toska pastel berkerah sweetheart pas badan untuk dipadukan dengan gaun apron kerja denim.",
+      "prompt_fragment": "a fitted pastel-teal fine-ribbed sweetheart-neck tank top",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "sweetheart",
+        "tank",
+        "fitted"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_bumimart_black_coldshoulder_turtleneck",
+      "name": "192. [BumiMart] Rajut Ribbed Turtleneck Cold-Shoulder Hitam Lengan Panjang (Outfit 205)",
+      "category": "outer_top",
+      "description": "Atasan rajut ribbed hitam lengan panjang berkerah turtleneck dengan cutout terbuka di kedua bahu.",
+      "prompt_fragment": "a form-fitting black ribbed knit long-sleeve turtleneck sweater featuring seductive cold-shoulder cutouts exposing both shoulders",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "cold_shoulder",
+        "turtleneck",
+        "fitted"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_bumimart_espresso_cutout_bodysuit",
+      "name": "193. [BumiMart] Bodysuit Lengan Panjang Collarbone Cutout Espresso & Badge Pojok Bumi (Outfit 206)",
+      "category": "outer_top",
+      "description": "Bodysuit katun lengan panjang cokelat espresso dengan collarbone cutout asimetris di dada kiri serta pin Pojok Bumi & ALUNA.",
+      "prompt_fragment": "a form-fitting espresso-brown stretch-cotton long-sleeve bodysuit featuring an asymmetric collarbone cutout above the left chest with a 'Pojok Bumi' enamel pin and 'ALUNA' badge",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "barista",
+        "bodysuit",
+        "cutout"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_bumimart_toska_offshoulder_cropped_polo",
+      "name": "194. [BumiMart] Polo Rajut Cropped Off-Shoulder Toska Kerah Gading & Bordir 'B' (Outfit 207)",
+      "category": "outer_top",
+      "description": "Atasan rajut polo cropped toska pastel kerah putih gading yang ditarik turun menjadi off-shoulder dengan 2 kancing terbuka.",
+      "prompt_fragment": "a cropped pastel-teal stretch-knit polo top with an ivory folded collar pulled softly off both shoulders into an alluring off-shoulder silhouette with two top buttons undone and subtle 'B' embroidery",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "off_shoulder",
+        "polo",
+        "cropped"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
     }
   ],
   "inner_bottoms": [
@@ -8127,6 +8318,193 @@
       "default_color_id": "amethyst_plum",
       "color_template": "matching {color} micro bikini bottoms featuring criss-cross hip straps threaded through miniature rose-gold O-rings",
       "id_name_template": "Micro Bikini Tali Silang O-Ring ({color_id})"
+    },
+    {
+      "id": "outer_bottom_bumimart_slit_black_denim_midi",
+      "name": "142. [BumiMart] Rok Midi Denim Hitam High-Waist Belahan Depan (Outfit 198)",
+      "category": "outer_bottom",
+      "description": "Rok midi denim hitam high-waist dengan belahan tengah depan tinggi hingga tengah paha.",
+      "prompt_fragment": "a high-waisted black denim midi skirt featuring a crisp center-front thigh slit",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "denim",
+        "midi_skirt",
+        "slit"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_bumimart_charcoal_wrap_midi",
+      "name": "143. [BumiMart] Rok Lilit Midi Katun-Linen Abu Arang Asimetris (Outfit 199)",
+      "category": "outer_bottom",
+      "description": "Rok lilit midi katun-linen abu arang berpotongan asimetris yang membuka sedikit paha saat melangkah.",
+      "prompt_fragment": "a charcoal-gray cotton-linen asymmetric wrap midi skirt revealing a graceful leg flash",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "wrap_skirt",
+        "midi_skirt"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_bumimart_black_cigarette_trousers",
+      "name": "144. [BumiMart] Celana Panjang Cigarette Hitam High-Waist Pas Betis (Outfit 200)",
+      "category": "outer_bottom",
+      "description": "Celana panjang tailored cigarette hitam high-waist yang membentuk kontur pinggul dan tungkai dengan rapi.",
+      "prompt_fragment": "high-waisted fitted black cigarette trousers sculpting her hips and legs cleanly",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "trousers",
+        "cigarette",
+        "nightshift"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_bumimart_espresso_pleated_mini",
+      "name": "145. [BumiMart] Rok Mini Lipit A-Line Cokelat Espresso Pas Pinggul (Outfit 201)",
+      "category": "outer_bottom",
+      "description": "Rok mini lipit A-line warna cokelat espresso berpinggang pas memeluk pinggul.",
+      "prompt_fragment": "a fitted espresso-brown A-line pleated mini skirt hugging her hips",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "bakery",
+        "miniskirt",
+        "pleated"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_bumimart_black_cargo_miniskirt",
+      "name": "146. [BumiMart] Rok Mini Kargo Katun Twill Hitam Belahan Samping (Outfit 202)",
+      "category": "outer_bottom",
+      "description": "Rok mini kargo katun twill hitam high-waist dengan saku utilitas dan belahan keliman samping pendek.",
+      "prompt_fragment": "a high-waisted black cotton-twill utility cargo mini skirt with subtle side hem slits",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "cargo",
+        "miniskirt"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_bumimart_highslit_pencil_midi",
+      "name": "147. [BumiMart] Rok Pensil Hitam Selutut Belahan Samping Tinggi (Outfit 203)",
+      "category": "outer_bottom",
+      "description": "Rok pensil hitam high-waist sepanjang lutut dengan belahan samping tinggi hingga tengah paha.",
+      "prompt_fragment": "a high-waisted black knee-length pencil skirt with a daring thigh-high side slit",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "supervisor",
+        "pencil_skirt",
+        "slit"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_bumimart_indigo_frontslit_midi",
+      "name": "148. [BumiMart] Rok Midi Denim Washed-Indigo Belahan Tengah Depan (Outfit 204)",
+      "category": "outer_bottom",
+      "description": "Rok midi denim washed-indigo dari gaun apron kerja dengan belahan tengah depan yang menyingkap tungkai.",
+      "prompt_fragment": "a washed-indigo denim midi wrap skirt featuring a clean center-front walking slit revealing her legs",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "denim",
+        "midi_skirt",
+        "slit"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_bumimart_pleated_skort_tights",
+      "name": "149. [BumiMart] Skort Mini Lipit Hitam & Stoking Nilon Sheer (Outfit 205)",
+      "category": "outer_bottom",
+      "description": "Rok celana mini (skort) lipit hitam di atas paha dipadu stoking nilon hitam tipis ultra-sheer.",
+      "prompt_fragment": "a black pleated mini skort worn over ultra-sheer black nylon tights",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "skort",
+        "tights",
+        "sheer"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_bumimart_darkindigo_straight_jeans",
+      "name": "150. [BumiMart] Jeans Slim-Straight Dark Indigo High-Waist (Outfit 206)",
+      "category": "outer_bottom",
+      "description": "Celana jeans denim dark-indigo high-waist berpotongan slim-straight yang memeluk pinggul & paha rapi.",
+      "prompt_fragment": "high-waisted dark-indigo slim-straight jeans hugging her hips cleanly",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "jeans",
+        "denim"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_bumimart_ivory_flared_miniskirt",
+      "name": "151. [BumiMart] Rok Mini Flared Katun Stretch Putih Gading (Outfit 207)",
+      "category": "outer_bottom",
+      "description": "Rok mini flared katun stretch putih gading pas pinggul untuk pop-up dessert BumiMart.",
+      "prompt_fragment": "a fitted ivory-white stretch-cotton flared mini skirt",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "miniskirt",
+        "flared",
+        "ivory"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
     }
   ],
   "layer_accessories": [
@@ -9414,6 +9792,173 @@
       "default_color_id": null,
       "color_template": null,
       "id_name_template": null
+    },
+    {
+      "id": "layer_bumimart_pojokbumi_crossback_apron",
+      "name": "73. [BumiMart] Celemek Kanvas Espresso Cross-Back Pojok Bumi & Nametag ALUNA (Outfit 198)",
+      "category": "layer_accessory",
+      "description": "Celemek penuh kanvas cokelat espresso Pojok Bumi bertali silang kulit belakang yang mengikat ketat pinggang & nametag ALUNA.",
+      "prompt_fragment": "a waist-cinching espresso-brown canvas 'Pojok Bumi' cross-back barista apron tied snugly around her narrow waist with a magnetic acrylic nametag reading 'ALUNA'",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "barista",
+        "apron"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "layer_bumimart_cream_obi_apron",
+      "name": "74. [BumiMart] Half-Apron Obi Kanvas Krem Bordir Pojok Bumi & ALUNA (Outfit 199)",
+      "category": "layer_accessory",
+      "description": "Half-apron kanvas krem-gading berpotongan obi lebar mengunci pinggang jam pasir dengan bordir Pojok Bumi & nametag ALUNA.",
+      "prompt_fragment": "a cream-canvas wide obi-style half-apron embroidered with 'Pojok Bumi' and an acrylic 'ALUNA' nametag cinching her narrow waist",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "barista",
+        "apron",
+        "obi"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "layer_bumimart_espresso_pocket_half_apron",
+      "name": "75. [BumiMart] Half-Apron Utilitas Espresso Termometer Kopi & Pena (Outfit 200)",
+      "category": "layer_accessory",
+      "description": "Half-apron pendek cokelat espresso berwadah termometer kopi dan pena untuk barista shift malam 24 jam.",
+      "prompt_fragment": "a short espresso-brown utility half-apron holding a coffee thermometer and pen",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "barista",
+        "apron",
+        "nightshift"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "layer_bumimart_corset_laceup_apron",
+      "name": "76. [BumiMart] Half-Apron Korset Lace-Up Espresso Lis Toska & Pin Pojok Bumi (Outfit 201)",
+      "category": "layer_accessory",
+      "description": "Half-apron kanvas espresso berdesain lace-up corset waist berlis toska pastel & enamel pin Pojok Bumi.",
+      "prompt_fragment": "an espresso-brown canvas half-apron featuring a pastel-teal-trimmed lace-up corset waist panel and an enamel 'Pojok Bumi' pin cinching her hourglass waist",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "bakery",
+        "apron",
+        "corset"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "layer_bumimart_scanner_utility_belt",
+      "name": "77. [BumiMart] Sabuk Utilitas Espresso Barcode Scanner & Lanyard ALUNA (Outfit 202)",
+      "category": "layer_accessory",
+      "description": "Sabuk utilitas pinggul espresso bersarung wireless barcode scanner & lanyard ID BumiMart bertuliskan ALUNA.",
+      "prompt_fragment": "an espresso utility hip belt holding a cordless barcode scanner alongside a clear BumiMart 'ALUNA' staff lanyard",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "belt",
+        "scanner"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "layer_bumimart_indigo_denim_openback_apron",
+      "name": "78. [BumiMart] Apron Kerja Denim Indigo Punggung Silang Terbuka & ALUNA (Outfit 204)",
+      "category": "layer_accessory",
+      "description": "Apron kerja denim washed-indigo bertali silang terbuka di punggung berbordir BumiMart & nametag ALUNA.",
+      "prompt_fragment": "a washed-indigo denim work apron bodice featuring open-back crisscross tie straps, embroidered 'BumiMart' chest lettering, and an acrylic 'ALUNA' badge",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "apron",
+        "denim",
+        "open_back"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "layer_bumimart_houndstooth_waist_apron",
+      "name": "79. [BumiMart] Half-Apron Micro-Houndstooth Lis Toska & Nametag ALUNA (Outfit 205)",
+      "category": "layer_accessory",
+      "description": "Half-apron kanvas motif micro-houndstooth hitam-abu berpiping toska pastel & nametag magnetik ALUNA.",
+      "prompt_fragment": "a waist-cinching micro-houndstooth canvas half-apron trimmed in pastel teal with a magnetic 'ALUNA' nametag",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "apron",
+        "houndstooth"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "layer_bumimart_matte_leather_tool_apron",
+      "name": "80. [BumiMart] Half-Apron Kulit Matte Hitam Embos 'B' & Lap Barista (Outfit 206)",
+      "category": "layer_accessory",
+      "description": "Half-apron kulit sintetis hitam matte berembos logo 'B' dengan karabiner lap barista dan pena.",
+      "prompt_fragment": "a matte-black faux-leather utility half-apron embossed with the 'B' logo carrying a clipped barista towel and pen",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "barista",
+        "apron",
+        "leather"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "layer_bumimart_gingham_tie_apron",
+      "name": "81. [BumiMart] Mini Waist Apron Micro-Gingham Espresso & Nametag ALUNA (Outfit 207)",
+      "category": "layer_accessory",
+      "description": "Apron pinggang mini motif micro-gingham putih-espresso berikat pita di pinggang & nametag akrilik ALUNA.",
+      "prompt_fragment": "a white-and-espresso micro-gingham mini waist apron tied with a neat waist bow displaying an acrylic 'ALUNA' badge",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "apron",
+        "gingham"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
     }
   ],
   "footwear": [
@@ -10330,6 +10875,43 @@
         "loafers",
         "suede",
         "everyday"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "footwear_bumimart_mary_jane_heels",
+      "name": "53. [BumiMart] Sepatu Mary-Jane Kulit Hitam Hak Balok (Outfit 201)",
+      "category": "footwear",
+      "description": "Sepatu Mary-Jane kulit hitam mengilap bertali punggung kaki dengan hak balok rendah nyaman untuk kasir bakery.",
+      "prompt_fragment": "polished black leather Mary-Jane block-heel shoes",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "bakery",
+        "heels",
+        "mary_jane"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "footwear_bumimart_chunky_black_loafers",
+      "name": "54. [BumiMart] Sepatu Loafer Kulit Hitam Sol Chunky (Outfit 205)",
+      "category": "footwear",
+      "description": "Sepatu loafer kulit hitam bersol lug chunky bergaya lifestyle clerk modern.",
+      "prompt_fragment": "chunky black leather loafers",
+      "is_one_piece": false,
+      "style_tags": [
+        "retail",
+        "bumimart",
+        "loafers",
+        "chunky"
       ],
       "color_palette": null,
       "default_color_id": null,
@@ -12953,6 +13535,146 @@
         "outer_bottom": "outer_bottom_quartercup_amethyst_oring_micro",
         "layer_accessory": null,
         "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_bumimart_roastery_henley_crossback_apron",
+      "name": "188. [BumiMart] Pojok Bumi Roastery Henley, Cross-Back Apron & Slit Denim Midi (Outfit 198)",
+      "description": "Henley putih gading 3 kancing terbuka + apron Pojok Bumi tali silang ketat + rok midi denim belahan depan + ankle boots.",
+      "slots": {
+        "inner_top": "inner_top_onyx_balconette",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_bumimart_ivory_plunging_henley",
+        "outer_bottom": "outer_bottom_bumimart_slit_black_denim_midi",
+        "layer_accessory": "layer_bumimart_pojokbumi_crossback_apron",
+        "footwear": "footwear_dago_ankle_boots",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_bumimart_matcha_keyhole_obi_apron",
+      "name": "189. [BumiMart] Pojok Bumi Matcha Mandarin-Keyhole, Wrap Midi & Obi Half-Apron (Outfit 199)",
+      "description": "Rajut toska mandarin keyhole + half-apron obi krem Pojok Bumi + rok lilit midi arang + suede mules.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_bumimart_toska_mandarin_keyhole",
+        "outer_bottom": "outer_bottom_bumimart_charcoal_wrap_midi",
+        "layer_accessory": "layer_bumimart_cream_obi_apron",
+        "footwear": "footwear_casual_cream_suede_mules",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_bumimart_nightshift_halter_waistcoat_barista",
+      "name": "190. [BumiMart] Night Shift Barista Halter Waistcoat, Sheer Sleeves & Cigarette Pants (Outfit 200)",
+      "description": "Waistcoat halter hitam lis toska & sheer mesh + half-apron utilitas espresso + celana cigarette hitam + pumps.",
+      "slots": {
+        "inner_top": "inner_top_onyx_balconette",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_bumimart_halter_waistcoat_sheer_base",
+        "outer_bottom": "outer_bottom_bumimart_black_cigarette_trousers",
+        "layer_accessory": "layer_bumimart_espresso_pocket_half_apron",
+        "footwear": "footwear_black_stiletto_pumps",
+        "inner_visibility": "subtle"
+      }
+    },
+    {
+      "id": "recipe_bumimart_bakery_square_corset_apron",
+      "name": "191. [BumiMart] Bakery Corner Square-Neck Puff Top, Lace-Up Corset Apron & Mini (Outfit 201)",
+      "description": "Atasan square-neck puff putih gading + half-apron korset lace-up espresso lis toska + rok mini lipit espresso + Mary-Jane.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_bumimart_ivory_square_puff_top",
+        "outer_bottom": "outer_bottom_bumimart_espresso_pleated_mini",
+        "layer_accessory": "layer_bumimart_corset_laceup_apron",
+        "footwear": "footwear_bumimart_mary_jane_heels",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_bumimart_express_zip_polo_cargo_scanner",
+      "name": "192. [BumiMart] Express Zip Polo Bodysuit, Cargo Mini & Scanner Belt (Outfit 202)",
+      "description": "Bodysuit zip-polo toska kerah gading + rok mini kargo hitam + sabuk scanner espresso & lanyard + court sneakers.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_bumimart_toska_zip_polo_bodysuit",
+        "outer_bottom": "outer_bottom_bumimart_black_cargo_miniskirt",
+        "layer_accessory": "layer_bumimart_scanner_utility_belt",
+        "footwear": "footwear_retail_monochrome_court_sneakers",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_bumimart_flagship_oneshoulder_vest_scarf",
+      "name": "193. [BumiMart] Flagship Supervisor One-Shoulder Vest, Toska Scarf & Slit Pencil (Outfit 203)",
+      "description": "Rompi one-shoulder hitam arang lis toska & syal pita toska + rok pensil selutut belahan tinggi + slingback krem.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_black_lace_cheeky",
+        "outer_top": "outer_top_bumimart_charcoal_oneshoulder_vest",
+        "outer_bottom": "outer_bottom_bumimart_highslit_pencil_midi",
+        "layer_accessory": null,
+        "footwear": "footwear_biz_cream_pointed_slingbacks",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_bumimart_garden_sweetheart_denim_apron_dress",
+      "name": "194. [BumiMart] Fresh Corner Sweetheart Ribbed Tank & Open-Back Denim Apron Dress (Outfit 204)",
+      "description": "Tank sweetheart toska + apron kerja denim indigo punggung silang terbuka + rok midi belahan depan + ankle boots cokelat.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_bumimart_toska_sweetheart_ribbed_tank",
+        "outer_bottom": "outer_bottom_bumimart_indigo_frontslit_midi",
+        "layer_accessory": "layer_bumimart_indigo_denim_openback_apron",
+        "footwear": "footwear_cosplay_fern_brown_laceup_boots",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_bumimart_lifestyle_coldshoulder_houndstooth_apron",
+      "name": "195. [BumiMart] Lifestyle Corner Cold-Shoulder Turtleneck, Houndstooth Apron & Sheer Skort (Outfit 205)",
+      "description": "Turtleneck cold-shoulder hitam + skort lipit hitam & stoking sheer + half-apron houndstooth lis toska + chunky loafers.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_sheer_black_nylon_tights",
+        "outer_top": "outer_top_bumimart_black_coldshoulder_turtleneck",
+        "outer_bottom": "outer_bottom_bumimart_pleated_skort_tights",
+        "layer_accessory": "layer_bumimart_houndstooth_waist_apron",
+        "footwear": "footwear_bumimart_chunky_black_loafers",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_bumimart_drivethru_cutout_bodysuit_leather_apron",
+      "name": "196. [BumiMart] Pojok Bumi Drive-Thru Cutout Bodysuit, Straight Jeans & Leather Apron (Outfit 206)",
+      "description": "Bodysuit espresso collarbone cutout + jeans slim-straight dark indigo + half-apron kulit hitam embos 'B' + running sneakers.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_bumimart_espresso_cutout_bodysuit",
+        "outer_bottom": "outer_bottom_bumimart_darkindigo_straight_jeans",
+        "layer_accessory": "layer_bumimart_matte_leather_tool_apron",
+        "footwear": "footwear_sport_black_running_sneakers",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_bumimart_gelato_offshoulder_polo_gingham_apron",
+      "name": "197. [BumiMart] Pop-Up Gelato Off-Shoulder Knit Polo, Gingham Tie-Apron & Ivory Flared Mini (Outfit 207)",
+      "description": "Polo cropped off-shoulder toska kerah gading + rok flared putih gading + mini waist apron gingham espresso + slip-on putih.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_seamless_nude_boyshorts",
+        "outer_top": "outer_top_bumimart_toska_offshoulder_cropped_polo",
+        "outer_bottom": "outer_bottom_bumimart_ivory_flared_miniskirt",
+        "layer_accessory": "layer_bumimart_gingham_tie_apron",
+        "footwear": "footwear_retail_white_slipon_canvas",
         "inner_visibility": "hidden"
       }
     }
