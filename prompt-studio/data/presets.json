@@ -73,9 +73,9 @@
   ],
   "outfit_categories": {
     "all": {
-      "name": "🌟 Seluruh Katalog Busana (207 Outfits - Full Catalog)",
-      "badge": "Full Catalog (207)",
-      "desc": "Menguji seluruh 207 busana yang tersedia secara komparatif dari outfit #1 sampai #207."
+      "name": "🌟 Seluruh Katalog Busana (212 Outfits - Full Catalog)",
+      "badge": "Full Catalog (212)",
+      "desc": "Menguji seluruh 212 busana yang tersedia secara komparatif dari outfit #1 sampai #212."
     },
     "casual_sensual": {
       "name": "👕 Koleksi Kasual Sehari-hari Fitted & Sensual (10 Outfits)",
@@ -93,9 +93,9 @@
       "desc": "6 set light armor tempur magis Klan Arcana-Parahyangan yang fitted, sensual, menonjolkan Lunar Aperture, dan menjaga akses penuh 4 pusaka klan serta silat Maenpo."
     },
     "modest_hijab": {
-      "name": "🧕 Koleksi Modest & Hijab-Ready Fitted (22 Outfits)",
-      "badge": "Modest & Hijab (22)",
-      "desc": "22 busana tertutup penuh (leher, lengan panjang, & betis tertutup — 12 koleksi modest baru + 10 busana kanon/adat/cosplay hijab-ready)."
+      "name": "🧕 Koleksi Modest & Hijab-Ready Fitted (27 Outfits)",
+      "badge": "Modest & Hijab (27)",
+      "desc": "27 busana tertutup penuh (leher, lengan panjang, & betis tertutup — 12 koleksi modest harian/formal + 5 koleksi pantai modest + 10 busana kanon/adat/cosplay hijab-ready)."
     },
     "canon_bumimart": {
       "name": "🏪 Koleksi Kanon & Variasi BumiMart (31 Outfits)",
@@ -2045,6 +2045,61 @@
       "modest_compatible": false,
       "backless_openback": false,
       "extra": null
+    },
+    {
+      "id": "modest_beach_manset_legging_batwing_sheer",
+      "name": "208. [Modest Pantai] Manset & Legging Fitted dengan Outer Batwing Sheer Rajut",
+      "prompt_text": "A graceful modest hijab-ready beachwear ensemble layered for both shoreline comfort and sun protection: a form-fitting opaque warm cream-ivory nylon-spandex UV base top (manset) with a high closed mock-neck collar and full-length fitted sleeves covering her wrists completely, paired with sleek full-length opaque onyx-black stretch swim leggings extending cleanly over her calves down to the ankles; draped effortlessly underneath a breezy pearl-cream semi-sheer open-knit batwing beach cover-up cardigan fluttering softly in the sea breeze with a delicate sheer chiffon beach wrap tied loosely at one hip, barefoot on sunlit sand.",
+      "category": "modest_hijab",
+      "modest_compatible": true,
+      "backless_openback": false,
+      "extra": {
+        "modest_compatible": true
+      }
+    },
+    {
+      "id": "modest_beach_rashguard_swim_skirt_legging",
+      "name": "209. [Modest Pantai] Rashguard Half-Zip Fitted & Swim Skirt-Legging Sporty",
+      "prompt_text": "A sleek sporty modest hijab-ready swimwear set designed for active ocean waves: an opaque fitted deep midnight-navy and pastel-teal nylon-spandex UPF 50+ rashguard top with a concealed half-zip front zipped cleanly up to a high standing collar and full-length fitted long sleeves reaching the wrists with subtle thumbholes, paired with matching opaque full-length black swim leggings integrated with an attached knee-length modest A-line swim skirt covering her hips and upper legs cleanly; lightly layered with an open breezy ivory-white oversized linen beach kimono overshirt worn unbuttoned when stepping out of the water, barefoot.",
+      "category": "modest_hijab",
+      "modest_compatible": true,
+      "backless_openback": false,
+      "extra": {
+        "modest_compatible": true
+      }
+    },
+    {
+      "id": "modest_beach_manset_crinkle_palazzo_kimono",
+      "name": "210. [Modest Pantai] Manset Fitted, Kulot Palazzo Crinkle & Kimono Tropis",
+      "prompt_text": "An effortlessly chic modest resort beach-walk outfit built for golden-hour sea breezes: an opaque fitted warm vanilla-cream mock-neck long-sleeve base top covering her neck and wrists smoothly, tucked into fluid high-waisted sand-beige wide-leg crinkle-airflow palazzo trousers extending fully over her calves down to the ankles; layered beneath a flowing open-front long tropical botanical-print chiffon kimono duster in muted sage-green and warm sand tones fluttering gracefully around her silhouette, finished with minimalist cognac-brown leather flat slide sandals.",
+      "category": "modest_hijab",
+      "modest_compatible": true,
+      "backless_openback": false,
+      "extra": {
+        "modest_compatible": true
+      }
+    },
+    {
+      "id": "modest_beach_swimdress_belted_stirrup",
+      "name": "211. [Modest Pantai] Modest Swimdress Tunik Belted & Legging Stirrup",
+      "prompt_text": "A polished one-set modest hijab-ready swimdress ensemble crafted from quick-dry opaque emerald-teal polyamide-lycra: a mid-thigh-to-knee modest swim tunic featuring a fitted upper bodice with a high closed standing neckline, full-length fitted sleeves reaching cleanly to the wrists, and a matching self-fabric waist belt softly cinching her slender hourglass waist above a modest A-line flare that prevents clinging in the surf; paired with opaque jet-black full-length swim leggings equipped with sleek underfoot stirrup loops keeping the ankles securely covered, barefoot along the shoreline.",
+      "category": "modest_hijab",
+      "modest_compatible": true,
+      "backless_openback": false,
+      "extra": {
+        "modest_compatible": true
+      }
+    },
+    {
+      "id": "modest_beach_sundress_over_manset_legging",
+      "name": "212. [Modest Pantai] Wrap Sundress Tropis di Atas Manset & Legging Fitted",
+      "prompt_text": "A romantic tropical modest resort ensemble layering a breezy beach sundress over sleek full-coverage basics: an opaque fitted ivory-white long-sleeve mock-neck base layer top covering her neck and wrists completely, paired with full-length opaque warm camel-taupe fitted ankle leggings extending down over her calves; worn gracefully beneath a lightweight flowing terracotta-and-sand botanical-print rayon wrap sundress tied delicately at her narrow waist with its overlapping skirt panel safely lined over the leggings for full modest coverage, finished with minimalist cognac-brown leather flat slide sandals.",
+      "category": "modest_hijab",
+      "modest_compatible": true,
+      "backless_openback": false,
+      "extra": {
+        "modest_compatible": true
+      }
     }
   ],
   "sceneries": [
@@ -4985,7 +5040,12 @@
         "bikini_terracotta_sunset_crochet",
         "bikini_seafoam_gold_backless_crochet",
         "bumimart_bikini_apron_beachside_pop_up",
-        "bumimart_tied_front_shirt_denim_microshorts"
+        "bumimart_tied_front_shirt_denim_microshorts",
+        "modest_beach_manset_legging_batwing_sheer",
+        "modest_beach_rashguard_swim_skirt_legging",
+        "modest_beach_manset_crinkle_palazzo_kimono",
+        "modest_beach_swimdress_belted_stirrup",
+        "modest_beach_sundress_over_manset_legging"
       ],
       "sceneries": [
         "pantai_kuta_bali",
@@ -5116,6 +5176,11 @@
         "modest_kebaya_kartini_sunda_closed",
         "modest_champagne_satin_draped_dress",
         "modest_streetwear_leather_jacket_turtleneck",
+        "modest_beach_manset_legging_batwing_sheer",
+        "modest_beach_rashguard_swim_skirt_legging",
+        "modest_beach_manset_crinkle_palazzo_kimono",
+        "modest_beach_swimdress_belted_stirrup",
+        "modest_beach_sundress_over_manset_legging",
         "casual_dago",
         "kebaya_arcana",
         "adat_aceh_meukasah",

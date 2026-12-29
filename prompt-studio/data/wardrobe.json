@@ -4679,6 +4679,86 @@
       "default_color_id": null,
       "color_template": null,
       "id_name_template": null
+    },
+    {
+      "id": "outer_top_modest_beach_manset_fitted",
+      "name": "195. [Modest Pantai] Manset Renang Fitted Lengan Panjang Mock-Neck UPF (Outfit 208/210)",
+      "category": "outer_top",
+      "description": "Atasan manset renang nylon-spandex UPF tidak transparan pas badan, kerah mock-neck tinggi tertutup dan lengan panjang hingga pergelangan.",
+      "prompt_fragment": "a form-fitting opaque warm cream-ivory nylon-spandex UV base top (manset) with a high closed mock-neck collar and full-length fitted sleeves covering her wrists completely",
+      "is_one_piece": false,
+      "style_tags": [
+        "modest",
+        "hijab",
+        "beach",
+        "pantai",
+        "manset",
+        "fitted"
+      ],
+      "color_palette": "tailored_neutral",
+      "default_color_id": "cream_ivory",
+      "color_template": "a form-fitting opaque {color} nylon-spandex UV base top (manset) with a high closed mock-neck collar and full-length fitted sleeves covering her wrists completely",
+      "id_name_template": "Manset Renang Fitted Mock-Neck ({color_id})"
+    },
+    {
+      "id": "outer_top_modest_beach_rashguard_halfzip",
+      "name": "196. [Modest Pantai] Rashguard Half-Zip Lengan Panjang UPF 50+ Navy-Toska (Outfit 209)",
+      "category": "outer_top",
+      "description": "Atasan rashguard renang sporty UPF 50+ pas badan warna navy-toska dengan half-zip tertutup sampai leher dan lubang jempol halus.",
+      "prompt_fragment": "an opaque fitted deep midnight-navy and pastel-teal nylon-spandex UPF 50+ rashguard top with a concealed half-zip front zipped cleanly up to a high standing collar and full-length fitted long sleeves reaching the wrists with subtle thumbholes",
+      "is_one_piece": false,
+      "style_tags": [
+        "modest",
+        "hijab",
+        "beach",
+        "pantai",
+        "rashguard",
+        "sporty"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_modest_beach_belted_swimdress",
+      "name": "197. [Modest Pantai] Tunik Renang Swimdress Belted A-Line Emerald-Teal (Outfit 211)",
+      "category": "outer_top",
+      "description": "Tunik renang modest sepanjang paha-selutut cepat kering dengan bodice atas fitted kerah tinggi, lengan panjang penuh, dan tali ikat pinggang A-line.",
+      "prompt_fragment": "a quick-dry opaque emerald-teal polyamide-lycra mid-thigh-to-knee modest swimdress tunic featuring a fitted upper bodice with a high closed standing neckline, full-length fitted sleeves reaching the wrists, and a matching waist belt over a modest A-line flare",
+      "is_one_piece": false,
+      "style_tags": [
+        "modest",
+        "hijab",
+        "beach",
+        "pantai",
+        "swimdress",
+        "tunic"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_top_modest_beach_sundress_over_manset",
+      "name": "198. [Modest Pantai] Wrap Sundress Tropis Terakota di Atas Manset Gading (Outfit 212)",
+      "category": "outer_top",
+      "description": "Paduan manset fitted putih gading lengan panjang tertutup penuh yang dilapisi wrap sundress rayon motif floral tropis terakota-pasir.",
+      "prompt_fragment": "an opaque fitted ivory-white long-sleeve mock-neck base layer top covering her neck and wrists completely, layered gracefully beneath a lightweight flowing terracotta-and-sand botanical-print rayon wrap sundress tied delicately at her narrow waist",
+      "is_one_piece": false,
+      "style_tags": [
+        "modest",
+        "hijab",
+        "beach",
+        "pantai",
+        "resort",
+        "sundress"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
     }
   ],
   "inner_bottoms": [
@@ -8505,6 +8585,86 @@
       "default_color_id": null,
       "color_template": null,
       "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_modest_beach_legging_fitted",
+      "name": "152. [Modest Pantai] Legging Renang Full-Length Fitted UPF (Outfit 208/212)",
+      "category": "outer_bottom",
+      "description": "Legging renang nylon-spandex tidak transparan pas badan sepanjang mata kaki, tahan air laut dan cepat kering.",
+      "prompt_fragment": "sleek full-length opaque onyx-black stretch swim leggings extending cleanly over her calves down to the ankles",
+      "is_one_piece": false,
+      "style_tags": [
+        "modest",
+        "hijab",
+        "beach",
+        "pantai",
+        "legging",
+        "fitted"
+      ],
+      "color_palette": "tailored_neutral",
+      "default_color_id": "onyx_black",
+      "color_template": "sleek full-length opaque {color} stretch swim leggings extending cleanly over her calves down to the ankles",
+      "id_name_template": "Legging Renang Full-Length ({color_id})"
+    },
+    {
+      "id": "outer_bottom_modest_beach_swim_skirt_legging",
+      "name": "153. [Modest Pantai] Swim Skirt-Legging Full-Length Hitam (Outfit 209)",
+      "category": "outer_bottom",
+      "description": "Legging renang full-length hitam yang menyatu dengan rok renang A-line selutut agar panggul tertutup rapi saat berenang.",
+      "prompt_fragment": "opaque full-length black swim leggings integrated with an attached knee-length modest A-line swim skirt covering her hips and upper legs cleanly",
+      "is_one_piece": false,
+      "style_tags": [
+        "modest",
+        "hijab",
+        "beach",
+        "pantai",
+        "swim_skirt",
+        "legging"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_modest_beach_crinkle_palazzo",
+      "name": "154. [Modest Pantai] Celana Kulot Palazzo Crinkle-Airflow Krem Pasir (Outfit 210)",
+      "category": "outer_bottom",
+      "description": "Celana kulot palazzo high-waist lebar berbahan crinkle airflow ringan dan jatuh warna krem pasir menutup penuh betis hingga mata kaki.",
+      "prompt_fragment": "fluid high-waisted sand-beige wide-leg crinkle-airflow palazzo trousers extending fully over her calves down to the ankles",
+      "is_one_piece": false,
+      "style_tags": [
+        "modest",
+        "hijab",
+        "beach",
+        "pantai",
+        "palazzo",
+        "resort"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "outer_bottom_modest_beach_stirrup_legging",
+      "name": "155. [Modest Pantai] Legging Renang Full-Length Foot Stirrup Hitam (Outfit 211)",
+      "category": "outer_bottom",
+      "description": "Legging renang hitam full-length dengan tali pengait tumit (foot stirrup) agar tidak terangkat saat terkena ombak.",
+      "prompt_fragment": "opaque jet-black full-length swim leggings equipped with sleek underfoot stirrup loops keeping the ankles securely covered",
+      "is_one_piece": false,
+      "style_tags": [
+        "modest",
+        "hijab",
+        "beach",
+        "pantai",
+        "stirrup",
+        "legging"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
     }
   ],
   "layer_accessories": [
@@ -9954,6 +10114,67 @@
         "bumimart",
         "apron",
         "gingham"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "layer_modest_beach_batwing_sheer_cardigan",
+      "name": "82. [Modest Pantai] Outer Batwing Rajut Sheer & Beach Wrap Sifon (Outfit 208)",
+      "category": "layer_accessory",
+      "description": "Luaran batwing rajut tipis semi-sheer warna krem mutiara dipadu beach wrap sifon tipis yang terikat longgar di pinggul.",
+      "prompt_fragment": "a breezy pearl-cream semi-sheer open-knit batwing beach cover-up cardigan fluttering softly in the sea breeze with a delicate sheer chiffon beach wrap tied loosely at one hip",
+      "is_one_piece": false,
+      "style_tags": [
+        "modest",
+        "hijab",
+        "beach",
+        "pantai",
+        "batwing",
+        "sheer",
+        "cardigan"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "layer_modest_beach_linen_overshirt_kimono",
+      "name": "83. [Modest Pantai] Kemeja Pantai Linen Oversized Terbuka Putih Gading (Outfit 209)",
+      "category": "layer_accessory",
+      "description": "Kemeja/kimono pantai linen tipis lengan panjang yang dibiarkan terbuka santai saat keluar dari air.",
+      "prompt_fragment": "an open breezy ivory-white oversized linen beach kimono overshirt worn unbuttoned in the sea breeze",
+      "is_one_piece": false,
+      "style_tags": [
+        "modest",
+        "hijab",
+        "beach",
+        "pantai",
+        "linen",
+        "kimono"
+      ],
+      "color_palette": null,
+      "default_color_id": null,
+      "color_template": null,
+      "id_name_template": null
+    },
+    {
+      "id": "layer_modest_beach_tropical_long_kimono",
+      "name": "84. [Modest Pantai] Long Kimono Outer Botani Tropis Sage-Pasir (Outfit 210)",
+      "category": "layer_accessory",
+      "description": "Luaran kimono panjang terbuka bahan sifon ringan bermotif botani tropis warna hijau sage dan krem pasir.",
+      "prompt_fragment": "a flowing open-front long tropical botanical-print chiffon kimono duster in muted sage-green and warm sand tones",
+      "is_one_piece": false,
+      "style_tags": [
+        "modest",
+        "hijab",
+        "beach",
+        "pantai",
+        "kimono",
+        "resort"
       ],
       "color_palette": null,
       "default_color_id": null,
@@ -13676,6 +13897,79 @@
         "layer_accessory": "layer_bumimart_gingham_tie_apron",
         "footwear": "footwear_retail_white_slipon_canvas",
         "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_modest_beach_manset_legging_batwing_sheer",
+      "name": "198. [Modest Pantai] Manset & Legging Fitted + Outer Batwing Sheer Rajut (Outfit 208)",
+      "description": "Manset fitted mock-neck krem gading + legging renang hitam + outer batwing rajut sheer & beach wrap + bertelanjang kaki.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_none",
+        "outer_top": "outer_top_modest_beach_manset_fitted",
+        "outer_bottom": "outer_bottom_modest_beach_legging_fitted",
+        "layer_accessory": "layer_modest_beach_batwing_sheer_cardigan",
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_modest_beach_rashguard_swim_skirt_legging",
+      "name": "199. [Modest Pantai] Rashguard Half-Zip Fitted & Swim Skirt-Legging Sporty (Outfit 209)",
+      "description": "Rashguard half-zip navy-toska + swim skirt-legging hitam + kemeja/kimono linen terbuka + bertelanjang kaki.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_none",
+        "outer_top": "outer_top_modest_beach_rashguard_halfzip",
+        "outer_bottom": "outer_bottom_modest_beach_swim_skirt_legging",
+        "layer_accessory": "layer_modest_beach_linen_overshirt_kimono",
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_modest_beach_manset_crinkle_palazzo_kimono",
+      "name": "200. [Modest Pantai] Manset Fitted, Kulot Palazzo Crinkle & Kimono Tropis (Outfit 210)",
+      "description": "Manset fitted mock-neck + palazzo crinkle krem pasir + long kimono botani tropis + sandal slide kulit cognac.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_none",
+        "outer_top": "outer_top_modest_beach_manset_fitted",
+        "outer_bottom": "outer_bottom_modest_beach_crinkle_palazzo",
+        "layer_accessory": "layer_modest_beach_tropical_long_kimono",
+        "footwear": "footwear_casual_cognac_slide_sandals",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_modest_beach_swimdress_belted_stirrup",
+      "name": "201. [Modest Pantai] Modest Swimdress Tunik Belted & Legging Stirrup (Outfit 211)",
+      "description": "Swimdress tunik belted emerald-teal + legging renang foot stirrup hitam + bertelanjang kaki.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_none",
+        "outer_top": "outer_top_modest_beach_belted_swimdress",
+        "outer_bottom": "outer_bottom_modest_beach_stirrup_legging",
+        "layer_accessory": "layer_none",
+        "footwear": "footwear_barefoot_anklet",
+        "inner_visibility": "hidden"
+      }
+    },
+    {
+      "id": "recipe_modest_beach_sundress_over_manset_legging",
+      "name": "202. [Modest Pantai] Wrap Sundress Tropis di Atas Manset & Legging Fitted (Outfit 212)",
+      "description": "Wrap sundress rayon tropis di atas manset gading + legging fitted taupe/hitam + sandal slide kulit cognac.",
+      "slots": {
+        "inner_top": "inner_top_none",
+        "inner_bottom": "inner_bottom_none",
+        "outer_top": "outer_top_modest_beach_sundress_over_manset",
+        "outer_bottom": "outer_bottom_modest_beach_legging_fitted",
+        "layer_accessory": "layer_none",
+        "footwear": "footwear_casual_cognac_slide_sandals",
+        "inner_visibility": "hidden",
+        "slot_colors": {
+          "outer_bottom": "camel_taupe"
+        }
       }
     }
   ],
