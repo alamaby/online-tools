@@ -455,6 +455,61 @@
         "is_hijab": true,
         "no_regalia": "wearing an exquisite deep emerald and copper-toned silk voal scarf adorned with subtle Sundanese botanical fern patterns, wrapped gracefully around her head and framing her gentle features, hair fully tucked, secured invisibly underneath with no visible brooch or pin"
       }
+    },
+    {
+      "id": "hair_tailbone_voluminous_waves",
+      "name": "25. Tailbone-Length Thick Voluminous Waves (Panjang Lebat Bergelombang Sepantat)",
+      "description": "Rambut panjang sangat lebat, tebal, dan bergelombang lembut bervolume yang menjuntai bebas hingga ujungnya menyentuh pantat (tailbone-length), tusuk akasia tersemat di pelipis kanan.",
+      "prompt_fragment": "ultra-long thick voluminous glossy wavy hair cascading freely down past her waist and hips so the heavy lush wave ends graze her tailbone and buttocks (tailbone-length), rich dense layered texture with soft airy waves framing her shoulders and cheeks, accented at the right temple with a carved dark acacia wulung wooden hairpin",
+      "category": "hairstyle",
+      "extra": {
+        "pin_pos": "temple",
+        "no_regalia": "ultra-long thick voluminous glossy wavy hair cascading freely down past her waist and hips so the heavy lush wave ends graze her tailbone and buttocks (tailbone-length), rich dense layered texture with soft airy waves framing her shoulders and cheeks, completely free-flowing with no hairpins or hair ornaments"
+      }
+    },
+    {
+      "id": "hair_hollywood_deep_sidepart_waves",
+      "name": "26. Hollywood Old-Money Deep Side-Part Waves (Glam S-Waves)",
+      "description": "Belah samping dalam dengan gelombang S-wave rapat mengilap jatuh menutupi satu bahu, sementara sisi lainnya tersampir rapi mengekspos leher dan tulang selangka.",
+      "prompt_fragment": "glossy old-money Hollywood glamour hair styled with a deep dramatic side part, sculpted into lush polished S-waves cascading thickly over one shoulder while the opposite side is swept back neatly to bare her ear, neck, and porcelain collarbone, secured delicately behind the exposed ear with a carved dark acacia wulung hairpin",
+      "category": "hairstyle",
+      "extra": {
+        "pin_pos": "behind_ear",
+        "no_regalia": "glossy old-money Hollywood glamour hair styled with a deep dramatic side part, sculpted into lush polished S-waves cascading thickly over one shoulder while the opposite side is swept back neatly to bare her ear, neck, and porcelain collarbone, clean sculpted silhouette with no hairpins or hair ornaments"
+      }
+    },
+    {
+      "id": "hair_wetlook_slicked_back_collarbone",
+      "name": "27. Wet-Look Slicked-Back Collarbone Hair (Editorial Gloss)",
+      "description": "Rambut disisir rapi ke belakang dari dahi bertekstur glossy wet-look (efek lembap berkilau tanpa kaku) jatuh menyentuh bahu dan tulang selangka.",
+      "prompt_fragment": "high-fashion editorial wet-look hair slicked cleanly back off her forehead with a sleek glossy damp sheen and natural soft separation, falling smoothly just past her shoulders and collarbones to fully accentuate her jawline, eyes, and bare neck, accented subtly behind her right ear with a sleek dark acacia wulung hairpin",
+      "category": "hairstyle",
+      "extra": {
+        "pin_pos": "behind_ear",
+        "no_regalia": "high-fashion editorial wet-look hair slicked cleanly back off her forehead with a sleek glossy damp sheen and natural soft separation, falling smoothly just past her shoulders and collarbones to fully accentuate her jawline, eyes, and bare neck, minimalist editorial finish with no hairpins or hair ornaments"
+      }
+    },
+    {
+      "id": "hair_snatched_sleek_ribbon_ponytail",
+      "name": "28. High Snatched Sleek Ribbon Ponytail (Waist-Length)",
+      "description": "Kuncir kuda sangat tinggi ditarik rapi menonjolkan tengkuk penuh, dengan ekor rambut panjang halus sepunggung bawah berlilit pita sutra gelap minimalis.",
+      "prompt_fragment": "hair pulled smoothly into a high snatched crown ponytail completely baring her nape and jawline, wrapped tightly at the base with a slender dark silk ribbon and accented with a carved dark acacia wulung hairpin, its glossy sleek silky tail cascading sharply all the way down to her lower waist",
+      "category": "hairstyle",
+      "extra": {
+        "pin_pos": "crown",
+        "no_regalia": "hair pulled smoothly into a high snatched crown ponytail completely baring her nape and jawline, wrapped tightly at the base with a slender dark silk ribbon and no hairpins or hair ornaments, its glossy sleek silky tail cascading sharply all the way down to her lower waist"
+      }
+    },
+    {
+      "id": "hair_90s_butterfly_blowout",
+      "name": "29. 90s Supermodel Layered Butterfly Blowout (Bervolume)",
+      "description": "Potongan berlayer dramatis bervolume besar ala supermodel 90-an dengan ujung rambut melengkung memantul di sekitar tulang pipi, dagu, dan bahu.",
+      "prompt_fragment": "lush 90s supermodel butterfly-layered blowout hair with dramatic bouncy volume around the crown, feathered curtain layers curving sensuously past her cheekbones, jawline, and shoulders with glossy flicked ends, held lightly on the right side by a carved dark acacia wulung wooden hairpin",
+      "category": "hairstyle",
+      "extra": {
+        "pin_pos": "temple",
+        "no_regalia": "lush 90s supermodel butterfly-layered blowout hair with dramatic bouncy volume around the crown, feathered curtain layers curving sensuously past her cheekbones, jawline, and shoulders with glossy flicked ends, free-flowing voluminous silhouette with no hairpins or hair ornaments"
+      }
     }
   ],
   "hair_colors": [

@@ -1575,8 +1575,8 @@
       const physicalSummary = `Warna Rambut (Non-Hijab): ${stripNum(colorOpt.name)} | Wajah: ${stripNum(faceOpt.name)} | Kulit: ${stripNum(skinOpt.name)} | Mata: ${stripNum(eyeOpt.name)} | Detail: ${stripNum(detailOpt.name)} | Ekspresi: ${stripNum(exprOpt.name)}`;
 
       const scopeLabels = {
-        all: 'Semua Gaya (18 Non-Hijab + 6 Hijab)',
-        non_hijab: 'Hanya Non-Hijab (18 Gaya)',
+        all: 'Semua Gaya (23 Non-Hijab + 6 Hijab)',
+        non_hijab: 'Hanya Non-Hijab (23 Gaya)',
         hijab: 'Hanya Hijab (6 Gaya)',
       };
 
