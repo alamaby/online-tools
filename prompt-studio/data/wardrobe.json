@@ -10122,10 +10122,10 @@
     },
     {
       "id": "layer_modest_beach_batwing_sheer_cardigan",
-      "name": "82. [Modest Pantai] Outer Batwing Rajut Sheer & Beach Wrap Sifon (Outfit 208)",
+      "name": "82. [Modest Pantai] Outer Batwing Rajut Sheer (Outfit 208)",
       "category": "layer_accessory",
-      "description": "Luaran batwing rajut tipis semi-sheer warna krem mutiara dipadu beach wrap sifon tipis yang terikat longgar di pinggul.",
-      "prompt_fragment": "a breezy pearl-cream semi-sheer open-knit batwing beach cover-up cardigan fluttering softly in the sea breeze with a delicate sheer chiffon beach wrap tied loosely at one hip",
+      "description": "Luaran batwing rajut tipis semi-sheer warna krem mutiara tanpa selendang atau wrap pinggang tambahan.",
+      "prompt_fragment": "a breezy pearl-cream semi-sheer open-knit batwing beach cover-up cardigan fluttering softly in the sea breeze",
       "is_one_piece": false,
       "style_tags": [
         "modest",
@@ -13902,7 +13902,7 @@
     {
       "id": "recipe_modest_beach_manset_legging_batwing_sheer",
       "name": "198. [Modest Pantai] Manset & Legging Fitted + Outer Batwing Sheer Rajut (Outfit 208)",
-      "description": "Manset fitted mock-neck krem gading + legging renang hitam + outer batwing rajut sheer & beach wrap + bertelanjang kaki.",
+      "description": "Manset fitted mock-neck & legging renang seragam hitam onyx + outer batwing rajut sheer krem mutiara (tanpa wrap pinggang) + bertelanjang kaki.",
       "slots": {
         "inner_top": "inner_top_none",
         "inner_bottom": "inner_bottom_none",
@@ -13910,7 +13910,11 @@
         "outer_bottom": "outer_bottom_modest_beach_legging_fitted",
         "layer_accessory": "layer_modest_beach_batwing_sheer_cardigan",
         "footwear": "footwear_barefoot_anklet",
-        "inner_visibility": "hidden"
+        "inner_visibility": "hidden",
+        "slot_colors": {
+          "outer_top": "onyx_black",
+          "outer_bottom": "onyx_black"
+        }
       }
     },
     {
